@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-11-14 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-21T05:10:23Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,7 +72,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (24 answered, 1 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -81,15 +81,15 @@ Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items in
 | Items ingested | 17 in 14 days (1.21 per day) · most recent 2026-11-20 |
 | Content length | 1,704 characters average, 2,047 median (shortest 136, longest 2,103) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.senate.gov | 344 request(s) · 342 answered · 2 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.6% returned no content |
+| Our requests to www.senate.gov | 345 request(s) · 342 answered · 3 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.9% returned no content |
 
-last answered request 2026-11-28T05:02:25.328+00:00 UTC.
+last answered request 2026-11-29T04:16:57.028+00:00 UTC.
 
-Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.senate.gov, all time (since 2026-08-01):** 3,097 request(s) · 2,687 answered · 410 returned no content
+- **Our requests to www.senate.gov, all time (since 2026-08-01):** 3,122 request(s) · 2,711 answered · 411 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.senate.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-30 | 0 | 27 | 191 |
 | 2026-10-31 | 0 | 25 | 187 |
 | 2026-11-01 | 0 | 26 | 200 |
 | 2026-11-02 | 0 | 25 | 180 |
@@ -128,12 +127,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-25 | 0 | 27 | 247 |
 | 2026-11-26 | 0 | 25 | 202 |
 | 2026-11-27 | 0 | 24 | 167 |
-| 2026-11-28 | 0 | 1 | 119 |
+| 2026-11-28 | 0 | 25 | 145 |
+| 2026-11-29 | 0 | 1 | 159 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the Senate.gov XML services through the senate-votes adapter, which reads the current session's roll-call vote menu and fetches one per-vote XML record for each vote inside the seven-day lookback. We have ingested the vote menu and per-vote records, delivered in full, and item text averages 1,798 characters across the window. The 14-day window holds 23 items, a rate of 1.64 per day, with the most recent dated 2026-11-20, and health reads delivering. Of 239 requests to www.senate.gov, 238 returned content and one returned no content. From 2026-10-23 the vote menu answered HTTP 403 on every poll, reaching 408 consecutive HTTP 403 responses by 2026-11-08, when the source was set to unavailable; the cause is not known to us. A fresh probe through the identified client answered HTTP 200 on 2026-11-13, and the source returned to active. Votes taken during the unavailable period are not listed in digest section 7 for those days; their Congressional Record granules appear in section 1.3. Compared with the 2026-11-14 assessment, which recorded six items at 0.43 per day, with 189 of 210 requests returning no content and health reading degraded, the window now holds 23 items, the most recent date has moved from 2026-11-13 to 2026-11-20, and health reads delivering.
+We ingest the Senate.gov XML services through the senate-votes adapter, which reads the current session's roll-call vote menu and fetches one per-vote XML record for each vote inside the seven-day lookback. Records are stored under the VOTES collection. Over the 14-day window we recorded 17 items, most recently dated 2026-11-20, at 1.21 per day, with a median of 2,047 characters and an average of 1,704. Health currently reads quiet, nine days after that item. From 2026-10-23 through 2026-11-08 the vote menu returned HTTP 403 to our identified client on every poll, and the cause is not known to us. The source was set to unavailable on 2026-11-08 and returned to active after a fresh probe answered HTTP 200 on 2026-11-13. Votes taken while it was unavailable are not listed in digest section 7 for those days; their Congressional Record granules appear in section 1.3. Of 345 requests to www.senate.gov, 342 were answered and 3 returned client errors. Since the previous assessment on 2026-11-22, which recorded 23 items at 1.64 per day with health reading delivering, the count has fallen to 17 and health has moved to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-22 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

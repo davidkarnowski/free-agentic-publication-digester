@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 18 item(s) in the last 14 days; most recent 2026-11-25; 0 of 326 request(s) to www.ice.gov returned no content.
+**delivering** — 18 item(s) in the last 14 days; most recent 2026-11-25; 0 of 327 request(s) to www.ice.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -80,15 +80,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 18 in 14 days (1.29 per day) · most recent 2026-11-25 |
 | Content length | 359 characters average, 348 median (shortest 222, longest 596) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.ice.gov | 326 request(s) · 326 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.ice.gov | 327 request(s) · 327 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-28T05:02:24.996+00:00 UTC.
+last answered request 2026-11-29T05:01:23.982+00:00 UTC.
 
-18 item(s) in the last 14 days; most recent 2026-11-25; 0 of 326 request(s) to www.ice.gov returned no content.
+18 item(s) in the last 14 days; most recent 2026-11-25; 0 of 327 request(s) to www.ice.gov returned no content.
 
 ### All time
 
-- **Our requests to www.ice.gov, all time (since 2026-09-28):** 1,538 request(s) · 1,507 answered · 31 returned no content
+- **Our requests to www.ice.gov, all time (since 2026-09-28):** 1,563 request(s) · 1,532 answered · 31 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.ice.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-30 | 4 | 27 | 164 |
 | 2026-10-31 | 0 | 25 | 164 |
 | 2026-11-01 | 0 | 25 | 169 |
 | 2026-11-02 | 5 | 25 | 171 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-25 | 2 | 26 | 194 |
 | 2026-11-26 | 0 | 25 | 186 |
 | 2026-11-27 | 0 | 25 | 416 |
-| 2026-11-28 | 0 | 1 | 111 |
+| 2026-11-28 | 0 | 25 | 131 |
+| 2026-11-29 | 0 | 1 | 300 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the ICE newsroom through an HTML index, with one listing fetch per poll and no article pages fetched (feed-only mode). The items we recorded are news releases carrying ICE's own dates, covering the enforcement and removal operations and Homeland Security Investigations cases that the registry describes for this source. Over the 14-day window we recorded 27 items, most recently dated 2026-10-29, with a median of 308 characters and an average of 310. Daily item counts in the most recent seven days ranged from zero to six. The listing shows its first page only, and entries we cannot date are dropped rather than dated by observation. All 327 requests to www.ice.gov were answered, with none failing, and the registry notes record no delivery incidents. The previous assessment covered the six days since activation, when we recorded 7 items averaging 360 characters from 13 successful polling requests. Since then the item count has risen to 27 and the average length has moved to 310 characters.
+We ingest the ICE newsroom through an HTML index, with one listing fetch per poll and no article pages fetched (feed-only mode). The items are news releases carrying ICE's own dates, covering the enforcement and removal operations and Homeland Security Investigations cases described in the registry. Over the 14-day window we recorded 18 items, most recently dated 2026-11-25, at 1.29 per day, with a median of 348 characters and an average of 359. Entries the parser cannot date are dropped rather than dated by observation, and the listing shows its first page only. All 327 requests to www.ice.gov were answered, with none failing, and the registry notes record no delivery incidents. Since the previous assessment on 2026-10-30, which recorded 27 items with the most recent dated 2026-10-29, the window count has fallen from 27 to 18, the most recent date has moved to 2026-11-25, average length has risen from 310 to 359 characters, and every request was answered in both periods.
 
-_Model-written assessment of our own ingestion, generated 2026-10-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-20T14:31:42Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,7 +75,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -87,7 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-10-30 | 0 |
 | 2026-10-31 | 0 |
 | 2026-11-01 | 0 |
 | 2026-11-02 | 0 |
@@ -117,11 +116,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
+| 2026-11-29 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest PHMSA bulletins from phmsa.subscriptions@info.dot.gov through the email adapter in full-text delivery mode. The adapter captures each raw message and verifies DKIM before parsing. The source was activated 2026-10-01 on observed delivery under operator approval, and the registry status is active. Exact topic selection is held in the operator's subscription records rather than the registry. Two bulletins fall in the 14-day window, with lengths from 1,306 to 19,128 characters averaging 10,217, and the most recent is dated 2026-11-20. The mailbox records two bulletins and two messages, with no administrative messages, no errors, and no refused deliveries. Health reads delivering at 0.14 items per day. Compared with the previous assessment, which recorded one bulletin dated 2026-11-09 at 1,306 characters and read health as quiet, the window now holds two bulletins, a later bulletin dated 2026-11-20 has been received, and health has moved to delivering. The 1,306-character bulletin measured in the previous assessment is still within the window.
+We ingest PHMSA bulletins from phmsa.subscriptions@info.dot.gov through the email adapter in full-text delivery mode, capturing each raw message and verifying DKIM before parsing. The source was activated on 2026-10-01 on observed delivery under operator approval, and the registry status is active. Exact topic selection is held in the operator's subscription records rather than the registry. Over the last 14 days we ingested 1 item, dated 2026-11-20, at 19,128 characters; health reads quiet at 0.07 per day, with the most recent item 9 days old. The mailbox recorded 1 bulletin and 1 message, with no errors, refused messages, or administrative messages. Since the previous assessment, which recorded 2 bulletins in the window averaging 10,217 characters with lengths of 1,306 and 19,128, the 14-day count fell from 2 to 1, the average rose to 19,128 characters, and health moved from delivering to quiet. The 1,306-character bulletin dated 2026-11-09 is no longer inside the 14-day window.
 
-_Model-written assessment of our own ingestion, generated 2026-11-21 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

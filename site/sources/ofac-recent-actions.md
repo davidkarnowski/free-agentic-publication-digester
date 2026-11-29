@@ -61,7 +61,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 4 item(s) in the last 14 days; most recent 2026-11-23; 0 of 328 request(s) to ofac.treasury.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -82,13 +82,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to ofac.treasury.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-28T05:02:35.511+00:00 UTC.
+last answered request 2026-11-29T05:01:32.330+00:00 UTC.
 
 4 item(s) in the last 14 days; most recent 2026-11-23; 0 of 328 request(s) to ofac.treasury.gov returned no content.
 
 ### All time
 
-- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,535 request(s) · 1,535 answered · 0 returned no content
+- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,560 request(s) · 1,560 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to ofac.treasury.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-30 | 0 | 27 | 8973 |
 | 2026-10-31 | 0 | 25 | 9146 |
 | 2026-11-01 | 0 | 25 | 8968 |
 | 2026-11-02 | 0 | 25 | 9268 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-25 | 0 | 27 | 9162 |
 | 2026-11-26 | 0 | 24 | 9285 |
 | 2026-11-27 | 0 | 25 | 9010 |
-| 2026-11-28 | 0 | 1 | 10139 |
+| 2026-11-28 | 0 | 25 | 9191 |
+| 2026-11-29 | 0 | 1 | 8174 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-OFAC Recent Actions is ingested by the html-index adapter from the recent-actions listing, with one listing fetch per poll and no article fetches, so the filtered index text is the content we hold. Entries we can date carry the publisher's own date; entries we cannot date are dropped and never observation-dated. The average item is 148 characters (range 86 to 217). In the last 14 days we ingested 6 items, the most recent dated 2026-10-29, and the last 24 hours recorded one item across 24 polls. Requests to ofac.treasury.gov totaled 326 over the measured period, all answered, with no client errors, server errors, or empty responses. The registry records that OFAC retired its RSS feed on 2025-01-31 by its own notice and that the recent-actions index remains. On 2026-07-31 the host did not serve robots.txt across five attempts, and the client fetched nothing during that time; the source was activated on 2026-09-28 after robots.txt answered. Since the previous assessment on 2026-09-29, which counted 3 items and 13 polling requests, the item count has risen to 6 and the most recent item is now dated 2026-10-29. Coverage is limited to the first listing page, so new entries beyond that page between two polls would not be seen.
+We ingest OFAC Recent Actions through the html-index adapter, which makes one listing fetch per poll and no article fetches, so the filtered index text is the content we hold. Entries we can date carry the publisher's own date; undated entries are dropped and never observation-dated. The registry records that OFAC retired its RSS feed on 2025-01-31 and that the recent-actions index remains. Five robots.txt requests on 2026-07-31 closed without a response, so the client fetched nothing until the source was activated on 2026-09-28, after robots.txt answered. Over the last 14 days we ingested 4 items, averaging 120 characters (range 70 to 229), the most recent dated 2026-11-23; none were recorded in the last 24 hours. All 328 requests to ofac.treasury.gov were answered, with no client errors, server errors, or empty responses. Coverage is limited to the first listing page, so more new entries between two hourly polls than that page holds would not be seen. Since the previous assessment, the 14-day count fell from 6 to 4, the most recent item moved from 2026-10-29 to 2026-11-23, and the average fell from 148 to 120 characters.
 
-_Model-written assessment of our own ingestion, generated 2026-10-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

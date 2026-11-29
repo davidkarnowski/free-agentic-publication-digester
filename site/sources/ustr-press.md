@@ -57,7 +57,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 6 item(s) in the last 14 days; most recent 2026-11-25; 0 of 328 request(s) to ustr.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -78,13 +78,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to ustr.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-28T05:02:24.703+00:00 UTC.
+last answered request 2026-11-29T05:01:23.403+00:00 UTC.
 
 6 item(s) in the last 14 days; most recent 2026-11-25; 0 of 328 request(s) to ustr.gov returned no content.
 
 ### All time
 
-- **Our requests to ustr.gov, all time (since 2026-09-28):** 1,530 request(s) · 1,530 answered · 0 returned no content
+- **Our requests to ustr.gov, all time (since 2026-09-28):** 1,555 request(s) · 1,555 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to ustr.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-30 | 0 | 26 | 62 |
 | 2026-10-31 | 0 | 24 | 74 |
 | 2026-11-01 | 0 | 26 | 74 |
 | 2026-11-02 | 5 | 25 | 82 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-25 | 3 | 27 | 81 |
 | 2026-11-26 | 0 | 25 | 66 |
 | 2026-11-27 | 0 | 25 | 61 |
-| 2026-11-28 | 0 | 1 | 78 |
+| 2026-11-28 | 0 | 25 | 80 |
+| 2026-11-29 | 0 | 1 | 102 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the USTR press-release index through an HTML index, with one listing fetch per poll and no article pages fetched (feed-only mode). The items we recorded are press releases carrying USTR's own dates. Over the 14-day window we recorded 7 items, most recently dated 2026-10-28, with a median of 120 characters and an average of 113. The listing shows its first page only, and entries we cannot date are dropped rather than dated by observation. No machine-readable feed is advertised on this source. All 327 requests to ustr.gov were answered, with none failing, and the registry notes record no delivery incidents. Since the 2026-09-29 assessment, which recorded 6 items and 13 successful requests, the item count has risen to 7.
+We ingest the USTR press-release index through an HTML index, with one listing fetch per poll and no article pages fetched (feed-only mode). The items are press releases carrying USTR's own dates, and no machine-readable feed is advertised. Over the 14-day window we recorded 6 items, most recently dated 2026-11-25, at 0.43 per day, with a median of 143 characters and an average of 142. Entries the parser cannot date are dropped rather than dated by observation, and the listing shows its first page only. All 328 requests to ustr.gov were answered, with none failing, and the registry notes record no delivery incidents. Since the previous assessment on 2026-10-30, which recorded 7 items with the most recent dated 2026-10-28, the item count has fallen from 7 to 6, the most recent date has moved to 2026-11-25, average length has risen from 113 to 142 characters, and requests have risen from 327 to 328, all answered.
 
-_Model-written assessment of our own ingestion, generated 2026-10-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

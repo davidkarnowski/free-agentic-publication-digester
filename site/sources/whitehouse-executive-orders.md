@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-21T02:52:00Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -82,13 +82,13 @@ Last 24 hours: 100 request(s) (100 answered, 0 returned no content) · no items 
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.whitehouse.gov | 1,322 request(s) · 1,322 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-28T05:02:27.330+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2026-11-29T05:01:27.001+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 8,890 request(s) · 8,873 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 8,990 request(s) · 8,973 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -100,7 +100,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-30 | 0 | 104 | 71 |
 | 2026-10-31 | 0 | 100 | 75 |
 | 2026-11-01 | 0 | 104 | 69 |
 | 2026-11-02 | 0 | 100 | 70 |
@@ -129,12 +128,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-25 | 0 | 109 | 77 |
 | 2026-11-26 | 0 | 100 | 68 |
 | 2026-11-27 | 0 | 100 | 71 |
-| 2026-11-28 | 0 | 4 | 42 |
+| 2026-11-28 | 0 | 100 | 76 |
+| 2026-11-29 | 0 | 4 | 22 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the executive-orders RSS feed of whitehouse.gov's presidential actions and fetch each item's page for full order text, because feed descriptions are teasers. The source was registered 2026-08-06 as a separate entry from the parent presidential-actions feed. At registration its feed spanned about five months, against about six weeks for the parent, and 24 of its 30 orders were absent from the parent. Orders shared with the parent carry identical link URLs and merge through corroboration. The 14-day window now holds one item, dated 2026-11-20, measuring 11,476 characters, and health reads delivering. The previous assessment measured three items in its window, the most recent dated 2026-10-22, averaging 14,490 characters, with health reading quiet. Of 1,349 requests to www.whitehouse.gov, 1,348 returned content and one returned no content, the same single no-content count as the previous assessment. From outside, we cannot tell whether that was load, maintenance, or a limit set by the publisher.
+We ingest the executive-orders RSS feed of whitehouse.gov's presidential actions and fetch each new item's page for full order text, because feed descriptions are teasers. The feed is capped at 30 items. Orders that also appear in the presidential-actions feed carry identical link URLs and merge through corroboration. The 14-day window holds one item, dated 2026-11-20, measuring 11,476 characters, at 0.07 per day. Health currently reads quiet, nine days after that item. All 1,322 requests to www.whitehouse.gov were answered, with none failing, and the registry notes record no delivery incidents. Since the previous assessment on 2026-11-21, the window count and the most recent date are unchanged, health has moved from delivering to quiet, and the single no-content request recorded then does not appear in the current counts.
 
-_Model-written assessment of our own ingestion, generated 2026-11-21 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

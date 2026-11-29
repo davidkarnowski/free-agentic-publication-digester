@@ -61,7 +61,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 3 item(s) in the last 14 days; most recent 2026-11-23, delivered by email.
 
-This label has held since 2026-09-28T14:07:50Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-09-28T14:07:50Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-10-30 | 0 |
 | 2026-10-31 | 0 |
 | 2026-11-01 | 0 |
 | 2026-11-02 | 1 |
@@ -126,11 +125,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
+| 2026-11-29 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-APHIS bulletins are ingested by email from the project mailbox. The bulletins carry full text, the item cites the archived message because the bulletin contains no web link, and DKIM verification passes with the signing domain aligned to the sender. The average item is 3,238 characters (median 2,446, range 1,852 to 5,416). In the last 14 days we ingested 3 items, the most recent dated 2026-10-29. The mailbox recorded 7 messages in total: 4 bulletins were ingested and 3 were refused, with no collector errors. The measured data does not record the reason for the refusals. The registry notes that the subscription's topic selection at signup was not recorded, and that the coverage evaluation rests on a single bulletin and claims no relationship to the agency's full output. Since the previous assessment on 2026-09-29, which described one bulletin of about 1,051 characters with no refusals, the stream now shows 3 items, 4 bulletins, and 3 refused messages.
+We ingest APHIS bulletins from aphis@subscribers.usda.gov through the email adapter. Bulletins carry full text but no web link, so items cite the archived message, and DKIM verification passes with the signing domain aligned to the sender. Over the last 14 days we ingested 3 items at 0.21 per day, the most recent dated 2026-11-23, with an average of 1,818 characters (median 1,783, range 1,198 to 2,473). Health reads delivering. The mailbox recorded 7 messages: 6 bulletins and 1 refused message. The measured data does not record the reason for the refusal. The registry records that the subscription's topic selection at signup was not captured, and that the 2026-09-28 coverage evaluation rests on a single bulletin and claims no relationship to the agency's full output. The registry status is active. Since the previous assessment, the 14-day count stayed at 3, the most recent item moved from 2026-10-29 to 2026-11-23, the average fell from 3,238 to 1,818 characters, and the mailbox refused count fell from 3 to 1 while bulletins rose from 4 to 6.
 
-_Model-written assessment of our own ingestion, generated 2026-10-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

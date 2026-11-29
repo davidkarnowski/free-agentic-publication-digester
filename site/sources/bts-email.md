@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-04T17:14:18Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -81,7 +81,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-10-30 | 0 |
 | 2026-10-31 | 0 |
 | 2026-11-01 | 0 |
 | 2026-11-02 | 0 |
@@ -123,11 +122,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
+| 2026-11-29 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Bureau of Transportation Statistics bulletins are ingested by email from btsnews@info.dot.gov, with full text carried in each message, DKIM-verified and archived. Over the 14-day window we ingested 2 items at 0.14 per day, with the most recent dated 2026-11-04. The mailbox recorded 5 bulletin messages with no administrative messages, errors, or refused deliveries, and we have not reconciled the difference between 5 messages and 2 items. Item length ranged from 1,891 to 2,577 characters, with an average and median of 2,234. The only day with an item in the displayed daily records is 2026-11-04. The collector reports no consecutive errors, and health reads delivering. Since the previous assessment on 2026-11-01, the 14-day count fell from 4 items at 0.29 per day, the most recent item moved from 2026-10-23 to 2026-11-04, the length range moved from 762 to 4,525 characters to 1,891 to 2,577, and health moved from quiet to delivering. The registry records the status as planned, with registration on 2026-09-26, no backfill of earlier bulletins, and the gate-3 coverage evaluation still pending.
+We ingest Bureau of Transportation Statistics bulletins from btsnews@info.dot.gov through the email adapter, with full text carried in each message and captured, DKIM verified, and archived at ingest. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. Over the last 14 days we ingested 2 items at 0.14 per day, the most recent dated 2026-11-20, with an average of 2,186 characters (range 854 to 3,518). Health reads quiet, with the most recent item 9 days old. The mailbox recorded 2 bulletins and 2 messages, with no errors, refused messages, or administrative messages. The registry status is planned, and the Gate-3 coverage evaluation is still pending first ingested bulletins. Since the previous assessment, the item count is unchanged at 2, the most recent item moved from 2026-11-04 to 2026-11-20, the length range moved from 1,891 to 2,577 characters to 854 to 3,518, and health moved from delivering to quiet. The mailbox message count is now 2, down from 5 in the previous assessment; the measured data does not explain that change.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

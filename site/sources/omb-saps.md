@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-10-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-20T13:52:44Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -81,13 +81,13 @@ Last 24 hours: 100 request(s) (100 answered, 0 returned no content) · no items 
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.whitehouse.gov | 1,322 request(s) · 1,322 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-28T05:02:27.330+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2026-11-29T05:01:27.001+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 8,890 request(s) · 8,873 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 8,990 request(s) · 8,973 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-30 | 0 | 104 | 71 |
 | 2026-10-31 | 0 | 100 | 75 |
 | 2026-11-01 | 0 | 104 | 69 |
 | 2026-11-02 | 0 | 100 | 70 |
@@ -128,12 +127,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-25 | 0 | 109 | 77 |
 | 2026-11-26 | 0 | 100 | 68 |
 | 2026-11-27 | 0 | 100 | 71 |
-| 2026-11-28 | 0 | 4 | 42 |
+| 2026-11-28 | 0 | 100 | 76 |
+| 2026-11-29 | 0 | 4 | 22 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest OMB Statements of Administration Policy from the White House OMB listing through the html-index adapter in feed-only mode. Each record holds the statement's title, date, PDF link, and the bill numbers its title names. The PDF is not fetched, so the position a statement states is not read by this entry. The source was activated 2026-10-06. The registry records that SAPs are not printed in the Federal Register and are not listed in the White House news listing or the presidential-action feeds. Two items fall in the 14-day window, the most recent dated 2026-11-20, and health reads delivering at 0.14 items per day. Record length ranges from 82 to 126 characters, averaging 104. Of 1,349 requests to www.whitehouse.gov, 1,348 were answered and one returned no content, recorded as a client error. The host is shared with four other sources. Compared with the previous assessment, the window has grown from one item to two, the latest delivery is now dated 2026-11-20 instead of 2026-11-09, average record length has risen from 82 to 104 characters, and health has moved from quiet to delivering. The no-content count remains one.
+We ingest OMB Statements of Administration Policy from the White House OMB listing through the html-index adapter in feed-only mode. Each record holds the statement's title, date, PDF link and the bill numbers its title names. The PDF is not fetched, so the position a statement states is not read by this entry. The registry records that SAPs are not printed in the Federal Register and are not listed in the White House news listing or the presidential-action feeds. Over the 14-day window we recorded one item, dated 2026-11-20, at 0.07 per day, and health currently reads quiet. Stored records measure 126 characters. All 1,322 requests to www.whitehouse.gov were answered, and none returned no content; the host is shared with four registered sources. Since the previous assessment on 2026-11-21, which recorded two items with the same most recent date, the window count has dropped from two to one, health has moved from delivering to quiet, average record length has risen from 104 to 126 characters, and the no-content count has fallen from one to zero.
 
-_Model-written assessment of our own ingestion, generated 2026-11-21 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

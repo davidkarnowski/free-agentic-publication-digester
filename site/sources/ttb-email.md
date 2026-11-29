@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-10-02T14:36:23Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -79,7 +79,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-20, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-20, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-10-30 | 1 |
 | 2026-10-31 | 0 |
 | 2026-11-01 | 0 |
 | 2026-11-02 | 0 |
@@ -121,11 +120,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
+| 2026-11-29 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-The Alcohol and Tobacco Tax and Trade Bureau email subscription delivered two bulletins to the project mailbox in the 14-day window ending 2026-11-02, the most recent on 2026-10-30. Both carried the full item text. Measured lengths range from 147 to 170 characters, with an average of 158. The seven-day daily view shows one item, on 2026-10-30. The collector reports no consecutive errors and no refused messages, and DKIM is recorded at ingest. The source was registered on 2026-09-26 and ingested from the first poll after deploy. Earlier bulletins were not backfilled, and the registry notes still record Gate-3 coverage evaluation as pending. The previous assessment, dated 2026-10-03, recorded a first bulletin on 2026-10-02 at 210 characters and stated that no cadence was yet observable. That bulletin falls outside the current window. Both bulletins in the current window are shorter than 210 characters.
+We ingest TTB bulletins from usttb@public.govdelivery.com through the email adapter, with full item text carried in each message and captured and archived at ingest. The subscription was registered on 2026-09-26 and ingestion began with the first poll after deploy; earlier bulletins were not backfilled. Over the last 14 days we ingested 1 item at 0.07 per day, dated 2026-11-20, with a length of 170 characters. Health reads quiet, with the most recent item 9 days old. The mailbox recorded 1 bulletin and 1 message, with no errors or refused messages. The registry status is planned, and the Gate-3 coverage evaluation is pending. The registry notes that the same news may also appear through treasury-email and treasury-newsroom. Since the previous assessment, which recorded 2 items in the 14-day window ending 2026-11-02 with the most recent dated 2026-10-30 and lengths from 147 to 170 characters, the count is now 1, the most recent item is dated 2026-11-20, the average is 170 characters rather than 158, and health reads quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-02 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

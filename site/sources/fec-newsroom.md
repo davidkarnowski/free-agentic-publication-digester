@@ -57,7 +57,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 5 item(s) in the last 14 days; most recent 2026-11-27; 0 of 330 request(s) to www.fec.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,7 +67,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -78,13 +78,13 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) i
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.fec.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-28T05:02:24.262+00:00 UTC.
+last answered request 2026-11-29T05:01:22.874+00:00 UTC.
 
 5 item(s) in the last 14 days; most recent 2026-11-27; 0 of 330 request(s) to www.fec.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fec.gov, all time (since 2026-09-28):** 1,539 request(s) · 1,539 answered · 0 returned no content
+- **Our requests to www.fec.gov, all time (since 2026-09-28):** 1,564 request(s) · 1,564 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fec.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-30 | 1 | 26 | 188 |
 | 2026-10-31 | 0 | 25 | 93 |
 | 2026-11-01 | 0 | 26 | 171 |
 | 2026-11-02 | 1 | 25 | 183 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-25 | 0 | 26 | 422 |
 | 2026-11-26 | 0 | 25 | 432 |
 | 2026-11-27 | 1 | 26 | 1242 |
-| 2026-11-28 | 0 | 1 | 67 |
+| 2026-11-28 | 0 | 25 | 1626 |
+| 2026-11-29 | 0 | 1 | 57 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the Federal Election Commission updates listing through an HTML index, with one listing fetch per poll and no article pages fetched (feed-only mode). The listing is broader than press releases. On the activation day it carried Commission press releases, compliance tips, a weekly digest and filing reminders, and we read all of these as published. Over the 14-day window we recorded 5 items, most recently dated 2026-10-23, with a median of 306 characters and an average of 261. The listing shows its first page only, and entries we cannot date are dropped rather than dated by observation. At the 2026-07-31 capture, 31 of 54 listed links had no readable date. No machine-readable feed is advertised on this source. All 327 requests to www.fec.gov were answered, with none failing, and the registry notes record no delivery incidents. Since the 2026-09-29 assessment, which recorded 4 items and 14 successful requests, the item count has risen to 5.
+We ingest the Federal Election Commission updates listing through an HTML index adapter, with one listing fetch per poll and no article pages fetched (feed-only mode). No machine-readable feed is advertised, so the listing is diffed. The registry notes record that the listing carries Commission press releases, meeting agendas, closed enforcement matters, compliance tips, a weekly digest and filing reminders, and that we read all of these with the publisher's own dates. Over the 14-day window we recorded 5 items, most recently dated 2026-11-27, at 0.36 per day, with a median of 290 characters and an average of 213. Entries the parser cannot date are dropped rather than dated by observation, and the listing shows its first page only. All 330 requests to www.fec.gov were answered, with none failing, and the registry notes record no delivery incidents. Since the previous assessment on 2026-10-30, which recorded 5 items with the most recent dated 2026-10-23, the item count is unchanged, the most recent date has moved to 2026-11-27, average length has fallen from 261 to 213 characters, and requests have risen from 327 to 330, all answered.
 
-_Model-written assessment of our own ingestion, generated 2026-10-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

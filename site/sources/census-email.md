@@ -58,7 +58,7 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 **delivering** — 14 item(s) in the last 14 days; most recent 2026-11-25, delivered by email.
 
-This label has held since 2026-09-28T16:01:47Z (UTC) and was last re-checked 2026-11-28T04:50:27Z (UTC).
+This label has held since 2026-09-28T16:01:47Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-10-30 | 2 |
 | 2026-10-31 | 0 |
 | 2026-11-01 | 0 |
 | 2026-11-02 | 1 |
@@ -123,11 +122,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
+| 2026-11-29 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Census Bureau bulletins are ingested by email from the project mailbox, with full item text carried in each message. The average item is 2,468 characters (median 2,448, range 952 to 4,504). In the last 14 days we ingested 10 items, the most recent dated 2026-10-29, and the mailbox recorded 10 bulletins with zero errors and zero refused messages. The subscription was registered on 2026-09-26 and ingestion began with the first poll after deployment; earlier bulletins are not backfilled. The registry lists Gate-3 coverage evaluation as pending and notes that the same news may also appear through census-newsroom and commerce-email. Since the previous assessment on 2026-09-29, which described four bulletins averaging 1,890 characters over a single day, the 14-day count is now 10 and the average item has risen to 2,468 characters.
+We ingest Census Bureau bulletins from census@subscriptions.census.gov through the email adapter, with full item text carried in each message and captured, DKIM verified, and archived at ingest. The subscription was registered on 2026-09-26 and ingestion began with the first poll after deploy; earlier bulletins are not backfilled. Over the last 14 days we ingested 14 items at 1.0 per day, the most recent dated 2026-11-25, with an average of 2,150 characters (median 2,124, range 1,545 to 3,025). Health reads delivering. The mailbox recorded 14 bulletins and 14 messages, with no errors, refused messages, or administrative messages. The registry notes that the same news may also appear through census-newsroom and commerce-email, that a copy at the same URL merges as corroboration, and that the Gate-3 coverage evaluation is pending. Since the previous assessment, the 14-day count rose from 10 to 14, the most recent item moved from 2026-10-29 to 2026-11-25, and the average fell from 2,468 to 2,150 characters, with the length range now 1,545 to 3,025 characters compared with 952 to 4,504.
 
-_Model-written assessment of our own ingestion, generated 2026-10-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
