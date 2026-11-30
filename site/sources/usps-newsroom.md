@@ -53,7 +53,7 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 **delivering** — 4 item(s) in the last 14 days; most recent 2026-11-24; 0 of 328 request(s) to about.usps.com returned no content.
 
-This label has held since 2026-10-30T19:01:08Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
+This label has held since 2026-10-30T19:01:08Z (UTC) and was last re-checked 2026-11-30T04:57:55Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -74,13 +74,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to about.usps.com | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-29T05:01:23.428+00:00 UTC.
+last answered request 2026-11-30T05:00:21.819+00:00 UTC.
 
 4 item(s) in the last 14 days; most recent 2026-11-24; 0 of 328 request(s) to about.usps.com returned no content.
 
 ### All time
 
-- **Our requests to about.usps.com, all time (since 2026-08-01):** 3,192 request(s) · 3,191 answered · 1 returned no content
+- **Our requests to about.usps.com, all time (since 2026-08-01):** 3,217 request(s) · 3,216 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to about.usps.com | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-31 | 0 | 25 | 189 |
 | 2026-11-01 | 0 | 26 | 191 |
 | 2026-11-02 | 0 | 24 | 173 |
 | 2026-11-03 | 0 | 26 | 172 |
@@ -119,12 +118,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 | 25 | 164 |
 | 2026-11-27 | 0 | 25 | 245 |
 | 2026-11-28 | 0 | 25 | 108 |
-| 2026-11-29 | 0 | 1 | 117 |
+| 2026-11-29 | 0 | 25 | 105 |
+| 2026-11-30 | 0 | 1 | 103 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest USPS Newsroom from its RSS feed, latestnews.rss, in feed-only mode. We keep each item's title and lede-paragraph description and do not fetch article pages. Feed links route through a JavaScript redirect interstitial that carries no article text, so full article text has not been extracted, and the registry records the extractability of the article pages as unknown. Descriptions in the current window ran from 134 to 553 characters, averaging 336 across five items; the previous assessment averaged 403 across two items. Over the past 14 days we measured five items at 0.36 per day, the most recent dated 2026-10-30, with health reading delivering. The previous assessment recorded two items at 0.14 per day, the most recent dated 2026-10-20. The feed carries no GUIDs, so the adapter derives item identity by resolving each link to its canonical article URL. All 326 requests to about.usps.com in the current measurement returned content.
+We ingest USPS Newsroom from its RSS feed (latestnews.rss) in feed-only mode, keeping each item's title and lede-paragraph description and not fetching article pages. The feed carries no GUIDs, so item identity is derived by resolving each link to its canonical article URL. Feed links route through a JavaScript redirect interstitial that carries no article text, so full article text has not been extracted, and the extractability of the article pages is recorded as unknown. Descriptions in the current 14-day window ran from 154 to 527 characters, with a median of 296 and an average of 318 across four items. We measured four items at 0.29 per day, the most recent dated 2026-11-24, with health reading delivering. Hourly polling of about.usps.com ran at roughly one request per hour across 328 requests, none recorded as failed and none returning no content. In the last seven days of daily records, the only item falls on 2026-11-24. Compared with the previous assessment, the item count in the window fell from five to four, the most recent item date moved from 2026-10-30 to 2026-11-24, the average description length fell from 336 to 318 characters, and the rate fell from 0.36 to 0.29 items per day.
 
-_Model-written assessment of our own ingestion, generated 2026-10-31 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-11-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

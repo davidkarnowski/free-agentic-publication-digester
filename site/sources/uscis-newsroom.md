@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 1 item(s) in the last 14 days; most recent 2026-11-23; 1 of 331 request(s) to www.uscis.gov returned no content.
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-11-23; 1 of 330 request(s) to www.uscis.gov returned no content.
 
-This label has held since 2026-11-23T15:58:00Z (UTC) and was last re-checked 2026-11-29T04:59:43Z (UTC).
+This label has held since 2026-11-23T15:58:00Z (UTC) and was last re-checked 2026-11-30T04:57:55Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -80,15 +80,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-23 |
 | Content length | 454 characters average, 454 median (shortest 454, longest 454) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.uscis.gov | 331 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 1 no response — 0.3% returned no content |
+| Our requests to www.uscis.gov | 330 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 1 no response — 0.3% returned no content |
 
-last answered request 2026-11-29T05:01:23.762+00:00 UTC.
+last answered request 2026-11-30T05:00:22.531+00:00 UTC.
 
-1 item(s) in the last 14 days; most recent 2026-11-23; 1 of 331 request(s) to www.uscis.gov returned no content.
+1 item(s) in the last 14 days; most recent 2026-11-23; 1 of 330 request(s) to www.uscis.gov returned no content.
 
 ### All time
 
-- **Our requests to www.uscis.gov, all time (since 2026-09-28):** 1,567 request(s) · 1,536 answered · 31 returned no content
+- **Our requests to www.uscis.gov, all time (since 2026-09-28):** 1,592 request(s) · 1,561 answered · 31 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.uscis.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-31 | 0 | 25 | 182 |
 | 2026-11-01 | 0 | 25 | 195 |
 | 2026-11-02 | 1 | 25 | 202 |
 | 2026-11-03 | 1 | 25 | 140 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 | 26 | 255 |
 | 2026-11-27 | 0 | 25 | 500 |
 | 2026-11-28 | 0 | 25 | 125 |
-| 2026-11-29 | 0 | 1 | 85 |
+| 2026-11-29 | 0 | 25 | 142 |
+| 2026-11-30 | 0 | 1 | 172 |
 
 ## Our ingestion assessment
 

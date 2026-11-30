@@ -65,7 +65,7 @@ Not ingested: the registry status of this source is planned. Ingestion statistic
 
 ### All time
 
-- **Our requests to api.congress.gov, all time (since 2026-08-01):** 3,200 request(s) · 3,177 answered · 23 returned no content
+- **Our requests to api.congress.gov, all time (since 2026-08-01):** 3,225 request(s) · 3,202 answered · 23 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -75,7 +75,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.congress.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-10-31 | 0 | 25 | 532 |
 | 2026-11-01 | 0 | 26 | 313 |
 | 2026-11-02 | 0 | 25 | 300 |
 | 2026-11-03 | 0 | 29 | 253 |
@@ -104,4 +103,5 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-26 | 0 | 24 | 315 |
 | 2026-11-27 | 0 | 25 | 299 |
 | 2026-11-28 | 0 | 25 | 239 |
-| 2026-11-29 | 0 | 1 | 293 |
+| 2026-11-29 | 0 | 25 | 247 |
+| 2026-11-30 | 0 | 1 | 222 |
