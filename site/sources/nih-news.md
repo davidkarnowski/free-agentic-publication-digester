@@ -56,7 +56,7 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 **delivering** — 4 item(s) in the last 14 days; most recent 2026-11-24; 10 of 342 request(s) to www.nih.gov returned no content.
 
-This label has held since 2026-11-04T16:57:38Z (UTC) and was last re-checked 2026-11-30T04:57:55Z (UTC).
+This label has held since 2026-11-04T16:57:38Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,13 +77,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.nih.gov | 342 request(s) · 332 answered · 0 declined (4xx) · 10 server declined (5xx) · 0 no response — 2.9% returned no content |
 
-last answered request 2026-11-30T05:00:22.257+00:00 UTC.
+last answered request 2026-12-01T05:00:13.977+00:00 UTC.
 
 4 item(s) in the last 14 days; most recent 2026-11-24; 10 of 342 request(s) to www.nih.gov returned no content.
 
 ### All time
 
-- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,031 request(s) · 3,021 answered · 10 returned no content
+- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,056 request(s) · 3,046 answered · 10 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nih.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-01 | 0 | 26 | 206 |
 | 2026-11-02 | 0 | 25 | 244 |
 | 2026-11-03 | 0 | 26 | 240 |
 | 2026-11-04 | 1 | 26 | 238 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-27 | 0 | 25 | 229 |
 | 2026-11-28 | 0 | 25 | 195 |
 | 2026-11-29 | 0 | 25 | 177 |
-| 2026-11-30 | 0 | 1 | 245 |
+| 2026-11-30 | 0 | 25 | 210 |
+| 2026-12-01 | 0 | 1 | 176 |
 
 ## Our ingestion assessment
 

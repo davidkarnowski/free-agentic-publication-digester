@@ -14,13 +14,13 @@ An automated, citation-bound, opinion-agnostic daily digest of official United S
 
 ## The last 7 days
 
+- [Daily Digest — 2026-11-30](2026-11-30.md) — The digest carries one recorded roll-call vote.
 - [Daily Digest — 2026-11-29](2026-11-29.md) — This is a short review: few publications were observed for this digest day, and none met the digest's summary rules, so there are no item summaries to draw on.
 - [Daily Digest — 2026-11-28](2026-11-28.md) — The digest carries 17 House and 4 Senate items from the Congressional Record, along with 6 Daily Digest entries and 2 Extensions of Remarks.
 - [Daily Digest — 2026-11-27](2026-11-27.md) — The digest carries eight bills introduced in the House and no congressional floor items or recorded votes.
 - [Daily Digest — 2026-11-26](2026-11-26.md) — The digest carries seven bills introduced in the Senate.
 - [Daily Digest — 2026-11-25](2026-11-25.md) — The digest carries 38 House and 4 Senate Congressional Record items, along with 44 House and 17 Senate bill introductions.
 - [Daily Digest — 2026-11-24](2026-11-24.md) — The digest carries 2 enrolled bills, HR 2478 and HR 973, concerning financial exploitation prevention and lithium-ion battery safety standards.
-- [Daily Digest — 2026-11-23](2026-11-23.md) — On the congressional side, the digest carries one bill introduced in the House and one measure agreed to in the Senate.
 
 ## Earlier days
 

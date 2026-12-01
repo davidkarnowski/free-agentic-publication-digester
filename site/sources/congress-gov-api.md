@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 425 item(s) in the last 14 days; most recent 2026-11-27; 0 of 326 request(s) to api.congress.gov returned no content.
+**delivering** — 357 item(s) in the last 14 days; most recent 2026-11-27; 0 of 326 request(s) to api.congress.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-11-30T04:57:55Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,18 +77,18 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 
 | Measure | Value |
 |---|---|
-| Items ingested | 425 in 14 days (30.36 per day) · most recent 2026-11-27 |
-| Content length | 449 characters average, 419 median (shortest 267, longest 1,558) |
+| Items ingested | 357 in 14 days (25.5 per day) · most recent 2026-11-27 |
+| Content length | 444 characters average, 418 median (shortest 267, longest 1,558) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to api.congress.gov | 326 request(s) · 326 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-30T05:00:23.006+00:00 UTC.
+last answered request 2026-12-01T05:00:14.530+00:00 UTC.
 
-425 item(s) in the last 14 days; most recent 2026-11-27; 0 of 326 request(s) to api.congress.gov returned no content.
+357 item(s) in the last 14 days; most recent 2026-11-27; 0 of 326 request(s) to api.congress.gov returned no content.
 
 ### All time
 
-- **Our requests to api.congress.gov, all time (since 2026-08-01):** 3,225 request(s) · 3,202 answered · 23 returned no content
+- **Our requests to api.congress.gov, all time (since 2026-08-01):** 3,250 request(s) · 3,227 answered · 23 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.congress.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-01 | 0 | 26 | 313 |
 | 2026-11-02 | 7 | 25 | 300 |
 | 2026-11-03 | 2 | 29 | 253 |
 | 2026-11-04 | 0 | 25 | 267 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-27 | 2 | 25 | 299 |
 | 2026-11-28 | 0 | 25 | 239 |
 | 2026-11-29 | 0 | 25 | 247 |
-| 2026-11-30 | 0 | 1 | 222 |
+| 2026-11-30 | 0 | 25 | 251 |
+| 2026-12-01 | 0 | 1 | 272 |
 
 ## Our ingestion assessment
 

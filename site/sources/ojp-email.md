@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-10-23, 38 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-10-23, 39 days ago (quiet past 7 days).
 
-This label has held since 2026-10-31T04:14:35Z (UTC) and was last re-checked 2026-11-30T04:57:55Z (UTC).
+This label has held since 2026-10-31T04:14:35Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -79,7 +79,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-10-23, 38 days ago (quiet past 7 days).
+Most recent item 2026-10-23, 39 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,6 +93,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-Office of Justice Programs bulletins arrive by GovDelivery email from three configured senders, all at public.govdelivery.com, and are stored in the project mailbox with DKIM verification. Delivery is a short teaser rather than full item text. Over the 14-day window we measured one item, a rate of 0.07 per day, at 120 characters. The mailbox records one bulletin message, with no administrative messages, errors, or refused deliveries, last received 2026-10-23 at 21:11 UTC. Health reads quiet at nine days since the last item. Ingestion began at the first poll after the 2026-09-26 registration, and earlier messages were not backfilled. The previous assessment recorded two bulletins at 0.14 per day, between 120 and 379 characters (median 250). The current window shows one item where the previous assessment showed two, and it does not include a 379-character item. We have not reconciled that difference. Gate-3 coverage evaluation remains pending, and the registry status is planned.
+We ingest Office of Justice Programs bulletins by GovDelivery email from three configured senders, all at public.govdelivery.com, and store them in the project mailbox with DKIM verification. Ingestion began at the first poll after the 2026-09-26 registration, and earlier messages were not backfilled. The registry status is planned at tier 3, and the Gate-3 coverage evaluation is still pending first ingested bulletins. Over the 14-day window we recorded no items and no mailbox messages, and health reads quiet. The most recent item is dated 2026-10-23, 39 days before this assessment. The current stats record no delivery mode. The previous assessment recorded delivery as a short teaser rather than full item text, one item of 120 characters in the window, and a last message received 2026-10-23 at 21:11 UTC. Since that assessment on 2026-11-01, the window item count has fallen from 1 to 0, the mailbox count has fallen from 1 to 0, and health has remained quiet. The difference between that assessment's count and an earlier count of two has not been reconciled.
 
-_Model-written assessment of our own ingestion, generated 2026-11-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-01 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

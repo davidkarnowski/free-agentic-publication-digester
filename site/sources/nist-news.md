@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-19, 11 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-19, 12 days ago (quiet past 7 days).
 
-This label has held since 2026-11-27T05:10:42Z (UTC) and was last re-checked 2026-11-30T04:57:55Z (UTC).
+This label has held since 2026-11-27T05:10:42Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -79,13 +79,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.nist.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-11-30T05:00:22.635+00:00 UTC.
+last answered request 2026-12-01T05:00:14.432+00:00 UTC.
 
-Most recent item 2026-11-19, 11 days ago (quiet past 7 days).
+Most recent item 2026-11-19, 12 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.nist.gov, all time (since 2026-07-30):** 3,261 request(s) · 3,255 answered · 6 returned no content
+- **Our requests to www.nist.gov, all time (since 2026-07-30):** 3,286 request(s) · 3,280 answered · 6 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nist.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-01 | 0 | 26 | 133 |
 | 2026-11-02 | 1 | 27 | 314 |
 | 2026-11-03 | 0 | 25 | 139 |
 | 2026-11-04 | 0 | 26 | 146 |
@@ -124,7 +123,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-27 | 0 | 25 | 125 |
 | 2026-11-28 | 0 | 25 | 125 |
 | 2026-11-29 | 0 | 25 | 114 |
-| 2026-11-30 | 0 | 1 | 220 |
+| 2026-11-30 | 0 | 25 | 129 |
+| 2026-12-01 | 0 | 1 | 165 |
 
 ## Our ingestion assessment
 

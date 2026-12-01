@@ -6,7 +6,7 @@
 
 # Bureau of Transportation Statistics (email)
 
-planned · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Transportation, Bureau of Transportation Statistics
+planned · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Transportation, Bureau of Transportation Statistics
 
 Official site: https://www.bts.gov/ · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 10 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-11-30, delivered by email.
 
-This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-11-30T04:57:55Z (UTC).
+This label has held since 2026-11-30T16:32:46Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,20 +68,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-11-20 |
-| Content length | 2,186 characters average, 2,186 median (shortest 854, longest 3,518) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-11-30 |
+| Content length | 1,831 characters average, 1,122 median (shortest 854, longest 3,518) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-20 |
+| Mailbox | 4 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-30 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-20, 10 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-11-30, delivered by email.
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-01 | 0 |
 | 2026-11-02 | 0 |
 | 2026-11-03 | 0 |
 | 2026-11-04 | 1 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
-| 2026-11-30 | 0 |
+| 2026-11-30 | 1 |
+| 2026-12-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Bureau of Transportation Statistics bulletins from btsnews@info.dot.gov through the email adapter, with full text carried in each message and captured, DKIM verified, and archived at ingest. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. Over the last 14 days we ingested 2 items at 0.14 per day, the most recent dated 2026-11-20, with an average of 2,186 characters (range 854 to 3,518). Health reads quiet, with the most recent item 9 days old. The mailbox recorded 2 bulletins and 2 messages, with no errors, refused messages, or administrative messages. The registry status is planned, and the Gate-3 coverage evaluation is still pending first ingested bulletins. Since the previous assessment, the item count is unchanged at 2, the most recent item moved from 2026-11-04 to 2026-11-20, the length range moved from 1,891 to 2,577 characters to 854 to 3,518, and health moved from delivering to quiet. The mailbox message count is now 2, down from 5 in the previous assessment; the measured data does not explain that change.
+We ingest Bureau of Transportation Statistics bulletins from btsnews@info.dot.gov through the email adapter. Full text is carried in each message, which is captured, DKIM verified, and archived at ingest. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is still pending first ingested bulletins. Over the 14-day window we ingested 3 items at 0.21 per day, most recently dated 2026-11-30, with an average of 1,831 characters, a median of 1,122, and a range of 854 to 3,518. The mailbox counters show 4 bulletins and 4 messages over the same window, with no errors, refused messages, or administrative messages. The measured data does not explain the difference between 3 items and 4 bulletins. Health reads delivering. Since the previous assessment on 2026-11-29, which recorded 2 items at 0.14 per day, most recently dated 2026-11-20, with an average of 2,186 characters and health reading quiet, the item count has risen from 2 to 3, the most recent item date has moved to 2026-11-30, the average has moved to 1,831 characters, the mailbox message count has risen from 2 to 4, and health has moved to delivering. The length range of 854 to 3,518 is unchanged.
 
-_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
