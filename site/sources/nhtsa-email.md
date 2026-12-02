@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-23T18:58:15Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -76,7 +76,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -88,7 +88,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-02 | 0 |
 | 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
@@ -118,11 +117,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
+| 2026-12-02 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-NHTSA bulletins reach the project mailbox through the email adapter from two GovDelivery sender lists, nhtsa@service.govdelivery.com and traffic_safety_marketing@service.govdelivery.com, under one entry activated 2026-10-01. Each bulletin carries the full item text, and DKIM is recorded at ingest. Measured lengths range from 702 to 785 characters, averaging 744. The 14-day window holds two bulletins, a rate of 0.14 per day, the most recent dated 2026-11-23. The mailbox shows two messages and two bulletins, with no administrative messages, errors, or refused messages; the last arrived 2026-11-23T18:56:57Z. Our measurements are not broken down by sender, and the registry notes state that the press-release list had not delivered as of activation. Health reads delivering. Compared with the 2026-11-22 assessment, which recorded two bulletins with lengths from 199 to 702 characters and a median of 450, with the most recent dated 2026-11-13 and health reading quiet, the bulletin count is unchanged, the most recent date moved to 2026-11-23, and the length range is now 702 to 785 characters.
+NHTSA bulletins reach the project mailbox through the email adapter from two GovDelivery sender lists, nhtsa@service.govdelivery.com and traffic_safety_marketing@service.govdelivery.com, under one entry activated 2026-10-01. Bulletins are delivered in full-text mode, and DKIM is recorded per message at ingest. The registry notes state that the press-release list had not delivered a bulletin as of activation, and that the Traffic Safety Marketing stream carries campaign and awareness content. Our measurements are not broken down by sender. The 14-day window now holds one bulletin, dated 2026-11-23 and measured at 785 characters, a rate of 0.07 per day. The mailbox shows one message and one bulletin, with no administrative messages, errors, or refused messages; the last arrived 2026-11-23T18:56:57Z. Compared with the 2026-11-24 assessment, which counted two bulletins with lengths from 702 to 785 characters, the 702-character bulletin no longer appears in the window, the rate fell from 0.14 to 0.07 per day, the most recent date is unchanged, and health moved from delivering to quiet as the item aged to 9 days.
 
-_Model-written assessment of our own ingestion, generated 2026-11-24 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

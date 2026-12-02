@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-23T21:24:31Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -83,7 +83,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-02 | 0 |
 | 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
@@ -125,11 +124,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
+| 2026-12-02 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-ATF News reaches us as GovDelivery bulletins from atf@service.govdelivery.com through the email adapter, with DKIM verified and raw RFC-5322 capture; bulletins carry the full item text. The registry status remains planned, though the subscription was confirmed 2026-07-29 and the registry notes call for activation on the first parsed bulletin. The 14-day window holds one bulletin, dated 2026-11-23 and measured at 622 characters, a rate of 0.07 per day. The mailbox shows one message and one bulletin, with no administrative messages, errors, or refused messages; the last message arrived 2026-11-23T21:12:24Z. There are no requests to report, so health is read from delivery recency alone and reads delivering. Compared with the 2026-10-31 assessment, which recorded one bulletin dated 2026-10-22 at 1,113 characters, the window's single bulletin is now dated 2026-11-23 and measures 622 characters, and health moved from quiet to delivering.
+ATF News reaches us as GovDelivery bulletins from atf@service.govdelivery.com through the email adapter, delivered in full-text mode with DKIM recorded at ingest. The subscription was confirmed 2026-07-29. The registry notes call for activation on the first parsed bulletin, and one has been parsed, but the registry status still reads planned. The 14-day window holds one bulletin, dated 2026-11-23 and measured at 622 characters, a rate of 0.07 per day. The mailbox shows one message and one bulletin, with no administrative messages, errors, or refused messages; the last message arrived 2026-11-23T21:12:24Z. The daily records from 2026-11-26 through 2026-12-02 show no items or requests. The registry notes record that the sibling web entry atf-news returns HTTP 403 to our identified client, and that this email account exists under a code different from the one first guessed. Compared with the 2026-11-24 assessment, the bulletin count, date, and length are unchanged, and health moved from delivering to quiet as the item aged to 9 days.
 
-_Model-written assessment of our own ingestion, generated 2026-11-24 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

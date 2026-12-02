@@ -6,7 +6,7 @@
 
 # OMB Statements of Administration Policy
 
-active · ingestion health: quiet · Executive · Tier 1 · HTML index · Executive Office of the President
+active · ingestion health: delivering · Executive · Tier 1 · HTML index · Executive Office of the President
 
 Official site: https://www.whitehouse.gov/omb/statements-of-administration-policy/ · All sources: [sources.md](../sources.md)
 
@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-10-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 11 days ago (quiet past 7 days).
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-01; 0 of 1323 request(s) to www.whitehouse.gov returned no content.
 
-This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-12-01T21:02:20Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -70,24 +70,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 102 request(s) (102 answered, 0 returned no content) · no items ingested
+Last 24 hours: 100 request(s) (100 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-20 |
-| Content length | 126 characters average, 126 median (shortest 126, longest 126) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-01 |
+| Content length | 116 characters average, 116 median (shortest 107, longest 126) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.whitehouse.gov | 1,319 request(s) · 1,319 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.whitehouse.gov | 1,323 request(s) · 1,323 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-01T05:00:15.063+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2026-12-02T05:00:16.629+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-Most recent item 2026-11-20, 11 days ago (quiet past 7 days).
+2 item(s) in the last 14 days; most recent 2026-12-01; 0 of 1323 request(s) to www.whitehouse.gov returned no content.
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 9,192 request(s) · 9,175 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 9,292 request(s) · 9,275 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-02 | 0 | 100 | 70 |
 | 2026-11-03 | 0 | 102 | 92 |
 | 2026-11-04 | 0 | 100 | 83 |
 | 2026-11-05 | 0 | 105 | 77 |
@@ -128,12 +127,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-28 | 0 | 100 | 76 |
 | 2026-11-29 | 0 | 100 | 70 |
 | 2026-11-30 | 0 | 102 | 80 |
-| 2026-12-01 | 0 | 4 | 196 |
+| 2026-12-01 | 1 | 100 | 93 |
+| 2026-12-02 | 0 | 4 | 54 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest OMB Statements of Administration Policy from the White House OMB listing through the html-index adapter in feed-only mode. Each record holds the statement's title, date, PDF link and the bill numbers its title names. The PDF is not fetched, so the position a statement states is not read by this entry. The registry records that SAPs are not printed in the Federal Register and are not listed in the White House news listing or the presidential-action feeds. Over the 14-day window we recorded one item, dated 2026-11-20, at 0.07 per day, and health currently reads quiet. Stored records measure 126 characters. All 1,322 requests to www.whitehouse.gov were answered, and none returned no content; the host is shared with four registered sources. Since the previous assessment on 2026-11-21, which recorded two items with the same most recent date, the window count has dropped from two to one, health has moved from delivering to quiet, average record length has risen from 104 to 126 characters, and the no-content count has fallen from one to zero.
+We ingest OMB Statements of Administration Policy from the White House OMB listing through the html-index adapter in feed-only mode. Each record holds the statement's title, date, PDF link, and the bill numbers its title names. The PDF is not fetched, so the position a statement states is not read by this entry. The registry records that SAPs are not printed in the Federal Register and do not appear in the White House news listing or the presidential-action feeds. Over the 14-day window we recorded two items, most recently dated 2026-12-01, at 0.14 per day, and health reads delivering. Stored records average 116 characters, with a range of 107 to 126. All 1,323 requests to www.whitehouse.gov were answered, with none returning no content; the host is shared with four registered sources. The previous assessment, dated 2026-11-29, recorded one item dated 2026-11-20 at 0.07 per day, with health reading quiet. Since then the window count has risen from one to two, the most recent date has moved to 2026-12-01, and health has moved from quiet to delivering. The registry notes state that a SAP withdrawn after we stored it remains stored.
 
-_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

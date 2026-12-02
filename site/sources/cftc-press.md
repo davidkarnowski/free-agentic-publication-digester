@@ -6,7 +6,7 @@
 
 # CFTC Press Releases
 
-active · ingestion health: quiet · Executive · Tier 2 · HTML index · Independent agency
+active · ingestion health: delivering · Executive · Tier 2 · HTML index · Independent agency
 
 Official site: https://www.cftc.gov/PressRoom/PressReleases · All sources: [sources.md](../sources.md)
 
@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-01; 0 of 330 request(s) to www.cftc.gov returned no content.
 
-This label has held since 2026-10-19T19:18:28Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-12-01T16:15:14Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-11-23 |
-| Content length | 104 characters average, 110 median (shortest 68, longest 129) |
+| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-01 |
+| Content length | 98 characters average, 104 median (shortest 68, longest 129) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.cftc.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-01T05:00:13.270+00:00 UTC.
+last answered request 2026-12-02T05:00:13.853+00:00 UTC.
 
-Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+5 item(s) in the last 14 days; most recent 2026-12-01; 0 of 330 request(s) to www.cftc.gov returned no content.
 
 ### All time
 
-- **Our requests to www.cftc.gov, all time (since 2026-08-01):** 3,240 request(s) · 3,240 answered · 0 returned no content
+- **Our requests to www.cftc.gov, all time (since 2026-08-01):** 3,265 request(s) · 3,265 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.cftc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-02 | 0 | 26 | 74 |
 | 2026-11-03 | 2 | 25 | 68 |
 | 2026-11-04 | 1 | 25 | 75 |
 | 2026-11-05 | 2 | 26 | 80 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-28 | 0 | 25 | 65 |
 | 2026-11-29 | 0 | 25 | 63 |
 | 2026-11-30 | 0 | 25 | 78 |
-| 2026-12-01 | 0 | 1 | 333 |
+| 2026-12-01 | 1 | 25 | 86 |
+| 2026-12-02 | 0 | 1 | 68 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the CFTC Press Releases index through the html-index adapter in feed-only mode, reading one HTML listing fetch per poll and no article pages. The source was activated on 2026-07-31. Each row of the press-release table states its date twice, as a machine-readable datetime attribute and as visible text, so every entry is dated by the publisher and none by observation. The stored text is the row itself, a headline with its release number, and the linked release body is not fetched. Over the 14-day window we recorded 4 items at 0.29 per day, the most recent dated 2026-11-17, with item text averaging 109 characters (range 84 to 132). The previous assessment recorded 3 items at 0.21 per day, the most recent dated 2026-10-19, and a 148-character average. All 335 requests to www.cftc.gov returned content, an error rate of 0.0 percent, compared with 329 successful requests and no errors in the previous window. The registry notes record the probes, the activation, and a table of about 37 releases, with no incidents. Health reads delivering, with the most recent item 2 days old.
+We ingest the CFTC Press Releases index through the html-index adapter in feed-only mode, reading one HTML listing fetch per poll and no article pages. The source was activated on 2026-07-31. Each row of the press-release table states its date as both a machine-readable datetime attribute and visible text, so every entry is dated by the publisher. The stored text is the row itself, a headline with its release number, and the linked release body is not fetched. Over the 14-day window we recorded five items at 0.36 per day, the most recent dated 2026-12-01. Item text averages 98 characters, with a median of 104 and a range of 68 to 129. All 330 requests to www.cftc.gov returned content, with no errors recorded. Health reads delivering. The previous assessment, dated 2026-11-19, recorded four items at 0.29 per day, the most recent dated 2026-11-17, with an average of 109 characters. Since then the window count has risen from four to five, the most recent date has moved to 2026-12-01, and the average length has fallen from 109 to 98 characters. The registry notes record a table of about 37 releases.
 
-_Model-written assessment of our own ingestion, generated 2026-11-19 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

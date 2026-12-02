@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-11-23 |
-| Content length | 120 characters average, 91 median (shortest 70, longest 229) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-11-23 |
+| Content length | 135 characters average, 107 median (shortest 70, longest 229) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to ofac.treasury.gov | 327 request(s) · 327 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to ofac.treasury.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-01T05:00:22.733+00:00 UTC.
+last answered request 2026-12-02T05:00:24.132+00:00 UTC.
 
-Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,610 request(s) · 1,610 answered · 0 returned no content
+- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,636 request(s) · 1,636 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to ofac.treasury.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-02 | 0 | 25 | 9268 |
 | 2026-11-03 | 0 | 25 | 9165 |
 | 2026-11-04 | 1 | 25 | 8920 |
 | 2026-11-05 | 1 | 26 | 8973 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-28 | 0 | 25 | 9191 |
 | 2026-11-29 | 0 | 25 | 9051 |
 | 2026-11-30 | 0 | 25 | 8981 |
-| 2026-12-01 | 0 | 1 | 8118 |
+| 2026-12-01 | 0 | 26 | 9036 |
+| 2026-12-02 | 0 | 1 | 9091 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest OFAC Recent Actions through the html-index adapter, which makes one listing fetch per poll and no article fetches, so the filtered index text is the content we hold. Entries we can date carry the publisher's own date; undated entries are dropped and never observation-dated. The registry records that OFAC retired its RSS feed on 2025-01-31 and that the recent-actions index remains. Five robots.txt requests on 2026-07-31 closed without a response, so the client fetched nothing until the source was activated on 2026-09-28, after robots.txt answered. Over the last 14 days we ingested 4 items, averaging 120 characters (range 70 to 229), the most recent dated 2026-11-23; none were recorded in the last 24 hours. All 328 requests to ofac.treasury.gov were answered, with no client errors, server errors, or empty responses. Coverage is limited to the first listing page, so more new entries between two hourly polls than that page holds would not be seen. Since the previous assessment, the 14-day count fell from 6 to 4, the most recent item moved from 2026-10-29 to 2026-11-23, and the average fell from 148 to 120 characters.
+We ingest OFAC Recent Actions through the html-index adapter, which makes one listing fetch per poll and no article fetches, so the filtered index text is the content we hold. Entries we can date carry the publisher's own date, and undated entries are dropped rather than observation-dated. The registry records that OFAC retired its RSS feed on 2025-01-31 and that the recent-actions index remains. Five robots.txt requests on 2026-07-31 closed without a response, so the client fetched nothing until the source was activated on 2026-09-28, after robots.txt answered. The 14-day window holds three items, most recently dated 2026-11-23, at 0.21 per day. Entry text averages 135 characters, with a median of 107 and a range of 70 to 229. Health reads quiet. All 329 requests to ofac.treasury.gov were answered, with no errors. Coverage is limited to the first listing page. The previous assessment, dated 2026-11-29, recorded four items averaging 120 characters, with the same most recent date. Since then the window count has fallen from four to three and the average has risen from 120 to 135 characters.
 
-_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

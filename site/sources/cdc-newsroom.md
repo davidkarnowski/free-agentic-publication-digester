@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-17, 14 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-17, 15 days ago (quiet past 7 days).
 
-This label has held since 2026-11-25T05:15:10Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-11-25T05:15:10Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,7 +71,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 27 request(s) (25 answered, 2 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -80,13 +80,13 @@ Last 24 hours: 27 request(s) (25 answered, 2 returned no content) · no items in
 | Items ingested | none in the last 14 days — most recent 2026-11-17 |
 | Our requests to www.cdc.gov | 332 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 4 no response — 1.2% returned no content |
 
-last answered request 2026-12-01T05:00:14.064+00:00 UTC.
+last answered request 2026-12-02T05:00:14.230+00:00 UTC.
 
-Most recent item 2026-11-17, 14 days ago (quiet past 7 days).
+Most recent item 2026-11-17, 15 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.cdc.gov, all time (since 2026-09-28):** 1,615 request(s) · 1,610 answered · 5 returned no content
+- **Our requests to www.cdc.gov, all time (since 2026-09-28):** 1,640 request(s) · 1,635 answered · 5 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.cdc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-02 | 0 | 25 | 251 |
 | 2026-11-03 | 0 | 25 | 215 |
 | 2026-11-04 | 0 | 25 | 176 |
 | 2026-11-05 | 0 | 27 | 229 |
@@ -125,7 +124,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-28 | 0 | 27 | 221 |
 | 2026-11-29 | 0 | 25 | 255 |
 | 2026-11-30 | 0 | 27 | 363 |
-| 2026-12-01 | 0 | 1 | 309 |
+| 2026-12-01 | 0 | 25 | 217 |
+| 2026-12-02 | 0 | 1 | 95 |
 
 ## Our ingestion assessment
 

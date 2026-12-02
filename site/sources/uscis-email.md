@@ -6,7 +6,7 @@
 
 # USCIS Updates (email)
 
-active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Homeland Security (USCIS)
+active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Homeland Security (USCIS)
 
 Official site: https://www.uscis.gov/newsroom · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-19, 12 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-01, delivered by email.
 
-This label has held since 2026-11-27T05:10:42Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-12-01T21:49:04Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,20 +67,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-19 |
-| Content length | 519 characters average, 519 median (shortest 519, longest 519) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-01 |
+| Content length | 388 characters average, 492 median (shortest 154, longest 519) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-30 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-01 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-19, 12 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-01, delivered by email.
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-02 | 0 |
 | 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
@@ -121,12 +120,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
-| 2026-12-01 | 0 |
+| 2026-12-01 | 2 |
+| 2026-12-02 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest USCIS Updates from subscription bulletins sent by uscis@messages.dhs.gov to the project mailbox, in full-text delivery mode, through the email adapter with raw capture and DKIM verification. The subscription was confirmed 2026-07-29; the registry status is active and the tier is 2. Over the 14-day window we recorded one bulletin of 519 characters, a rate of 0.07 per day, dated 2026-11-19, with the last message received at 21:38:51 UTC that day. The mailbox counters show one message, one bulletin, zero errors, and zero refused deliveries. Health is recorded as quiet, with the most recent item 9 days old. The registry notes state that this subscription's scope overlaps the uscis.gov newsroom page, so that comparison remains part of coverage accounting. They also record that the gate-3 coverage evaluation of the 2026-07-29 bulletins found one update, delivered as full text with its canonical URL. Compared with the previous assessment dated 2026-11-20, the window count, length, and most recent item date are unchanged. That assessment recorded health as delivering, with the item one day old.
+USCIS Updates reach us from uscis@messages.dhs.gov through the email adapter, delivered in full-text mode with DKIM recorded at ingest. The subscription was confirmed 2026-07-29, and the registry status is active at tier 2. A 2026-07-30 coverage evaluation of the 2026-07-29 bulletins found one update, delivered as full text with its canonical uscis.gov URL. The registry notes say this subscription's scope overlaps the uscis.gov newsroom page, so that comparison remains part of coverage accounting. Over the 14-day window we ingested three bulletins, a rate of 0.21 per day, with measured lengths from 154 to 519 characters, a median of 492, and an average of 388. Two of the bulletins arrived on 2026-12-01, and the hourly record for that day marks the 16:00 hour as high. The mailbox shows three messages and three bulletins, with no administrative messages, errors, or refused messages; the last arrived 2026-12-01T21:42:42Z. Compared with the 2026-11-28 assessment, which recorded one bulletin of 519 characters dated 2026-11-19 with health reading quiet, the window count rose from one to three, the most recent date moved to 2026-12-01, the shortest measured bulletin is now 154 characters, and health moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-11-28 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

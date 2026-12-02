@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-22T22:02:43Z (UTC) and was last re-checked 2026-12-01T04:57:32Z (UTC).
+This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -80,7 +80,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-23, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-02 | 1 |
 | 2026-11-03 | 3 |
 | 2026-11-04 | 1 |
 | 2026-11-05 | 0 |
@@ -122,11 +121,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
+| 2026-12-02 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our FSIS recall and public-health alert subscription is ingested by email, and the measured bulletins carried full item text (delivery mode email-full). Over the 14-day window we ingested 4 items at 0.29 per day, with the most recent dated 2026-11-22. The mailbox recorded 5 bulletins, with no administrative messages, errors, or refused deliveries. Item length ranged from 100 to 6,668 characters, averaging 2,056 with a median of 727. Among the seven daily records shown, only 2026-11-22 held an item; the other six days held none. The collector reports no consecutive errors, with its last successful cycle at 2026-11-23T04:48:22Z, and health reads delivering. Since the previous assessment on 2026-11-05, the 14-day item count fell from 15 to 4, the daily rate fell from 1.07 to 0.29, the most recent item moved from 2026-11-04 to 2026-11-22, the average length rose from 911 to 2,056 characters, the median rose from 189 to 727, and the maximum rose from 5,853 to 6,668. The registry notes record the subscription as confirmed on 2026-07-29 and a Gate-3 coverage evaluation on 2026-07-30 that reviewed a bulletin carrying its canonical fsis.usda.gov URL. No other incidents are recorded in the registry notes.
+FSIS recall and public-health alert bulletins reach us through the email adapter from usfsis@public.govdelivery.com, delivered in full-text mode with DKIM recorded at ingest. The subscription was confirmed 2026-07-29. A 2026-07-30 coverage evaluation of the 2026-07-29 bulletins found one recall or alert, delivered as full text with its canonical fsis.usda.gov URL. The 14-day window now holds two items, a rate of 0.14 per day, with the most recent dated 2026-11-23. Measured lengths range from 746 to 6,069 characters, with a median of 3,408. The mailbox shows two messages and two bulletins, with no administrative messages, errors, or refused messages; the last arrived 2026-11-23T14:51:17Z. The collector reports no consecutive errors. Health reads quiet, with the most recent item 9 days old, and the daily records from 2026-11-26 through 2026-12-02 show no items or requests. Compared with the 2026-11-23 assessment, the window count fell from 4 to 2, the mailbox bulletin count from 5 to 2, the rate from 0.29 to 0.14 per day, and the most recent date moved from 2026-11-22 to 2026-11-23. The length range is now 746 to 6,069 characters rather than 100 to 6,668, and health moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-23 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
