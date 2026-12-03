@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-24, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-24, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-24T15:50:33Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
+This label has held since 2026-12-02T05:06:50Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -84,7 +84,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-24, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-24, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
@@ -126,11 +125,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
+| 2026-12-03 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Treasury Inspector General for Tax Administration bulletins are ingested by the email adapter from tigta@service.govdelivery.com, delivering full item text with DKIM verification against the service.govdelivery.com domain. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. Bulletins do not contain web links, so the archived message itself is cited. In the current 14-day window, two items were recorded, with the most recent on 2026-11-24, at a rate of 0.14 items per day. The average item length is 1,560 characters. The mailbox has received two bulletins, with the last message on 2026-11-24. No delivery incidents, errors, or refused deliveries have been reported. Compared to the 2026-11-17 assessment, which reported one item on 2026-11-16 at 0.07 per day, this assessment shows an increased item count and slightly different character statistics, while the health status remains delivering.
+We ingest Treasury Inspector General for Tax Administration bulletins sent by tigta@service.govdelivery.com through the email adapter, in email-full mode, with DKIM verified against the service.govdelivery.com domain, which is the delivery platform's domain rather than the agency's. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The bulletins carry no link to a web copy, so the archived message itself is the cited item. The registry notes state that a copy delivered to the junk folder would be refused, while the inbox rule labels and ingests it. The registry status is active. In the 14-day window we recorded one item, dated 2026-11-24, at 0.07 per day, measuring 1,609 characters. The mailbox holds one bulletin and one message, with zero errors and zero refused messages. Health reads quiet, nine days after the last item. Compared with the 2026-11-25 assessment, which recorded two items at 0.14 per day with an average length of 1,560 characters and health reading delivering, the window now holds one item, the rate is 0.07 per day, the average length is 1,609 characters, and health has changed to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-25 by gemini-2.5-flash, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

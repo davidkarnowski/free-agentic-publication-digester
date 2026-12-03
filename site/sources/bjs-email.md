@@ -6,7 +6,7 @@
 
 # Bureau of Justice Statistics (email)
 
-planned · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Justice, Office of Justice Programs, Bureau of Justice Statistics
+planned · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Justice, Office of Justice Programs, Bureau of Justice Statistics
 
 Official site: https://bjs.ojp.gov/ · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-19, 13 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
-This label has held since 2026-11-27T05:10:42Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
+This label has held since 2026-12-02T21:56:51Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,20 +68,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-19 |
-| Content length | 1,773 characters average, 1,773 median (shortest 1,773, longest 1,773) |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-02 |
+| Content length | 684 characters average, 684 median (shortest 684, longest 684) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-24 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-02 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-19, 13 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
-| 2026-12-02 | 0 |
+| 2026-12-02 | 1 |
+| 2026-12-03 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Bureau of Justice Statistics bulletins sent by juststats@public.govdelivery.com to the project mailbox, in full-text delivery mode, through the email adapter with raw capture and DKIM verification. The subscription was confirmed through the publisher's signup flow and registered on 2026-09-26; ingestion began at the first poll after deployment, and earlier bulletins were not backfilled. The registry status remains planned and gate-3 coverage evaluation is pending. The registry measure records one item in the 14-day window, 1,773 characters, a rate of 0.07 per day, dated 2026-11-19. The mailbox counters record two bulletins and two messages, the last received 2026-11-24 at 21:50:32 UTC, with zero administrative messages, errors, or refused deliveries. The two measures differ, and the registry block does not record the cause. Health is recorded as quiet, with the most recent item 9 days old. The registry notes list justice-email and justice-newsroom as related entries. Compared with the previous assessment dated 2026-11-12, which recorded two bulletins dated 2026-11-12 with a median length of 711 characters and health as delivering, the item date moved to 2026-11-19 and the length is now 1,773 characters.
+We ingest Bureau of Justice Statistics bulletins sent by juststats@public.govdelivery.com through the email adapter, in email-full mode, with raw capture and DKIM verification at ingest. The subscription was registered on 2026-09-26, and ingestion began at the first poll after deployment. Earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. In the 14-day window we recorded one item, dated 2026-12-02, measuring 684 characters, at 0.07 per day. The mailbox holds two bulletins and two messages, the last received 2026-12-02 at 21:43:36 UTC, with zero errors and zero refused messages. Health reads delivering. The registry notes list justice-email and justice-newsroom as related entries that can publish the same news. Compared with the 2026-11-28 assessment, which recorded one item dated 2026-11-19 at 1,773 characters with health reading quiet, the item date has moved to 2026-12-02, the length is now 684 characters, and health has changed to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-11-28 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

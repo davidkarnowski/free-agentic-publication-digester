@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-24, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-24, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-10T18:05:09Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
+This label has held since 2026-12-02T05:06:50Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -83,7 +83,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-24, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-24, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
@@ -125,11 +124,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
+| 2026-12-03 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest DOE Office of Indian Energy bulletins from indianenergy@public.govdelivery.com through the email adapter, with DKIM verification, raw capture, and full item text delivered inline. Registration was 2026-09-26; earlier bulletins were not backfilled. The registry status is planned, with coverage evaluation pending. The 14-day window holds two bulletins at 0.14 per day, measuring 294 and 2,090 characters (median and average 1,192). The mailbox recorded two bulletin messages, with zero administrative messages, zero errors, and zero refused deliveries. The most recent bulletin is dated 2026-11-10, arriving at 17:53 UTC, and health reads delivering. Since the 2026-11-07 assessment, which measured two bulletins from 1,737 to 2,090 characters (average 1,914) with the most recent dated 2026-10-29 and health reading quiet, the count and rate are unchanged, the most recent date moved to 2026-11-10, health now reads delivering, and the window's shortest bulletin is now 294 characters.
+We ingest DOE Office of Indian Energy bulletins sent by indianenergy@public.govdelivery.com through the email adapter, with DKIM verification, raw capture, and full item text in each message. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. The registry lists energy-newsroom as a related entry. In the 14-day window we recorded two items, a rate of 0.14 per day, with lengths from 305 to 328 characters (median and average 316). The most recent item is dated 2026-11-24, and no items were recorded in the last 24 hours. The mailbox holds three bulletins and three messages, the last received 2026-12-01 at 20:29:04 UTC, with zero errors and zero refused messages. Health reads quiet, nine days after the last item. Compared with the 2026-11-11 assessment, which recorded two bulletins measuring 294 and 2,090 characters, with the most recent dated 2026-11-10 and health reading delivering, the count and rate are unchanged, the most recent date has moved to 2026-11-24, the lengths now fall between 305 and 328 characters, and health has changed to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

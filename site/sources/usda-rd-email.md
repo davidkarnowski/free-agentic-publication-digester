@@ -6,7 +6,7 @@
 
 # USDA Rural Development (email)
 
-planned · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Agriculture, Rural Development
+planned · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Agriculture, Rural Development
 
 Official site: https://www.rd.usda.gov/ · All sources: [sources.md](../sources.md)
 
@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 3 item(s) in the last 14 days; most recent 2026-11-25, delivered by email.
+**quiet** — Most recent item 2026-11-25, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-11-13T21:46:49Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
+This label has held since 2026-11-13T21:46:49Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -76,14 +76,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-11-25 |
-| Content length | 2,235 characters average, 2,561 median (shortest 1,346, longest 2,798) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-11-25 |
+| Content length | 2,680 characters average, 2,680 median (shortest 2,561, longest 2,798) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 4 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-25 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-25 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-3 item(s) in the last 14 days; most recent 2026-11-25, delivered by email.
+Most recent item 2026-11-25, 8 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
@@ -125,6 +124,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
+| 2026-12-03 | 0 |
 
 ## Our ingestion assessment
 

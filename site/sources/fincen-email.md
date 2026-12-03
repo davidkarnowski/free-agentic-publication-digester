@@ -6,7 +6,7 @@
 
 # FinCEN Updates (email)
 
-planned · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of the Treasury (FinCEN)
+planned · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of the Treasury (FinCEN)
 
 Official site: https://www.fincen.gov/news-room · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
-This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
+This label has held since 2026-12-02T15:50:40Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,20 +68,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-23 |
-| Content length | 830 characters average, 830 median (shortest 830, longest 830) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-02 |
+| Content length | 704 characters average, 704 median (shortest 578, longest 830) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-23 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-02 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-23, 9 days ago (quiet past 7 days).
+2 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 2 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
-| 2026-12-02 | 0 |
+| 2026-12-02 | 1 |
+| 2026-12-03 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest FinCEN Updates from GovDelivery bulletins that arrive at the project mailbox from fincenupdates@public.govdelivery.com. Each message carries the full item text. The email adapter captures the raw RFC-5322 message and verifies DKIM before parsing, so no article fetch is made. The registry status remains planned, and the subscription was confirmed 2026-07-29. The 14-day window holds one item, dated 2026-11-23 and measuring 830 characters, at 0.07 per day. Health reads quiet because the item is 9 days old. The mailbox counter records one bulletin message, with no errors and no refused messages, the last received 2026-11-23T18:56:57Z. The previous assessment, dated 2026-11-18, measured four items averaging 883 characters, with the most recent dated 2026-11-17, and its mailbox counter read four bulletin messages. Since then the window count has fallen from four to one, the most recent date has moved to 2026-11-23, and health has moved from delivering to quiet.
+We ingest FinCEN Updates from GovDelivery bulletins sent by fincenupdates@public.govdelivery.com to the project mailbox. Each message carries the full item text. The email adapter captures the raw RFC-5322 message and verifies DKIM at ingest, so no article fetch is made. The registry status remains planned, and the subscription was confirmed on 2026-07-29. Over the 14-day window we recorded 2 items at 0.14 per day, the most recent dated 2026-12-02. Item lengths ranged from 578 to 830 characters, with a median of 704. The mailbox counter records 2 messages and 2 bulletins, with no errors and no refused messages, the last received 2026-12-02T15:38:04Z. Health reads delivering. The previous assessment, dated 2026-12-02, recorded 1 item dated 2026-11-23 at 830 characters, a rate of 0.07 per day, one bulletin message, and a quiet health reading. Since then the window count has risen from 1 to 2, the most recent date has moved to 2026-12-02, and health has moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -6,7 +6,7 @@
 
 # SelectUSA (email)
 
-active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Commerce (International Trade Administration)
+active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Commerce (International Trade Administration)
 
 Official site: https://www.trade.gov/selectusa · All sources: [sources.md](../sources.md)
 
@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-18, 14 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
-This label has held since 2026-11-26T05:06:08Z (UTC) and was last re-checked 2026-12-02T04:46:07Z (UTC).
+This label has held since 2026-12-02T19:43:20Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,18 +72,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-11-18 |
-| Mailbox | no message from this sender in the last 14 days |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-02 |
+| Content length | 17,810 characters average, 17,810 median (shortest 17,810, longest 17,810) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-02 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-18, 14 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
 ### All time
 
@@ -95,7 +97,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-03 | 0 |
 | 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
@@ -124,12 +125,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
-| 2026-12-02 | 0 |
+| 2026-12-02 | 1 |
+| 2026-12-03 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-SelectUSA bulletins are ingested through the email adapter from two sender addresses, selectusa@public.govdelivery.com and selectusa@email.trade.gov, with both listed on this one entry. Each raw message is captured, and DKIM is recorded per message at ingest. The subscription was activated on 2026-10-01 on observed delivery. Delivery mode is email-full, so each bulletin carries the full item text, and there are no HTTP requests to report. Over the 14-day window we recorded 1 bulletin, at a rate of 0.07 per day. It was delivered on 2026-11-18 at 17:05:46Z, nine days before the measurement, and its length was 17,384 characters. The mailbox shows 1 bulletin with no errors, refusals, or administrative messages. The previous assessment, dated 2026-11-19, recorded 2 bulletins with lengths from 236 to 501 characters (median 368) and a rate of 0.14 per day. Since then, the most recent delivery date has moved to 2026-11-18, the length of the current bulletin is well above the earlier range, and the rate has fallen to 0.07 per day. Health now reads quiet, because the most recent item is more than seven days old. The registry notes record the activation with no incidents.
+We ingest SelectUSA bulletins through the email adapter from two sender addresses, selectusa@public.govdelivery.com and selectusa@email.trade.gov, both listed on this entry; each raw message is captured and DKIM is recorded per message at ingest. The source was activated on 2026-10-01 on observed delivery, in email-full mode, so each bulletin carries the full item text. In the 14-day window ending 2026-12-03 we hold one bulletin, dated 2026-12-02 and measuring 17,810 characters, at 0.07 per day. The measured record does not break the item down by sender. The mailbox shows one message with no errors, administrative messages, or refused messages, and health reads delivering. The previous assessment, dated 2026-11-27, recorded one bulletin dated 2026-11-18 at 17,384 characters, with health quiet. Since then the most recent date has moved from 2026-11-18 to 2026-12-02, the length has risen by 426 characters, the rate is unchanged, and health has moved from quiet to delivering. The registry notes record the activation with no incidents.
 
-_Model-written assessment of our own ingestion, generated 2026-11-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
