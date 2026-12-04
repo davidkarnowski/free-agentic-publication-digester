@@ -6,7 +6,7 @@
 
 # DOJ COPS Office (email)
 
-planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Justice, Office of Community Oriented Policing Services
+planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Justice, Office of Community Oriented Policing Services
 
 Official site: https://cops.usdoj.gov/ · All sources: [sources.md](../sources.md)
 
@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-11, 22 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-03, delivered by email.
 
-This label has held since 2026-11-19T05:06:27Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
+This label has held since 2026-12-03T16:52:14Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -70,18 +70,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-11-11 |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-24 |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-03 |
+| Content length | 3,003 characters average, 3,003 median (shortest 3,003, longest 3,003) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-03 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-11, 22 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-03, delivered by email.
 
 ### All time
 
@@ -93,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-04 | 1 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
 | 2026-11-07 | 0 |
@@ -122,12 +123,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
-| 2026-12-03 | 0 |
+| 2026-12-03 | 1 |
+| 2026-12-04 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our email adapter ingests the DOJ COPS Office GovDelivery bulletins in full-text delivery mode, from copsdonotreply@service.govdelivery.com and copsusdoj@service.govdelivery.com, with DKIM verify-and-archive capture. The registry entry is planned, tier 3, and was registered 2026-09-26. Ingestion began from the first poll after deploy, and bulletins sent before that were not backfilled. In the 14-day window we recorded two bulletins, measuring 625 and 639 characters with a median of 632, a rate of 0.14 per day. The most recent bulletin was delivered 2026-11-11, nine days before this assessment, and health status reads quiet. The mailbox counters show two messages, two bulletins, zero administrative messages, zero errors, and zero refused deliveries, with the last message received 2026-11-11 at 15:55 UTC. Compared with the previous assessment, the window no longer contains the 417- and 659-character bulletins from 2026-10-21, and the two bulletins now recorded are different items. The registry entry still lists the gate-3 coverage evaluation as pending, and it names justice-email and justice-newsroom as related entries that can publish the same news.
+We ingest DOJ COPS Office bulletins by GovDelivery email from copsdonotreply@service.govdelivery.com and copsusdoj@service.govdelivery.com, in full-text delivery mode, with DKIM verification and raw capture. Registration was 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned at tier 3, the Gate-3 coverage evaluation is pending, and justice-email and justice-newsroom are listed as related entries. The 14-day window holds one item measuring 3,003 characters, at a rate of 0.07 per day, dated 2026-12-03, and health reads delivering. The mailbox counters record two bulletins and two messages in the window, with no errors and no refused deliveries. That bulletin count differs from the single measured item, and this assessment does not reconcile the two. Since the 2026-11-20 assessment, the window count has fallen from two bulletins to one, the rate has halved from 0.14 to 0.07, and the earlier bulletins measuring 625 and 639 characters are no longer in the window. The most recent date has moved from 2026-11-11 to 2026-12-03, and health has moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-11-20 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

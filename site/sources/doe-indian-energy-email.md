@@ -6,7 +6,7 @@
 
 # DOE Office of Indian Energy (email)
 
-planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Energy, Office of Indian Energy Policy and Programs
+planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Energy, Office of Indian Energy Policy and Programs
 
 Official site: https://www.energy.gov/indianenergy · All sources: [sources.md](../sources.md)
 
@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-24, 9 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-03, delivered by email.
 
-This label has held since 2026-12-02T05:06:50Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
+This label has held since 2026-12-03T20:21:51Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -70,20 +70,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-11-24 |
-| Content length | 316 characters average, 316 median (shortest 305, longest 328) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-03 |
+| Content length | 291 characters average, 305 median (shortest 241, longest 328) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-01 |
+| Mailbox | 4 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-03 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-24, 9 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-03, delivered by email.
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
 | 2026-11-07 | 0 |
@@ -124,12 +123,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
-| 2026-12-03 | 0 |
+| 2026-12-03 | 1 |
+| 2026-12-04 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest DOE Office of Indian Energy bulletins sent by indianenergy@public.govdelivery.com through the email adapter, with DKIM verification, raw capture, and full item text in each message. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. The registry lists energy-newsroom as a related entry. In the 14-day window we recorded two items, a rate of 0.14 per day, with lengths from 305 to 328 characters (median and average 316). The most recent item is dated 2026-11-24, and no items were recorded in the last 24 hours. The mailbox holds three bulletins and three messages, the last received 2026-12-01 at 20:29:04 UTC, with zero errors and zero refused messages. Health reads quiet, nine days after the last item. Compared with the 2026-11-11 assessment, which recorded two bulletins measuring 294 and 2,090 characters, with the most recent dated 2026-11-10 and health reading delivering, the count and rate are unchanged, the most recent date has moved to 2026-11-24, the lengths now fall between 305 and 328 characters, and health has changed to quiet.
+We ingest DOE Office of Indian Energy bulletins by email from indianenergy@public.govdelivery.com through the email adapter, with full item text, DKIM verification, and raw capture. Registration was 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned at tier 3, the Gate-3 coverage evaluation is pending, and energy-newsroom is listed as a related entry. The 14-day window holds three items measuring 241 to 328 characters, averaging 291 with a median of 305, at a rate of 0.21 per day. The most recent is dated 2026-12-03, and health reads delivering. The mailbox counters record four bulletins and four messages, with no errors and no refused messages. The bulletin count is one above the measured window count, and this assessment does not reconcile the two. Since the previous assessment dated 2026-12-03, the window count has risen from two items to three, the rate has risen from 0.14 to 0.21, and the most recent date has moved from 2026-11-24 to 2026-12-03. Health has moved from quiet to delivering, and the mailbox has risen from three bulletins to four. The shortest item measures 241 characters, below the earlier 305-character minimum.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

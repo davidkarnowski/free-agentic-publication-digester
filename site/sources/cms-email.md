@@ -6,7 +6,7 @@
 
 # CMS Newsroom (email)
 
-active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Health and Human Services (CMS)
+active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Health and Human Services (CMS)
 
 Official site: https://www.cms.gov/newsroom · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-25, 8 days ago (quiet past 7 days).
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-03, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
+This label has held since 2026-12-03T16:21:30Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,20 +67,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-25 |
-| Content length | 961 characters average, 961 median (shortest 961, longest 961) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-03 |
+| Content length | 1,116 characters average, 1,116 median (shortest 961, longest 1,271) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-25 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-03 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-25, 8 days ago (quiet past 7 days).
+2 item(s) in the last 14 days; most recent 2026-12-03, delivered by email.
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-04 | 0 |
 | 2026-11-05 | 1 |
 | 2026-11-06 | 1 |
 | 2026-11-07 | 0 |
@@ -121,12 +120,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
-| 2026-12-03 | 0 |
+| 2026-12-03 | 1 |
+| 2026-12-04 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-CMS Newsroom bulletins are ingested by email with full text carried in each message, DKIM-verified and archived. Over the 14-day window we ingested 1 item, a rate of 0.07 per day, with the most recent dated 2026-10-29. The mailbox recorded 1 bulletin, with no errors or refused deliveries. The single measured item was 1,375 characters. None of the daily records shown for 2026-10-30 through 2026-11-05 contain an item. The collector reports no consecutive errors, and health reads delivering, with 7 days since the last item. Since the previous assessment on 2026-10-06, the 14-day count fell from 2 items at 0.14 per day, and the most recent item moved from 2026-10-01 to 2026-10-29. The previous length range of 1,264 to 1,541 characters includes the current item's length. The registry notes record that the HHS departmental subscription was awaiting email confirmation and that other related lists were confirmed but not yet registered.
+We ingest CMS Newsroom bulletins by email from cmslists@subscriptions.cms.hhs.gov through the project mailbox, with raw capture, DKIM verification, and full item text in each message. The registry notes record the subscription as confirmed on 2026-07-29 and as a sibling of the planned cms-newsroom web entry. The HHS departmental subscription was still awaiting email confirmation, and other related lists were confirmed but not yet registered. The 14-day window holds two bulletins measuring 961 and 1,271 characters, averaging 1,116, at a rate of 0.14 per day. The most recent is dated 2026-12-03. The mailbox records two bulletins and two messages, with no errors and no refused deliveries, and health reads delivering. Since the 2026-11-05 assessment, the window count has risen from one item to two, the rate has doubled from 0.07 to 0.14, and the most recent date has moved from 2026-10-29 to 2026-12-03. The earlier 1,375-character item now falls outside the window. Health read delivering at both assessments.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-25, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-25, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-13T21:46:49Z (UTC) and was last re-checked 2026-12-03T04:51:51Z (UTC).
+This label has held since 2026-12-03T05:12:30Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -76,14 +76,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-11-25 |
-| Content length | 2,680 characters average, 2,680 median (shortest 2,561, longest 2,798) |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-25 |
+| Content length | 2,561 characters average, 2,561 median (shortest 2,561, longest 2,561) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-25 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-11-25 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-25, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-25, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-04 | 0 |
 | 2026-11-05 | 0 |
 | 2026-11-06 | 0 |
 | 2026-11-07 | 0 |
@@ -125,11 +124,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
 | 2026-12-03 | 0 |
+| 2026-12-04 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-USDA Rural Development bulletins reach the project mailbox from three configured sender addresses, and the email adapter ingests them with full item text, DKIM verification, and raw capture. Registration was 2026-09-26, and earlier bulletins were not backfilled. In the 14-day window we recorded two items, a rate of 0.14 per day, measuring 2,182 and 8,537 characters (average 5,360), with the most recent dated 2026-11-13 and its message arriving at 21:41 UTC that day. The mailbox records two bulletin messages in the window, with zero administrative messages, zero errors, and zero refused deliveries, and health reads delivering. Compared with the 2026-11-11 assessment, the item count and rate are unchanged. The most recent item has advanced from 2026-11-02 to 2026-11-13, and the mailbox count is now two messages where that assessment recorded three. One item's length is now recorded as 2,182 characters, where that assessment recorded 4,320. The registry status is planned, and Gate-3 coverage evaluation remains pending the first ingested bulletins.
+We ingest USDA Rural Development bulletins by email from three configured sender addresses, through the project mailbox, with full item text, DKIM verification, and raw capture. Registration was 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, the Gate-3 coverage evaluation is pending first ingested bulletins, and agriculture-email is listed as a related entry. The 14-day window holds one item measuring 2,561 characters, at a rate of 0.07 per day, dated 2026-11-25. Health reads quiet, nine days after that item. The daily activity for 2026-11-28 through 2026-12-04 records no items. The mailbox counters show two bulletins and two messages in the window, with no errors and no refused deliveries, while the measured window counts one item; this assessment does not reconcile the two counts. Since the 2026-11-14 assessment, the window count has fallen from two items to one, the rate has halved from 0.14 to 0.07, the most recent date has moved from 2026-11-13 to 2026-11-25, and health has moved from delivering to quiet. The two earlier items, measuring 2,182 and 8,537 characters, are no longer in the window.
 
-_Model-written assessment of our own ingestion, generated 2026-11-14 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
