@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 23 item(s) in the last 14 days; most recent 2026-12-03; 0 of 330 request(s) to www.fema.gov returned no content.
+**delivering** — 24 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.fema.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 23 in 14 days (1.64 per day) · most recent 2026-12-03 |
-| Content length | 524 characters average, 508 median (shortest 226, longest 984) |
+| Items ingested | 24 in 14 days (1.71 per day) · most recent 2026-12-04 |
+| Content length | 514 characters average, 499 median (shortest 226, longest 984) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.fema.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-04T05:00:17.941+00:00 UTC.
+last answered request 2026-12-05T05:00:12.251+00:00 UTC.
 
-23 item(s) in the last 14 days; most recent 2026-12-03; 0 of 330 request(s) to www.fema.gov returned no content.
+24 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.fema.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,323 request(s) · 3,277 answered · 46 returned no content
+- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,349 request(s) · 3,303 answered · 46 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fema.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-05 | 0 | 26 | 171 |
 | 2026-11-06 | 1 | 25 | 146 |
 | 2026-11-07 | 0 | 25 | 113 |
 | 2026-11-08 | 0 | 26 | 140 |
@@ -125,7 +124,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 1 | 25 | 159 |
 | 2026-12-02 | 4 | 26 | 175 |
 | 2026-12-03 | 1 | 25 | 183 |
-| 2026-12-04 | 0 | 1 | 115 |
+| 2026-12-04 | 1 | 26 | 161 |
+| 2026-12-05 | 0 | 1 | 168 |
 
 ## Our ingestion assessment
 

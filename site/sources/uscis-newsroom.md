@@ -6,7 +6,7 @@
 
 # USCIS Newsroom
 
-active · ingestion health: quiet · Executive · Tier 2 · HTML index · Department of Homeland Security
+active · ingestion health: delivering · Executive · Tier 2 · HTML index · Department of Homeland Security
 
 Official site: https://www.uscis.gov/newsroom · All sources: [sources.md](../sources.md)
 
@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 11 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.uscis.gov returned no content.
 
-This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
+This label has held since 2026-12-04T21:07:57Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-23 |
-| Content length | 454 characters average, 454 median (shortest 454, longest 454) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-04 |
+| Content length | 439 characters average, 454 median (shortest 350, longest 514) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.uscis.gov | 332 request(s) · 332 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.uscis.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-04T05:00:18.088+00:00 UTC.
+last answered request 2026-12-05T05:00:12.654+00:00 UTC.
 
-Most recent item 2026-11-23, 11 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.uscis.gov returned no content.
 
 ### All time
 
-- **Our requests to www.uscis.gov, all time (since 2026-09-28):** 1,693 request(s) · 1,662 answered · 31 returned no content
+- **Our requests to www.uscis.gov, all time (since 2026-09-28):** 1,717 request(s) · 1,686 answered · 31 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.uscis.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-05 | 0 | 26 | 149 |
 | 2026-11-06 | 1 | 25 | 237 |
 | 2026-11-07 | 0 | 25 | 137 |
 | 2026-11-08 | 0 | 26 | 137 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 0 | 26 | 173 |
 | 2026-12-02 | 0 | 25 | 205 |
 | 2026-12-03 | 0 | 25 | 185 |
-| 2026-12-04 | 0 | 1 | 138 |
+| 2026-12-04 | 2 | 24 | 186 |
+| 2026-12-05 | 0 | 1 | 369 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the USCIS Newsroom through the HTML index adapter in feed-only mode, polling the /newsroom/news-releases/ path without fetching article pages. No RSS or Atom feed is advertised, and the 10-second crawl-delay in robots.txt is honored. The adapter reads the listing's first page only, filters sidebar links by the index path, and drops entries without a readable date. The window holds one item, dated 2026-11-23 and measuring 454 characters, a rate of 0.07 per day. Health reads quiet because that item is 9 days old. All 332 requests to www.uscis.gov returned content. The previous assessment, dated 2026-11-24, recorded the same item with the same date and length, reported 334 requests with one returning no content, and read delivering. Since then health has moved from delivering to quiet, and the no-content count has fallen from one to zero. The uscis-email sibling entry remains active alongside it.
+We ingest the USCIS Newsroom through the HTML index adapter in feed-only mode, polling the /newsroom/news-releases/ path without fetching article pages. No RSS or Atom feed is advertised, and the registry notes record that a guessed feed path returned 404. The 10-second crawl-delay in robots.txt is honored. The adapter reads the listing's first page only, keeps entries under the index path, and drops entries without a readable date, so entries that move off the first page between polls are not seen. The 14-day window holds 3 items, a rate of 0.21 per day, with the most recent dated 2026-12-04. The daily activity shows two items, both dated 2026-12-04. Items average 439 characters, with a range of 350 to 514, because delivery is the feed's own summary. Of 330 requests to www.uscis.gov, all were answered and 0 returned no content. The registry notes describe probes and activation and record no delivery incident. Since the previous assessment, the item count rose from 1 to 3, the most recent date moved from 2026-11-23 to 2026-12-04, health moved from quiet to delivering, and the request count is 330 against the 332 previously recorded. The uscis-email sibling entry remains active alongside it.
 
-_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

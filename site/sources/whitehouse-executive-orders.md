@@ -6,7 +6,7 @@
 
 # White House Executive Orders
 
-active · ingestion health: quiet · Executive · Tier 1 · RSS feed · Executive Office of the President
+active · ingestion health: delivering · Executive · Tier 1 · RSS feed · Executive Office of the President
 
 Official site: https://www.whitehouse.gov/presidential-actions/executive-orders/ · All sources: [sources.md](../sources.md)
 
@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-20, 14 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-04; 0 of 1324 request(s) to www.whitehouse.gov returned no content.
 
-This label has held since 2026-11-28T05:08:52Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
+This label has held since 2026-12-05T02:05:54Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,22 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 105 request(s) (105 answered, 0 returned no content) · no items ingested
+Last 24 hours: 103 request(s) (103 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-11-20 |
-| Our requests to www.whitehouse.gov | 1,317 request(s) · 1,317 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-04 |
+| Content length | 5,874 characters average, 5,874 median (shortest 5,874, longest 5,874) |
+| Delivery mode | full — full article text, fetched from the item's own page |
+| Our requests to www.whitehouse.gov | 1,324 request(s) · 1,324 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-04T05:00:20.105+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2026-12-05T05:00:14.019+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-Most recent item 2026-11-20, 14 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-04; 0 of 1324 request(s) to www.whitehouse.gov returned no content.
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 9,493 request(s) · 9,476 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 9,596 request(s) · 9,579 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -98,7 +100,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-05 | 0 | 105 | 77 |
 | 2026-11-06 | 0 | 100 | 77 |
 | 2026-11-07 | 0 | 100 | 67 |
 | 2026-11-08 | 0 | 100 | 72 |
@@ -127,12 +128,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 0 | 100 | 93 |
 | 2026-12-02 | 0 | 96 | 83 |
 | 2026-12-03 | 0 | 105 | 77 |
-| 2026-12-04 | 0 | 4 | 56 |
+| 2026-12-04 | 1 | 103 | 77 |
+| 2026-12-05 | 0 | 4 | 81 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the executive-orders RSS feed of whitehouse.gov's presidential actions and fetch each new item's page for full order text, because feed descriptions are teasers. The feed is capped at 30 items. Orders that also appear in the presidential-actions feed carry identical link URLs and merge through corroboration. The 14-day window holds one item, dated 2026-11-20, measuring 11,476 characters, at 0.07 per day. Health currently reads quiet, nine days after that item. All 1,322 requests to www.whitehouse.gov were answered, with none failing, and the registry notes record no delivery incidents. Since the previous assessment on 2026-11-21, the window count and the most recent date are unchanged, health has moved from delivering to quiet, and the single no-content request recorded then does not appear in the current counts.
+We ingest the executive-orders RSS feed of whitehouse.gov's presidential actions and fetch each new item's page for full order text, because feed descriptions are teasers. The feed is capped at 30 items. Our registry notes record a 2026-08-06 measurement showing it reaches about five months back, compared with about six weeks for the parent presidential-actions feed, and that 24 of its 30 orders are absent from the parent. Orders that appear in both feeds carry identical link URLs and merge through corroboration. The 14-day window holds one item, dated 2026-12-04, measuring 5,874 characters, a rate of 0.07 per day. Of 1,324 requests to www.whitehouse.gov, all were answered and 0 returned no content. The registry notes record no delivery incidents. Since the previous assessment, the most recent item date has moved from 2026-11-20 to 2026-12-04, the average length has fallen from 11,476 to 5,874 characters, and health has moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

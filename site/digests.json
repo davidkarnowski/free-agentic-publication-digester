@@ -2,6 +2,12 @@
  "agent_guide": "agents.html",
  "digests": [
   {
+   "canonical_markdown": "digests/2026-12-04.md",
+   "date": "2026-12-04",
+   "html": "https://fapd.info/2026-12-04.html",
+   "teaser": "In the House, Representative Walberg called up H.R. 3495, the Direct Seller and Real Estate Agent Harmonization Act, under House Resolution 1679."
+  },
+  {
    "canonical_markdown": "digests/2026-12-03.md",
    "date": "2026-12-03",
    "html": "https://fapd.info/2026-12-03.html",
@@ -782,6 +788,6 @@
    "teaser": "The House introduced 44 bills, 7 with published texts, on topics including offshore oil and gas whistleblower protections, youth mental health and social media, infant formula contaminants, school nutrition, education, trade and manufacturing, occupational safety, and fishing practices, each referred to committee."
   }
  ],
- "generated": "2026-12-04T05:05:27Z",
+ "generated": "2026-12-05T05:04:24Z",
  "title": "Free Agentic Publication Digester \u2014 Daily Federal Digest"
 }

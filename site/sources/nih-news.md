@@ -6,7 +6,7 @@
 
 # NIH News Releases
 
-active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of Health and Human Services
+active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of Health and Human Services
 
 Official site: https://www.nih.gov/news-events/news-releases · All sources: [sources.md](../sources.md)
 
@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-24, 10 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-04; 10 of 341 request(s) to www.nih.gov returned no content.
 
-This label has held since 2026-12-02T05:06:50Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
+This label has held since 2026-12-04T13:49:49Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,24 +66,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-11-24 |
-| Content length | 9,000 characters average, 9,000 median (shortest 9,000, longest 9,000) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-04 |
+| Content length | 8,603 characters average, 8,955 median (shortest 7,854, longest 9,000) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.nih.gov | 340 request(s) · 330 answered · 0 declined (4xx) · 10 server declined (5xx) · 0 no response — 2.9% returned no content |
+| Our requests to www.nih.gov | 341 request(s) · 331 answered · 0 declined (4xx) · 10 server declined (5xx) · 0 no response — 2.9% returned no content |
 
-last answered request 2026-12-04T05:00:17.910+00:00 UTC.
+last answered request 2026-12-05T05:00:12.405+00:00 UTC.
 
-Most recent item 2026-11-24, 10 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-04; 10 of 341 request(s) to www.nih.gov returned no content.
 
 ### All time
 
-- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,132 request(s) · 3,122 answered · 10 returned no content
+- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,159 request(s) · 3,149 answered · 10 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nih.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-05 | 1 | 26 | 256 |
 | 2026-11-06 | 0 | 25 | 234 |
 | 2026-11-07 | 0 | 25 | 195 |
 | 2026-11-08 | 0 | 27 | 217 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 0 | 26 | 216 |
 | 2026-12-02 | 0 | 25 | 232 |
 | 2026-12-03 | 0 | 25 | 251 |
-| 2026-12-04 | 0 | 1 | 254 |
+| 2026-12-04 | 2 | 27 | 257 |
+| 2026-12-05 | 0 | 1 | 244 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest NIH News Releases from the feed at nih.gov/news-releases/feed.xml in full mode, fetching each release page for article text because the feed descriptions are about 123-character teasers. The feed's Drupal-format dates are read by our third dating tier, and the source was activated on 2026-08-06. Over the 14-day window we recorded 2 items, a rate of 0.14 per day, with the most recent dated 2026-11-24. Article text averaged 8,199 characters, with a range of 7,398 to 9,000. Of 341 requests to www.nih.gov, 331 were answered, including 10 server errors, and 10 went unanswered, an error rate of 2.9 percent. The previous assessment, dated 2026-11-05, recorded 3 items at 0.21 per day, a most recent item dated 2026-11-04, and 333 requests with no errors. Since then the item count has fallen from 3 to 2, the most recent date has moved to 2026-11-24, and the request error rate has risen from 0 to 2.9 percent. Health reads quiet, with the most recent item 9 days old.
+We ingest NIH News Releases from the feed at nih.gov/news-releases/feed.xml in full mode, fetching each release page because the feed descriptions are teasers of about 123 characters. Activation on 2026-08-06 waited for a third dating tier that reads the feed's Drupal-format dates. The registry notes record that an earlier attempt without date parsing would have published the feed's window as current news, and refer to a 721-item failure dated 2026-07-31. Over the 14-day window we recorded 3 items, a rate of 0.21 per day, with the most recent dated 2026-12-04. The daily activity shows two items, both dated 2026-12-04. Article text averaged 8,603 characters, with a range of 7,854 to 9,000. Of 341 requests to www.nih.gov, 331 were answered and 10 went unanswered. The measurement records 10 server errors and reports 10 of 341 requests as returning no content. We cannot tell from our side whether this reflects load, maintenance, or a limit set by the publisher. Since the previous assessment, the item count rose from 2 to 3, the most recent date moved from 2026-11-24 to 2026-12-04, the average length rose from 8,199 to 8,603 characters, the request counts are unchanged, and health moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

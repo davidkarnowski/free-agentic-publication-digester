@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-30 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 9 item(s) in the last 14 days; most recent 2026-12-03; 0 of 328 request(s) to www.fdic.gov returned no content.
+**delivering** — 10 item(s) in the last 14 days; most recent 2026-12-04; 0 of 327 request(s) to www.fdic.gov returned no content.
 
-This label has held since 2026-11-13T21:46:49Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
+This label has held since 2026-11-13T21:46:49Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 9 in 14 days (0.64 per day) · most recent 2026-12-03 |
-| Content length | 94 characters average, 108 median (shortest 57, longest 111) |
+| Items ingested | 10 in 14 days (0.71 per day) · most recent 2026-12-04 |
+| Content length | 94 characters average, 98 median (shortest 57, longest 111) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.fdic.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fdic.gov | 327 request(s) · 327 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-04T05:00:17.420+00:00 UTC.
+last answered request 2026-12-05T05:00:11.288+00:00 UTC.
 
-9 item(s) in the last 14 days; most recent 2026-12-03; 0 of 328 request(s) to www.fdic.gov returned no content.
+10 item(s) in the last 14 days; most recent 2026-12-04; 0 of 327 request(s) to www.fdic.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fdic.gov, all time (since 2026-09-28):** 1,682 request(s) · 1,681 answered · 1 returned no content
+- **Our requests to www.fdic.gov, all time (since 2026-09-28):** 1,707 request(s) · 1,706 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fdic.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-05 | 2 | 27 | 234 |
 | 2026-11-06 | 0 | 25 | 232 |
 | 2026-11-07 | 0 | 25 | 183 |
 | 2026-11-08 | 0 | 25 | 225 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 0 | 26 | 241 |
 | 2026-12-02 | 1 | 25 | 248 |
 | 2026-12-03 | 1 | 24 | 263 |
-| 2026-12-04 | 0 | 1 | 340 |
+| 2026-12-04 | 1 | 25 | 232 |
+| 2026-12-05 | 0 | 1 | 271 |
 
 ## Our ingestion assessment
 

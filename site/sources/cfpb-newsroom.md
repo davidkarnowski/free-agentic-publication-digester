@@ -52,7 +52,7 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 **delivering** — 4 item(s) in the last 14 days; most recent 2026-12-02; 0 of 332 request(s) to www.consumerfinance.gov returned no content.
 
-This label has held since 2026-11-24T16:45:56Z (UTC) and was last re-checked 2026-12-04T04:47:24Z (UTC).
+This label has held since 2026-11-24T16:45:56Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,7 +62,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -73,13 +73,13 @@ Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items in
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.consumerfinance.gov | 332 request(s) · 332 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-04T05:00:18.246+00:00 UTC.
+last answered request 2026-12-05T05:00:11.380+00:00 UTC.
 
 4 item(s) in the last 14 days; most recent 2026-12-02; 0 of 332 request(s) to www.consumerfinance.gov returned no content.
 
 ### All time
 
-- **Our requests to www.consumerfinance.gov, all time (since 2026-10-05):** 1,525 request(s) · 1,525 answered · 0 returned no content
+- **Our requests to www.consumerfinance.gov, all time (since 2026-10-05):** 1,551 request(s) · 1,551 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.consumerfinance.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-05 | 0 | 26 | 145 |
 | 2026-11-06 | 0 | 25 | 127 |
 | 2026-11-07 | 0 | 25 | 107 |
 | 2026-11-08 | 0 | 26 | 130 |
@@ -118,7 +117,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 0 | 25 | 147 |
 | 2026-12-02 | 1 | 27 | 132 |
 | 2026-12-03 | 0 | 24 | 227 |
-| 2026-12-04 | 0 | 1 | 26 |
+| 2026-12-04 | 0 | 26 | 142 |
+| 2026-12-05 | 0 | 1 | 185 |
 
 ## Our ingestion assessment
 
