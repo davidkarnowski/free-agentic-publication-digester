@@ -59,7 +59,7 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 **delivering** — 116 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,7 +69,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 17 item(s) ingested
+Last 24 hours: no items ingested
 
 ### Last 14 days
 
@@ -78,7 +78,7 @@ Last 24 hours: 17 item(s) ingested
 | Items ingested | 116 in 14 days (8.29 per day) · most recent 2026-12-04 |
 | Content length | 788 characters average, 746 median (shortest 34, longest 2,603) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 204 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-05 |
+| Mailbox | 203 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-05 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 14 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 13 |
@@ -124,11 +123,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 17 |
 | 2026-12-04 | 17 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ingestion of Justice Department News runs through subscription bulletins delivered to the project mailbox, which carry full item text. The registry notes describe this stream as a corroborating channel alongside the justice-newsroom feed, with cross-channel dedup in which the first-recorded item is kept. Over 14 days the mailbox recorded 248 bulletins and 248 messages, with no errors and no refused messages. We recorded 130 items, or 9.29 per day, with the most recent on 2026-11-04. Daily detail shows 26 items on 2026-10-30, 5 on 2026-11-02, 9 on 2026-11-03 and 14 on 2026-11-04, with none on the other displayed days. The measured statistics do not break down the gap between bulletins and items. Item text has a median of 768 characters, a minimum of 27 and a maximum of 3,299. Compared with the previous assessment, which recorded 108 items at 7.71 per day with a median of 792 characters, the daily rate is higher in this window.
+Our ingestion of Justice Department News runs through subscription bulletins delivered to the project mailbox. The bulletins carry full item text and are DKIM-verified. The registry notes describe this stream as a corroborating channel alongside the justice-newsroom feed, with cross-channel dedup that keeps the first-recorded item. Over the 14-day window the mailbox recorded 203 bulletins and 203 messages, with no errors and no refused messages. We recorded 116 items, or 8.29 per day, with the most recent on 2026-12-04. The measured statistics do not break down the gap between bulletins and items. The displayed days from 2026-11-30 to 2026-12-06 show 9, 18, 10, 17, 17, 0 and 0 items. Item text has a median of 746 characters, a minimum of 34 and a maximum of 2,603, averaging 788 characters. Compared with the previous assessment, which recorded 130 items at 9.29 per day with 248 bulletins and the most recent on 2026-11-04, the item count, daily rate and bulletin count are lower, and the most recent item is later. The median is lower (746 against 768), the minimum is higher (34 against 27), and the maximum is lower (2,603 against 3,299).
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

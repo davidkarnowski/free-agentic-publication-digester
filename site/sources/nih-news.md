@@ -56,7 +56,7 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 **delivering** — 3 item(s) in the last 14 days; most recent 2026-12-04; 10 of 341 request(s) to www.nih.gov returned no content.
 
-This label has held since 2026-12-04T13:49:49Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-12-04T13:49:49Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,7 +66,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 2 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -77,13 +77,13 @@ Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 2 item(s) i
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.nih.gov | 341 request(s) · 331 answered · 0 declined (4xx) · 10 server declined (5xx) · 0 no response — 2.9% returned no content |
 
-last answered request 2026-12-05T05:00:12.405+00:00 UTC.
+last answered request 2026-12-06T05:00:24.119+00:00 UTC.
 
 3 item(s) in the last 14 days; most recent 2026-12-04; 10 of 341 request(s) to www.nih.gov returned no content.
 
 ### All time
 
-- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,159 request(s) · 3,149 answered · 10 returned no content
+- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,184 request(s) · 3,174 answered · 10 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nih.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 0 | 25 | 234 |
 | 2026-11-07 | 0 | 25 | 195 |
 | 2026-11-08 | 0 | 27 | 217 |
 | 2026-11-09 | 0 | 25 | 267 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 0 | 25 | 232 |
 | 2026-12-03 | 0 | 25 | 251 |
 | 2026-12-04 | 2 | 27 | 257 |
-| 2026-12-05 | 0 | 1 | 244 |
+| 2026-12-05 | 0 | 25 | 309 |
+| 2026-12-06 | 0 | 1 | 232 |
 
 ## Our ingestion assessment
 

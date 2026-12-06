@@ -57,7 +57,7 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 **delivering** — 29 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,7 +67,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 1 item(s) ingested
+Last 24 hours: no items ingested
 
 ### Last 14 days
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 1 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 5 |
@@ -122,11 +121,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 3 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-FDA email bulletins are ingested by email with full text carried in each message, DKIM-verified and archived. Over the 14-day window we ingested 22 items at 1.57 per day, with the most recent dated 2026-11-04. The mailbox recorded 23 bulletin messages with no administrative messages, errors, or refused deliveries, and we have not reconciled the difference between 23 messages and 22 items. Item length ranged from 510 to 3,492 characters, averaging 1,979 with a median of 1,942. Daily counts in the seven records shown were 4 on 2026-10-30, 1 on 2026-10-31, 2 on 2026-11-02, 3 on 2026-11-03, and 2 on 2026-11-04, with none on the other two days. The collector reports no consecutive errors and health reads delivering. Since the previous assessment on 2026-10-06, the 14-day count fell from 27 items at 1.93 per day, the most recent item moved from 2026-10-05 to 2026-11-04, the maximum length fell from 6,571 to 3,492 characters, and the median rose from 1,768 to 1,942. The registry records this source as a corroborating sibling of the fda-press feed.
+Our ingestion of FDA Email Updates runs through subscription bulletins delivered to the project mailbox. Full text is carried in each message, and the messages are DKIM-verified and archived. The registry records this stream as a corroborating sibling of the fda-press feed. Over the 14-day window the mailbox recorded 30 bulletins and 30 messages, with no errors and no refused messages. We recorded 29 items, or 2.07 per day, with the most recent on 2026-12-04. The measured statistics do not break down the one-item difference between messages and items. The displayed days from 2026-11-30 to 2026-12-06 show 1, 1, 11, 3, 1, 0 and 0 items. Item text has a median of 1,757 characters, a minimum of 245 and a maximum of 2,808, averaging 1,698 characters. The collector reports no consecutive errors. Compared with the previous assessment, which recorded 22 items at 1.57 per day with 23 bulletin messages and the most recent on 2026-11-04, the item count, daily rate and most recent item date are higher or later. The median (1,757 against 1,942), minimum (245 against 510), maximum (2,808 against 3,492) and average (1,698 against 1,979) are all lower.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

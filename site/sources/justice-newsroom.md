@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 416 item(s) in the last 14 days; most recent 2026-12-04; 24 of 329 request(s) to www.justice.gov returned no content.
+**delivering** — 416 item(s) in the last 14 days; most recent 2026-12-04; 24 of 330 request(s) to www.justice.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,7 +69,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (16 answered, 9 returned no content) · 28 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -78,15 +78,15 @@ Last 24 hours: 25 request(s) (16 answered, 9 returned no content) · 28 item(s) 
 | Items ingested | 416 in 14 days (29.71 per day) · most recent 2026-12-04 |
 | Content length | 315 characters average, 304 median (shortest 35, longest 1,054) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.justice.gov | 329 request(s) · 305 answered · 21 declined (4xx) · 3 server declined (5xx) · 0 no response — 7.3% returned no content |
+| Our requests to www.justice.gov | 330 request(s) · 306 answered · 21 declined (4xx) · 3 server declined (5xx) · 0 no response — 7.3% returned no content |
 
-last answered request 2026-12-05T05:00:10.834+00:00 UTC.
+last answered request 2026-12-06T05:00:22.844+00:00 UTC.
 
-416 item(s) in the last 14 days; most recent 2026-12-04; 24 of 329 request(s) to www.justice.gov returned no content.
+416 item(s) in the last 14 days; most recent 2026-12-04; 24 of 330 request(s) to www.justice.gov returned no content.
 
 ### All time
 
-- **Our requests to www.justice.gov, all time (since 2026-07-30):** 3,382 request(s) · 3,314 answered · 68 returned no content
+- **Our requests to www.justice.gov, all time (since 2026-07-30):** 3,407 request(s) · 3,339 answered · 68 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.justice.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 80 | 25 | 328 |
 | 2026-11-07 | 0 | 25 | 177 |
 | 2026-11-08 | 0 | 25 | 214 |
 | 2026-11-09 | 71 | 27 | 300 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 50 | 24 | 404 |
 | 2026-12-03 | 48 | 25 | 328 |
 | 2026-12-04 | 28 | 25 | 277 |
-| 2026-12-05 | 0 | 1 | 908 |
+| 2026-12-05 | 0 | 25 | 284 |
+| 2026-12-06 | 0 | 1 | 348 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-This source is measured in feed-only delivery mode, which the registry describes as the feed summary, since the source publishes no more than that through this channel. Over the 14-day window we recorded 587 items, about 42 per day, with a mean of 323 characters (median 306, range 38 to 2,374). Daily activity shows items on 2026-10-30 (95), 2026-11-02 (47), 2026-11-03 (59), and 2026-11-04 (44), with none on the other measured days. The most recent item is dated 2026-11-04. The www.justice.gov host returned no content for 6.0 percent of attempts (20 of 332). Registry notes record a 404 on a stale feed path on 2026-07-26, and challenge interstitials returned in place of article content during sustained article fetching on 2026-07-28; article fetching was not continued after that. The 25-item feed depth is recorded as a limit on heavy publication days. Compared with the 2026-10-06 assessment, which recorded 635 items at about 45 per day with a 0 percent host failure rate and a last item of 2026-10-05, the item count and daily rate are lower, the mean size is similar, and the host failure rate is higher.
+This source is measured in feed-only delivery mode, which the registry describes as the feed's own summary, since the source publishes no more than that through this channel. Over the 14-day window we recorded 416 items, about 30 per day, with a mean of 315 characters (median 304, range 35 to 1,054). Daily activity shows 35 items on 2026-11-30, 72 on 2026-12-01, 50 on 2026-12-02, 48 on 2026-12-03, 28 on 2026-12-04, and none on 2026-12-05. The most recent item is dated 2026-12-04. The www.justice.gov host returned no content for 7.3 percent of attempts (24 of 330). The registry notes record a 404 on a stale feed path on 2026-07-26, and challenge interstitial pages returned in place of article content during sustained article fetching on 2026-07-28. Challenge URLs are not followed, and article fetching has not been continued since then. The registry notes also record a 25-item feed depth as a limit on heavy publication days. Compared with the 2026-11-05 assessment (587 items, about 42 per day, mean 323 characters, host failure rate 6.0 percent, last item 2026-11-04), the item count and daily rate are lower, the mean size is slightly lower, the host failure rate is higher, and the last item date has advanced.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

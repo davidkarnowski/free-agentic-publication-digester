@@ -59,7 +59,7 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 **delivering** — 24 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.fema.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,7 +69,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -80,13 +80,13 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) i
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.fema.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-05T05:00:12.251+00:00 UTC.
+last answered request 2026-12-06T05:00:24.160+00:00 UTC.
 
 24 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.fema.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,349 request(s) · 3,303 answered · 46 returned no content
+- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,374 request(s) · 3,328 answered · 46 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fema.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 1 | 25 | 146 |
 | 2026-11-07 | 0 | 25 | 113 |
 | 2026-11-08 | 0 | 26 | 140 |
 | 2026-11-09 | 0 | 26 | 276 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 4 | 26 | 175 |
 | 2026-12-03 | 1 | 25 | 183 |
 | 2026-12-04 | 1 | 26 | 161 |
-| 2026-12-05 | 0 | 1 | 168 |
+| 2026-12-05 | 0 | 25 | 244 |
+| 2026-12-06 | 0 | 1 | 74 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We read the FEMA Press Releases national index in feed-only mode through the html-index adapter, with one listing fetch per poll and no article fetches. Each entry carries FEMA's own full timestamp and a body paragraph, which we store as the item text, so items are dated from the publisher's markup. Over the 14-day window we recorded 19 items at 1.36 per day, down from 66 items at 4.71 per day in the prior assessment. Item text averaged 488 characters (median 437, range 167 to 869). The most recent item is dated 2026-11-02. Of 328 requests to www.fema.gov, 315 returned content and 13 returned no content, an error rate of 4.0 percent. The prior assessment recorded 337 requests with all succeeding. On 2026-11-04, 12 of 25 requests returned no content, and 1 more did so on 2026-11-05. We read page 1 only, which holds 10 entries, so releases published between polls beyond that page would not be seen. The per-disaster release pages are a separate channel that this entry does not cover.
+We read the FEMA Press Releases national index in feed-only mode through the html-index adapter, with one listing fetch per poll and no article fetches. Each entry carries FEMA's own full timestamp, so items are dated from the publisher's markup, and the stored text is the listing's body paragraph. The index paginates at 10 entries per page and we read page 1 only, so more than ten releases between two polls would not be seen. The per-disaster release pages are a separate channel that this entry does not cover. Over the 14-day window we recorded 24 items at 1.71 per day, up from 19 items at 1.36 per day in the prior assessment. Item text averaged 514 characters (median 499, range 226 to 984), compared with 488 characters in the prior assessment. The most recent item is dated 2026-12-04, compared with 2026-11-02. Of 330 requests to www.fema.gov, all returned content, an error rate of 0.0 percent. The prior assessment recorded 328 requests, of which 13 returned no content (4.0 percent), 12 of them on 2026-11-04. Within the displayed days, four items were recorded on 2026-12-02, one each on 2026-12-01, 2026-12-03 and 2026-12-04.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

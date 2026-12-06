@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 30 item(s) in the last 14 days; most recent 2026-12-04; 0 of 327 request(s) to www.dhs.gov returned no content.
+**delivering** — 30 item(s) in the last 14 days; most recent 2026-12-04; 0 of 328 request(s) to www.dhs.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,7 +67,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 3 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -76,15 +76,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 3 item(s) i
 | Items ingested | 30 in 14 days (2.14 per day) · most recent 2026-12-04 |
 | Content length | 418 characters average, 414 median (shortest 292, longest 593) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.dhs.gov | 327 request(s) · 327 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.dhs.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-05T05:00:10.593+00:00 UTC.
+last answered request 2026-12-06T05:00:22.823+00:00 UTC.
 
-30 item(s) in the last 14 days; most recent 2026-12-04; 0 of 327 request(s) to www.dhs.gov returned no content.
+30 item(s) in the last 14 days; most recent 2026-12-04; 0 of 328 request(s) to www.dhs.gov returned no content.
 
 ### All time
 
-- **Our requests to www.dhs.gov, all time (since 2026-08-01):** 3,341 request(s) · 3,307 answered · 34 returned no content
+- **Our requests to www.dhs.gov, all time (since 2026-08-01):** 3,366 request(s) · 3,332 answered · 34 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.dhs.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 3 | 25 | 303 |
 | 2026-11-07 | 0 | 25 | 235 |
 | 2026-11-08 | 0 | 26 | 300 |
 | 2026-11-09 | 3 | 27 | 328 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 3 | 25 | 493 |
 | 2026-12-03 | 3 | 25 | 358 |
 | 2026-12-04 | 3 | 25 | 362 |
-| 2026-12-05 | 0 | 1 | 685 |
+| 2026-12-05 | 0 | 25 | 343 |
+| 2026-12-06 | 0 | 1 | 304 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We read the DHS News Releases index in feed-only mode, with one listing fetch per poll and no article fetches. Over the 14-day window we recorded 37 items at 2.64 per day, up from 29 items at 2.07 per day in the prior assessment. Each entry carries a datetime attribute in DHS's markup, so items are dated from the publisher's own markup. Item text averaged 413 characters (median 401, range 280 to 618), taken from the listing teaser. The most recent item is dated 2026-11-03. Of 328 requests to www.dhs.gov, 315 returned content and 13 returned no content, an error rate of 4.0 percent. The prior assessment recorded 338 requests with no failures. On 2026-11-04, 12 of 25 requests returned no content, and 1 more did so on 2026-11-05. We read page 1 only, which holds 10 entries, so more than 10 new releases between polls would not be seen. Component agency releases are not carried in this index.
+We read the DHS News Releases index in feed-only mode through the html-index adapter: one listing fetch per poll, page 1 only (10 entries), and no article fetches. No RSS or Atom feed was found for this source. Over the 14-day window we recorded 30 items at 2.14 per day, down from 37 items at 2.64 per day in the prior assessment. Each entry carries a datetime attribute in DHS's markup, so items are dated from that markup. Item text averaged 418 characters (median 414, range 292 to 593), taken from the listing teaser, compared with 413 characters in the prior assessment. The most recent item is dated 2026-12-04, compared with 2026-11-03. Of 328 requests to www.dhs.gov, all returned content, an error rate of 0.0 percent. The prior assessment recorded 328 requests, of which 13 returned no content (4.0 percent), 12 of them on 2026-11-04. Across the seven displayed days, three items were recorded on each day from 2026-11-30 through 2026-12-04, and none on 2026-12-05 or 2026-12-06. Component agency releases are not carried in this index, and more than ten releases between two polls would not be seen.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

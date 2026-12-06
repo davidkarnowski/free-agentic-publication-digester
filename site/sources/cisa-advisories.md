@@ -61,7 +61,7 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 **delivering** — 15 item(s) in the last 14 days; most recent 2026-12-04; 0 of 342 request(s) to www.cisa.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,7 +71,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -82,13 +82,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) i
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.cisa.gov | 342 request(s) · 342 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-05T05:00:13.325+00:00 UTC.
+last answered request 2026-12-06T05:00:24.694+00:00 UTC.
 
 15 item(s) in the last 14 days; most recent 2026-12-04; 0 of 342 request(s) to www.cisa.gov returned no content.
 
 ### All time
 
-- **Our requests to www.cisa.gov, all time (since 2026-07-30):** 3,643 request(s) · 3,609 answered · 34 returned no content
+- **Our requests to www.cisa.gov, all time (since 2026-07-30):** 3,668 request(s) · 3,634 answered · 34 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.cisa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 1 | 26 | 123 |
 | 2026-11-07 | 0 | 25 | 150 |
 | 2026-11-08 | 0 | 25 | 165 |
 | 2026-11-09 | 1 | 28 | 202 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 1 | 26 | 134 |
 | 2026-12-03 | 1 | 26 | 145 |
 | 2026-12-04 | 1 | 25 | 156 |
-| 2026-12-05 | 0 | 1 | 384 |
+| 2026-12-05 | 0 | 25 | 152 |
+| 2026-12-06 | 0 | 1 | 155 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ingestion of CISA cybersecurity advisories runs through the all.xml RSS feed, with full article text fetched from each item's own page (delivery mode full). The registry notes record that a 2026-07-28 probe found the feed live and that its descriptions carry the advisory text. Over 14 days we recorded 14 items, or 1.0 per day, with the most recent on 2026-11-03; daily detail shows one item on 2026-10-30 and two on 2026-11-03. Item text has a median of 4,538 characters, a minimum of 4,399 and a maximum of 352,794. Of 344 requests, 13 returned no content (3.8 percent). Twelve of these fell on 2026-11-04, from 13:00 UTC onward, out of 26 requests that day, and one fell at 00:00 on 2026-11-05. Compared with the previous assessment, which recorded 27 items at 1.93 per day and 361 requests with a 1.0 percent no-response rate, the item rate is lower and the request failure rate is higher in this window.
+We ingest CISA cybersecurity advisories through the all.xml RSS feed in full mode, fetching each item's own page for article text. The registry notes that the feed descriptions carry the advisory text, and that full mode is kept for capture and provenance value. Over the 14-day window we recorded 15 items at 1.07 per day, up from 14 items at 1.0 per day in the prior assessment. Article text averaged 7,856 characters (median 5,113, range 4,270 to 25,883); the prior assessment reported a median of 4,538 and a maximum of 352,794 characters. The most recent item is dated 2026-12-04, compared with 2026-11-03. Of 342 requests to www.cisa.gov, all returned content, an error rate of 0.0 percent. The prior assessment recorded 344 requests, of which 13 returned no content (3.8 percent), 12 of them on 2026-11-04 from 13:00 UTC onward. Within the displayed days, two items were recorded on 2026-11-30, three on 2026-12-01, and one each on 2026-12-02, 2026-12-03 and 2026-12-04.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 451 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
+**delivering** — 452 item(s) in the last 14 days; most recent 2026-12-05, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,20 +69,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 82 item(s) ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 451 in 14 days (32.21 per day) · most recent 2026-12-04 |
-| Content length | 328 characters average, 310 median (shortest 38, longest 1,166) |
+| Items ingested | 452 in 14 days (32.29 per day) · most recent 2026-12-05 |
+| Content length | 328 characters average, 312 median (shortest 38, longest 1,166) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 95 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-05 |
+| Mailbox | 96 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-05 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-451 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
+452 item(s) in the last 14 days; most recent 2026-12-05, delivered by email.
 
 ### All time
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 41 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 45 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 45 |
 | 2026-12-03 | 94 |
 | 2026-12-04 | 82 |
-| 2026-12-05 | 0 |
+| 2026-12-05 | 1 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ingestion of U.S. Attorneys News runs through multi-item digest bulletins delivered to the project mailbox, each carrying one or more district releases, with DKIM verification. Over 14 days the mailbox recorded 112 bulletins and 113 messages, with no errors and one refused message. We recorded 465 items, or 33.21 per day, with the most recent on 2026-11-04. Daily detail shows 59 items on 2026-10-30, 1 on 2026-10-31, 73 on 2026-11-02, 37 on 2026-11-03 and 69 on 2026-11-04, with none on 2026-11-01 or 2026-11-05. The registry notes, from a 2026-07-30 evaluation, record that some releases arrived in teaser mode rather than with full text. Item text has a median of 323 characters, a minimum of 35 and a maximum of 1,062. Compared with the previous assessment, which recorded 495 items at 35.36 per day with a median of 314 characters, the daily rate and item count are slightly lower in this window, and the median text length is higher.
+Our ingestion of U.S. Attorneys News runs through multi-item digest bulletins delivered to the project mailbox, with DKIM verification. Each digest lists its district releases individually. The registry notes record that most releases arrived with full text, while some arrived in teaser mode at the 2026-07-30 evaluation. Over the 14-day window the mailbox recorded 96 bulletins and 96 messages, with no errors and no refused messages. We recorded 452 items, or 32.29 per day, with the most recent on 2026-12-05. The displayed days from 2026-11-30 to 2026-12-06 show 36, 56, 45, 94, 82, 1 and 0 items, so one item arrived on a Saturday and none on the Sunday. Item text has a median of 312 characters, a minimum of 38 and a maximum of 1,166, averaging 328 characters. The registry notes record that the same releases appear on justice.gov/usao/pressreleases, which we do not use for sustained article fetching. Compared with the previous assessment, which recorded 465 items at 33.21 per day, 112 bulletins and one refused message, the item count, daily rate and bulletin count are lower, and the most recent item is later. The median is lower (312 against 323) and the maximum is higher (1,166 against 1,062).
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

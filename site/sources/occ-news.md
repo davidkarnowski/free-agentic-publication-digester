@@ -52,7 +52,7 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 **delivering** — 9 item(s) in the last 14 days; most recent 2026-12-04; 0 of 671 request(s) to www.occ.gov returned no content.
 
-This label has held since 2026-10-05T23:57:58Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-10-05T23:57:58Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,7 +62,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 51 request(s) (51 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 50 request(s) (50 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -73,13 +73,13 @@ Last 24 hours: 51 request(s) (51 answered, 0 returned no content) · 1 item(s) i
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.occ.gov | 671 request(s) · 671 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-05T05:00:12.248+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
+last answered request 2026-12-06T05:00:24.229+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
 
 9 item(s) in the last 14 days; most recent 2026-12-04; 0 of 671 request(s) to www.occ.gov returned no content.
 
 ### All time
 
-- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,114 request(s) · 3,113 answered · 1 returned no content
+- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,164 request(s) · 3,163 answered · 1 returned no content
 
 This host serves 2 registered sources, so these figures are host-wide.
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.occ.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 0 | 52 | 215 |
 | 2026-11-07 | 0 | 50 | 207 |
 | 2026-11-08 | 0 | 52 | 210 |
 | 2026-11-09 | 0 | 52 | 217 |
@@ -120,12 +119,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 1 | 51 | 205 |
 | 2026-12-03 | 0 | 50 | 212 |
 | 2026-12-04 | 1 | 51 | 207 |
-| 2026-12-05 | 0 | 2 | 250 |
+| 2026-12-05 | 0 | 50 | 213 |
+| 2026-12-06 | 0 | 2 | 212 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the OCC News Releases RSS feed in full mode, fetching each new release for its full text. The feed carries no GUIDs, so item identity is the release link. Over the 14-day window we recorded 4 items at 0.29 per day. Article text averaged 5,656 characters (median 5,381, range 5,022 to 6,841). The most recent item is dated 2026-11-04. Of 663 requests to www.occ.gov, all returned content, an error rate of 0 percent. The prior assessment covered a single day of collection, in which 10 items dated from September and early October were ingested, from 34 requests with no failures, and its average text length was 5,868 characters. Because the two measurements cover different windows, their item counts are not directly comparable. Feed descriptions are about 250-character teasers, and the feed dates are in RFC 822 form without a weekday.
+We ingest the OCC News Releases RSS feed in full mode, fetching each new release for its full text. The feed carries no GUIDs, so item identity is the release link, and its dates are in RFC 822 form without a weekday. Feed descriptions are teasers of about 250 characters. Over the 14-day window we recorded 9 items at 0.64 per day, up from 4 items at 0.29 per day in the prior assessment; that assessment covered a single day of collection and is not directly comparable. Article text averaged 4,903 characters (median 4,817, range 3,981 to 6,137), compared with 5,656 characters in the prior assessment. The most recent item is dated 2026-12-04, compared with 2026-11-04. Of 671 requests to www.occ.gov, all returned content, an error rate of 0.0 percent; the host is shared with one other source. The prior assessment recorded 663 requests with no failures. Within the displayed days, three items were recorded on 2026-12-01, one on 2026-12-02 and one on 2026-12-04.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

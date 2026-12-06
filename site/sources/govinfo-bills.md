@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**degraded** — 4197 of 21643 request(s) to api.govinfo.gov returned no content (19.4%, at or above the 10% mark).
+**degraded** — 4363 of 23265 request(s) to api.govinfo.gov returned no content (18.8%, at or above the 10% mark).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,23 +71,23 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 2,253 request(s) (1,924 answered, 329 returned no content) · 10 item(s) ingested
+Last 24 hours: 2,570 request(s) (2,155 answered, 415 returned no content) · 46 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 316 in 14 days (22.57 per day) · most recent 2026-12-04 |
-| Content length | 13,648 characters average, 5,174 median (shortest 399, longest 472,075) |
-| Our requests to api.govinfo.gov | 21,643 request(s) · 17,446 answered · 168 declined (4xx) · 3,966 server declined (5xx) · 63 no response — 19.4% returned no content |
+| Items ingested | 362 in 14 days (25.86 per day) · most recent 2026-12-05 |
+| Content length | 13,385 characters average, 5,174 median (shortest 399, longest 472,075) |
+| Our requests to api.govinfo.gov | 23,265 request(s) · 18,902 answered · 131 declined (4xx) · 4,187 server declined (5xx) · 45 no response — 18.8% returned no content |
 
-last answered request 2026-12-05T05:00:08.962+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
+last answered request 2026-12-06T05:00:21.920+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
 
-4197 of 21643 request(s) to api.govinfo.gov returned no content (19.4%, at or above the 10% mark).
+4363 of 23265 request(s) to api.govinfo.gov returned no content (18.8%, at or above the 10% mark).
 
 ### All time
 
-- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 266,723 request(s) · 206,148 answered · 60,575 returned no content
+- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 269,293 request(s) · 208,303 answered · 60,990 returned no content
 
 This host serves 5 registered sources, so these figures are host-wide.
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.govinfo.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 16 | 2631 | 820 |
 | 2026-11-07 | 0 | 2323 | 563 |
 | 2026-11-08 | 0 | 440 | 716 |
 | 2026-11-09 | 1 | 424 | 944 |
@@ -128,12 +127,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 33 | 2813 | 997 |
 | 2026-12-03 | 97 | 3083 | 856 |
 | 2026-12-04 | 11 | 2256 | 562 |
-| 2026-12-05 | 0 | 5 | 234 |
+| 2026-12-05 | 46 | 2565 | 663 |
+| 2026-12-06 | 0 | 10 | 2738 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Over the 14-day window we recorded 145 bill-text items, about 10 per day, with a mean of 11,269 characters (median 4,569, range 748 to 177,604). Daily activity shows items on 2026-10-30 (20), 2026-10-31 (12), 2026-11-03 (30), and 2026-11-05 (1), with none on the other measured days. The most recent item is dated 2026-11-05. The shared api.govinfo.gov host returned no content for 17.1 percent of attempts in this window, and the collection is marked degraded on that basis. Compared with the 2026-10-06 assessment, which recorded 534 items at about 38 per day, a mean of 16,796 characters, a 26.3 percent host failure rate, and a last item of 2026-10-03, the item count, daily rate, and mean size are lower, the host failure rate is lower, and the last item date has advanced. The registry notes record a coverage backfill on 2026-07-30 stating that bill text is listed and extracted without sampling or filtering; no other incidents are recorded.
+Over the 14-day window we recorded 362 bill-text items, about 26 per day, with a mean of 13,385 characters (median 5,174, range 399 to 472,075). The registry describes printed bill stages as XML at roughly 28 KB each, with about 60 to 70 printings per publication day; our measured average of about 26 per day is below that range. Daily activity shows items on 2026-12-01 (25), 2026-12-02 (33), 2026-12-03 (97), 2026-12-04 (11), and 2026-12-05 (46), with none on 2026-11-30 or 2026-12-06. Requests to api.govinfo.gov, a host shared with five sources, returned no content for 18.8 percent of attempts (4,363 of 23,265), and the collection is marked degraded on that basis. We cannot tell from outside whether a given failure reflects load, maintenance, or a limit set by the publisher. The most recent item is dated 2026-12-05. Compared with the 2026-11-05 assessment (145 items, about 10 per day, mean 11,269 characters, host failure rate 17.1 percent, last item 2026-11-05), the item count, daily rate, and mean size are higher, the host failure rate is higher, and the last item date has advanced. The registry notes record a coverage backfill on 2026-07-30 stating that bill text is listed and extracted without sampling or filtering, and no other incidents.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

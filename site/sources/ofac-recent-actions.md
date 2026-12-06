@@ -61,7 +61,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 2 item(s) in the last 14 days; most recent 2026-12-02; 1 of 328 request(s) to ofac.treasury.gov returned no content.
 
-This label has held since 2026-12-02T15:19:46Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-12-02T15:19:46Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -82,13 +82,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to ofac.treasury.gov | 328 request(s) · 327 answered · 0 declined (4xx) · 0 server declined (5xx) · 1 no response — 0.3% returned no content |
 
-last answered request 2026-12-05T05:00:23.499+00:00 UTC.
+last answered request 2026-12-06T05:00:33.873+00:00 UTC.
 
 2 item(s) in the last 14 days; most recent 2026-12-02; 1 of 328 request(s) to ofac.treasury.gov returned no content.
 
 ### All time
 
-- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,710 request(s) · 1,709 answered · 1 returned no content
+- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,735 request(s) · 1,734 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to ofac.treasury.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 1 | 25 | 9442 |
 | 2026-11-07 | 0 | 25 | 9008 |
 | 2026-11-08 | 0 | 25 | 9025 |
 | 2026-11-09 | 1 | 27 | 9007 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 1 | 25 | 9250 |
 | 2026-12-03 | 0 | 24 | 9356 |
 | 2026-12-04 | 0 | 25 | 9137 |
-| 2026-12-05 | 0 | 1 | 10385 |
+| 2026-12-05 | 0 | 25 | 9362 |
+| 2026-12-06 | 0 | 1 | 9322 |
 
 ## Our ingestion assessment
 

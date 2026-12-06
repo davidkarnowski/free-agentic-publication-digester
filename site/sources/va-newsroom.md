@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 42 item(s) in the last 14 days; most recent 2026-12-04; 0 of 370 request(s) to news.va.gov returned no content.
+**delivering** — 42 item(s) in the last 14 days; most recent 2026-12-05; 0 of 369 request(s) to news.va.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,24 +66,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 28 request(s) (28 answered, 0 returned no content) · 3 item(s) ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 42 in 14 days (3.0 per day) · most recent 2026-12-04 |
-| Content length | 7,308 characters average, 6,842 median (shortest 5,260, longest 11,479) |
+| Items ingested | 42 in 14 days (3.0 per day) · most recent 2026-12-05 |
+| Content length | 7,238 characters average, 6,804 median (shortest 5,260, longest 11,479) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to news.va.gov | 370 request(s) · 370 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to news.va.gov | 369 request(s) · 369 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-05T05:00:10.523+00:00 UTC.
+last answered request 2026-12-06T05:00:22.870+00:00 UTC.
 
-42 item(s) in the last 14 days; most recent 2026-12-04; 0 of 370 request(s) to news.va.gov returned no content.
+42 item(s) in the last 14 days; most recent 2026-12-05; 0 of 369 request(s) to news.va.gov returned no content.
 
 ### All time
 
-- **Our requests to news.va.gov, all time (since 2026-07-30):** 3,740 request(s) · 3,734 answered · 6 returned no content
+- **Our requests to news.va.gov, all time (since 2026-07-30):** 3,766 request(s) · 3,760 answered · 6 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to news.va.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 3 | 28 | 219 |
 | 2026-11-07 | 2 | 27 | 234 |
 | 2026-11-08 | 2 | 28 | 260 |
 | 2026-11-09 | 5 | 31 | 255 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 3 | 28 | 270 |
 | 2026-12-03 | 3 | 28 | 276 |
 | 2026-12-04 | 3 | 28 | 246 |
-| 2026-12-05 | 0 | 1 | 627 |
+| 2026-12-05 | 2 | 26 | 277 |
+| 2026-12-06 | 0 | 1 | 357 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-This source is measured in full-text delivery mode, with article text fetched from each item's own page. Over the 14-day window we recorded 40 items, about 2.9 per day, with a mean of 7,710 characters (median 7,266, range 5,224 to 13,622). Daily activity shows items on each measured day except 2026-11-05, with counts of 3 on 2026-10-30, 1 on 2026-10-31, 1 on 2026-11-01, 5 on 2026-11-02, 5 on 2026-11-03, and 4 on 2026-11-04. The most recent item is dated 2026-11-04. The news.va.gov host returned no content for 0.3 percent of attempts (1 of 369). The registry notes state that the feed mixes feature stories with press releases. Compared with the 2026-10-06 assessment, which recorded 39 items at about 2.79 per day, a mean of 7,637 characters, and a last item of 2026-10-05, the item count, daily rate, and mean size are slightly higher, the host failure rate is unchanged at 0.3 percent, and the last item date has advanced.
+This source is measured in full-text delivery mode, with article text fetched from each item's own page. Over the 14-day window we recorded 42 items, about 3.0 per day, with a mean of 7,238 characters (median 6,804, range 5,260 to 11,479). The registry notes state that the feed mixes feature stories with press releases and that its feed descriptions are teaser length. Daily activity shows 4 items on 2026-11-30, 1 on 2026-12-01, 3 on 2026-12-02, 3 on 2026-12-03, 3 on 2026-12-04, and 2 on 2026-12-05. The most recent item is dated 2026-12-05. The news.va.gov host returned no content for 0.0 percent of attempts, with all 369 requests answered. Compared with the 2026-11-05 assessment (40 items, about 2.9 per day, mean 7,710 characters, median 7,266, host failure rate 0.3 percent, last item 2026-11-04), the item count and daily rate are slightly higher, the mean and median sizes are lower, the host failure rate is lower, and the last item date has advanced. The registry notes also record the 2026-07-29 registration of the va-email sibling, with the web status here unchanged.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

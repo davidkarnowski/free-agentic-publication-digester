@@ -59,7 +59,7 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 **delivering** — 12 item(s) in the last 14 days; most recent 2026-12-03, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 1 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 0 |
@@ -124,11 +123,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 3 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ingestion of IRS Newswire runs through subscription bulletins delivered to the project mailbox, which carry full item text and are DKIM-verified. Over 14 days the mailbox recorded 13 bulletins and 13 messages, with no errors and no refused messages, and we recorded 12 items, or 0.86 per day, with the most recent on 2026-11-04. Daily detail shows one item on 2026-11-03 and three on 2026-11-04, with none on the other displayed days. Item text has a median of 438 characters, a minimum of 152 and a maximum of 2,796, with an average of 1,044 characters. Compared with the previous assessment, which recorded 19 items at 1.36 per day, with a most recent item on 2026-10-02 and an average of 488 characters, both the item count and the daily rate are lower in this window.
+Our ingestion of IRS Newswire runs through subscription bulletins delivered to the project mailbox. The bulletins carry full item text, are DKIM-verified, and the signing key is archived. Over the 14-day window the mailbox recorded 14 bulletins and 14 messages, with no errors and no refused messages. We recorded 12 items, or 0.86 per day, with the most recent on 2026-12-03. The displayed days from 2026-11-30 to 2026-12-06 show 1, 1, 3, 3, 0, 0 and 0 items. Item text has a median of 176 characters, a minimum of 146 and a maximum of 3,216, averaging 711 characters. The collector reports no consecutive errors. Compared with the previous assessment, which recorded 12 items at 0.86 per day with the most recent on 2026-11-04, the item count and daily rate are unchanged and the most recent item is later. The median text length is lower (176 characters against 438), the average is lower (711 against 1,044), and the maximum is higher (3,216 against 2,796).
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

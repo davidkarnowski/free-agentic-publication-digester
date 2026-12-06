@@ -53,7 +53,7 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 **delivering** — 5 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.eeoc.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -63,7 +63,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -74,13 +74,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) i
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.eeoc.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-05T05:00:11.802+00:00 UTC.
+last answered request 2026-12-06T05:00:23.785+00:00 UTC.
 
 5 item(s) in the last 14 days; most recent 2026-12-04; 0 of 330 request(s) to www.eeoc.gov returned no content.
 
 ### All time
 
-- **Our requests to www.eeoc.gov, all time (since 2026-08-01):** 3,343 request(s) · 3,333 answered · 10 returned no content
+- **Our requests to www.eeoc.gov, all time (since 2026-08-01):** 3,368 request(s) · 3,358 answered · 10 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.eeoc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 1 | 25 | 288 |
 | 2026-11-07 | 0 | 25 | 284 |
 | 2026-11-08 | 0 | 26 | 270 |
 | 2026-11-09 | 0 | 26 | 277 |
@@ -119,12 +118,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 1 | 25 | 292 |
 | 2026-12-03 | 1 | 25 | 331 |
 | 2026-12-04 | 1 | 25 | 388 |
-| 2026-12-05 | 0 | 1 | 335 |
+| 2026-12-05 | 0 | 25 | 343 |
+| 2026-12-06 | 0 | 1 | 353 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We read the EEOC Newsroom in feed-only mode through the html-index adapter, with one listing fetch per poll and no article fetches. Over the 14-day window we recorded 7 items at 0.5 per day, down from 37 items at 2.64 per day in the prior assessment. Item text averaged 630 characters (median 634, range 574 to 683), taken from the listing's own lede, compared with 613 characters in the prior assessment. The newsroom states dates as text such as 'July 30, 2026', which the adapter converts to ISO form before storing, so no item is dated by observation. The most recent item is dated 2026-11-04. Of 329 requests to www.eeoc.gov, all returned content, an error rate of 0 percent. The prior assessment recorded 338 requests with all succeeding. The visible index shows about 21 dated releases on its first screen, and we read only that screen. Litigation filings and guidance documents are not carried in this index.
+We read the EEOC Newsroom in feed-only mode through the html-index adapter, with one listing fetch per poll and no article fetches; no feed was found for this source. The newsroom states dates as text, such as 'July 30, 2026', which the adapter converts to ISO form before storing, so each item is dated from that page text and none by observation. Over the 14-day window we recorded 5 items at 0.36 per day, down from 7 items at 0.5 per day in the prior assessment. Item text averaged 628 characters (median 633, range 604 to 657), taken from the listing's own lede, compared with 630 characters in the prior assessment. The most recent item is dated 2026-12-04, compared with 2026-11-04. Of 330 requests to www.eeoc.gov, all returned content, an error rate of 0.0 percent. The prior assessment recorded 329 requests, all succeeding. Within the displayed days, one item each was recorded on 2026-12-02, 2026-12-03 and 2026-12-04. The page shows about 21 dated releases on its first screen, and we read only that screen. Litigation filings and guidance documents are not carried in this index.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

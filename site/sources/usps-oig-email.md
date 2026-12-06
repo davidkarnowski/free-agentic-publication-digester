@@ -61,7 +61,7 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 **delivering** — 11 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 3 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 0 |
@@ -126,11 +125,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-USPS Inspector General bulletins are ingested by email with full text carried in each message, DKIM-verified and archived. Over the 14-day window we ingested 18 items at 1.29 per day, with the most recent dated 2026-11-04. The mailbox recorded 18 bulletins with no administrative messages, errors, or refused deliveries. Item length ranged from 511 to 2,035 characters, averaging 858 with a median of 688. In the daily records shown, 5 items fall on 2026-10-30, 2 on 2026-11-04, and none on the other five displayed days. The collector reports no consecutive errors, and health reads delivering. Since the previous assessment on 2026-10-06, the 14-day count rose from 15 items at 1.07 per day, the most recent item moved from 2026-10-05 to 2026-11-04, and the length range moved from 534 to 2,060 characters to 511 to 2,035. The registry notes record that this subscription overlaps the planned oversight.gov aggregator, and that the aggregator rule applies if both are activated.
+USPS Inspector General bulletins are ingested by email with full text carried in each message, DKIM-verified and archived. Over the 14-day window we ingested 11 items at 0.79 per day, with the most recent dated 2026-12-02. The mailbox recorded 11 bulletins with no administrative messages, errors, or refused deliveries. Item length ranged from 539 to 2,756 characters, averaging 1,048 with a median of 796. In the daily records shown for 2026-11-30 through 2026-12-06, 5 items fall on 2026-12-02; the other 6 items in the window fall on days outside that display. The collector reports no consecutive errors, and health reads delivering. Since the previous assessment on 2026-11-05, the 14-day count fell from 18 items at 1.29 per day, the most recent item moved from 2026-11-04 to 2026-12-02, and the length range moved from 511 to 2,035 characters to 539 to 2,756, with the average rising from 858 to 1,048. The registry notes record that this subscription overlaps the planned oversight.gov aggregator, and that the aggregator rule applies if both are activated.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

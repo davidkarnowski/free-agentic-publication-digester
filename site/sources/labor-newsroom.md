@@ -56,7 +56,7 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 **delivering** — 9 item(s) in the last 14 days; most recent 2026-12-04; 9 of 336 request(s) to www.dol.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,7 +66,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (25 answered, 1 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -77,13 +77,13 @@ Last 24 hours: 26 request(s) (25 answered, 1 returned no content) · 1 item(s) i
 | Delivery mode | feed-fallback — the feed's summary, used because the article page could not be read |
 | Our requests to www.dol.gov | 336 request(s) · 327 answered · 9 declined (4xx) · 0 server declined (5xx) · 0 no response — 2.7% returned no content |
 
-last answered request 2026-12-05T05:00:10.398+00:00 UTC.
+last answered request 2026-12-06T05:00:24.141+00:00 UTC.
 
 9 item(s) in the last 14 days; most recent 2026-12-04; 9 of 336 request(s) to www.dol.gov returned no content.
 
 ### All time
 
-- **Our requests to www.dol.gov, all time (since 2026-07-30):** 3,457 request(s) · 3,376 answered · 81 returned no content
+- **Our requests to www.dol.gov, all time (since 2026-07-30):** 3,482 request(s) · 3,401 answered · 81 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.dol.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 2 | 28 | 311 |
 | 2026-11-07 | 0 | 25 | 132 |
 | 2026-11-08 | 0 | 26 | 147 |
 | 2026-11-09 | 1 | 27 | 183 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 2 | 27 | 178 |
 | 2026-12-03 | 2 | 27 | 158 |
 | 2026-12-04 | 1 | 26 | 198 |
-| 2026-12-05 | 0 | 1 | 479 |
+| 2026-12-05 | 0 | 25 | 174 |
+| 2026-12-06 | 0 | 1 | 1618 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-This source is measured in feed-fallback delivery mode, in which the feed summary is used because the article page could not be read. Over the 14-day window we recorded 8 items, about 0.6 per day, with a mean of 2,794 characters (median 2,250, range 458 to 5,393). Daily activity shows one item on 2026-11-02 and none on the other measured days. The most recent item is dated 2026-11-02. The www.dol.gov host returned no content for 2.4 percent of attempts (8 of 337). Compared with the 2026-10-06 assessment, which recorded 14 items at about 1.0 per day, a mean of 2,192 characters, a 4.0 percent host failure rate, and a last item of 2026-10-02, the item count and daily rate are lower, the mean size is higher, the host failure rate is lower, and the last item date has advanced. The registry notes record a probe on 2026-07-26 that verified the feed and one sample article.
+This source is measured in feed-fallback delivery mode, in which the feed summary is used because the article page could not be read. Over the 14-day window we recorded 9 items, about 0.6 per day, with a mean of 1,627 characters (median 1,660, range 460 to 4,068). Daily activity shows 1 item on 2026-11-30, 1 on 2026-12-01, 2 on 2026-12-02, 2 on 2026-12-03, 1 on 2026-12-04, and none on 2026-12-05. The most recent item is dated 2026-12-04. The www.dol.gov host returned no content for 2.7 percent of attempts (9 of 336). The registry notes record a probe on 2026-07-26 that verified the feed and one sample article, and no other incidents. Compared with the 2026-11-05 assessment (8 items, about 0.6 per day, mean 2,794 characters, median 2,250, host failure rate 2.4 percent, last item 2026-11-02), the item count and daily rate are slightly higher, the mean and median sizes are lower, the host failure rate is slightly higher, and the last item date has advanced.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

@@ -55,7 +55,7 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 **delivering** — 2 item(s) in the last 14 days; most recent 2026-12-02, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 1 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 0 |
@@ -120,11 +119,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-VA Updates bulletins are ingested by email from two sender addresses, with full text carried in each message, DKIM-verified and archived. Over the 14-day window we ingested 2 items at 0.14 per day, with the most recent dated 2026-11-04. The mailbox recorded 4 bulletin messages with no administrative messages, errors, or refused deliveries, and we have not reconciled the difference between 4 messages and 2 items. Item length ranged from 4,120 to 5,132 characters, with an average and median of 4,626. The only day with an item in the displayed daily records is 2026-11-04. The collector reports no consecutive errors, and health reads delivering. Since the previous assessment on 2026-10-06, the 14-day count fell from 3 items at 0.21 per day, the most recent item moved from 2026-10-01 to 2026-11-04, the minimum length rose from 1,354 to 4,120 characters, and the maximum fell from 5,220 to 5,132. The registry notes record the subscription as confirmed on 2026-07-29 and the 2026-07-30 evaluation as finding one bulletin producing one item.
+Our ingestion of VA Updates runs through subscription bulletins delivered to the project mailbox from two sender addresses. Each bulletin carries full item text, is DKIM-verified, and has its signing key archived. Over the 14-day window the mailbox recorded 3 bulletins and 3 messages, with no errors and no refused messages. We recorded 2 items, or 0.14 per day, with the most recent on 2026-12-02. Within the displayed days from 2026-11-30 to 2026-12-06, one item appears on 2026-12-02 and the other days show none; the 14-day total of 2 includes an item outside that display. The measured statistics do not break down the one-message difference between messages and items. Item text has a median of 4,378 characters, a minimum of 4,307, a maximum of 4,450, and an average of 4,378 characters. The collector reports no consecutive errors. Compared with the previous assessment, which recorded 2 items at 0.14 per day with 4 messages and the most recent on 2026-11-04, the item count and daily rate are unchanged and the most recent item is later. The minimum is higher (4,307 against 4,120), the maximum is lower (4,450 against 5,132), and the average is lower (4,378 against 4,626).
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

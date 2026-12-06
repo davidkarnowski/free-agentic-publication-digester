@@ -59,7 +59,7 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 **delivering** — 61 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,7 +69,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 6 item(s) ingested
+Last 24 hours: no items ingested
 
 ### Last 14 days
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 8 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 7 |
@@ -124,11 +123,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 1 |
 | 2026-12-04 | 6 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ingestion of Treasury press releases runs through subscription bulletins delivered to the project mailbox. The bulletins carry full release text and are DKIM-verified, and the registry notes record canonical home.treasury.gov URLs. Over 14 days we recorded 73 items, or 5.21 per day, with the most recent on 2026-11-04. Daily detail shows 9 items on 2026-10-30, 10 on 2026-11-02, 9 on 2026-11-03 and 9 on 2026-11-04, with none on the other displayed days. Item text has a median of 216 characters, a minimum of 81 and a maximum of 14,535. The mailbox recorded 73 bulletins and 73 messages, with no errors and no refused messages. The web newsroom path is disallowed by robots.txt, and we do not fetch it. Compared with the previous assessment, which recorded 76 items at 5.43 per day with an average of 2,050 characters, the daily rate is slightly lower and the average text length is 1,188 characters in this window.
+Our ingestion of Treasury press releases runs through subscription bulletins delivered to the project mailbox. The bulletins carry full item text and are DKIM-verified, and the registry notes record canonical home.treasury.gov URLs. Over the 14-day window the mailbox recorded 62 bulletins and 62 messages, with no errors and no refused messages. We recorded 61 items, or 4.36 per day, with the most recent on 2026-12-04. The displayed days from 2026-11-30 to 2026-12-06 show 12, 5, 11, 1, 6, 0 and 0 items, so no items appeared on the displayed weekend days. Item text has a median of 216 characters, a minimum of 81 and a maximum of 15,394, averaging 1,331 characters. The registry notes record that the sibling web newsroom path is disallowed by robots.txt and that we do not fetch it. Compared with the previous assessment, which recorded 73 items at 5.21 per day with the most recent on 2026-11-04, the item count and daily rate are lower, the most recent item is later, the average text length is higher (1,331 characters against 1,188), and the maximum is higher (15,394 against 14,535).
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

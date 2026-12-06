@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 18 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
+**delivering** — 19 item(s) in the last 14 days; most recent 2026-12-05, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,14 +77,14 @@ Last 24 hours: 1 item(s) ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 18 in 14 days (1.29 per day) · most recent 2026-12-04 |
-| Content length | 488 characters average, 366 median (shortest 124, longest 1,139) |
+| Items ingested | 19 in 14 days (1.36 per day) · most recent 2026-12-05 |
+| Content length | 472 characters average, 349 median (shortest 124, longest 1,139) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 18 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-04 |
+| Mailbox | 19 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-05 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-18 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
+19 item(s) in the last 14 days; most recent 2026-12-05, delivered by email.
 
 ### All time
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-06 | 2 |
 | 2026-11-07 | 0 |
 | 2026-11-08 | 0 |
 | 2026-11-09 | 2 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 3 |
 | 2026-12-03 | 3 |
 | 2026-12-04 | 1 |
-| 2026-12-05 | 0 |
+| 2026-12-05 | 1 |
+| 2026-12-06 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ingestion of USDA News runs through subscription bulletins delivered to the project mailbox, which carry full item text and are DKIM-verified. The registry notes record usda.gov URLs in the bulletins sampled at evaluation. Over 14 days the mailbox recorded 25 bulletins and 25 messages, with no errors and no refused messages, and we recorded 25 items, or 1.79 per day, with the most recent on 2026-11-04. Daily detail shows three items on 2026-10-30, one on 2026-11-01, one on 2026-11-02, two on 2026-11-03 and one on 2026-11-04, with none on 2026-10-31 or 2026-11-05. Item text has a median of 299 characters, a minimum of 124 and a maximum of 859. The registry notes record that component-list subscriptions are confirmed and measured under this entry until a separation decision is made. Compared with the previous assessment, which recorded 18 items at 1.29 per day with a median of 468 characters, the daily rate is higher in this window and the median text length is lower.
+Our ingestion of USDA News runs through subscription bulletins delivered to the project mailbox. The bulletins carry full item text, are DKIM-verified, and the registry notes record usda.gov URLs. Over the 14-day window the mailbox recorded 19 bulletins and 19 messages, with no errors and no refused messages. We recorded 19 items, or 1.36 per day, with the most recent on 2026-12-05. The displayed days from 2026-11-30 to 2026-12-06 show 2, 4, 3, 3, 1, 1 and 0 items. Item text has a median of 349 characters, a minimum of 124 and a maximum of 1,139, averaging 472 characters. The registry notes record that component-list subscriptions are confirmed and that their volume is measured under this entry until a separation decision is made. Compared with the previous assessment, which recorded 25 items at 1.79 per day with the most recent on 2026-11-04, the item count and daily rate are lower and the most recent item is later. The median is higher (349 against 299) and the maximum is higher (1,139 against 859).
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

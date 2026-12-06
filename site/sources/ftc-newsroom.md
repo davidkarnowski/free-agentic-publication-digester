@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 8 item(s) in the last 14 days; most recent 2026-12-03; 0 of 336 request(s) to www.ftc.gov returned no content.
+**delivering** — 8 item(s) in the last 14 days; most recent 2026-12-03; 0 of 335 request(s) to www.ftc.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,15 +75,15 @@ Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items in
 | Items ingested | 8 in 14 days (0.57 per day) · most recent 2026-12-03 |
 | Content length | 11,423 characters average, 11,484 median (shortest 9,219, longest 13,045) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.ftc.gov | 336 request(s) · 336 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.ftc.gov | 335 request(s) · 335 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-05T05:00:10.691+00:00 UTC.
+last answered request 2026-12-06T05:00:22.958+00:00 UTC.
 
-8 item(s) in the last 14 days; most recent 2026-12-03; 0 of 336 request(s) to www.ftc.gov returned no content.
+8 item(s) in the last 14 days; most recent 2026-12-03; 0 of 335 request(s) to www.ftc.gov returned no content.
 
 ### All time
 
-- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 3,450 request(s) · 3,435 answered · 15 returned no content
+- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 3,475 request(s) · 3,460 answered · 15 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.ftc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 1 | 26 | 301 |
 | 2026-11-07 | 0 | 25 | 214 |
 | 2026-11-08 | 0 | 26 | 228 |
 | 2026-11-09 | 2 | 28 | 267 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 1 | 25 | 269 |
 | 2026-12-03 | 4 | 30 | 266 |
 | 2026-12-04 | 0 | 24 | 249 |
-| 2026-12-05 | 0 | 1 | 498 |
+| 2026-12-05 | 0 | 25 | 345 |
+| 2026-12-06 | 0 | 1 | 252 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the FTC Press Releases RSS feed in full mode, fetching each new item's page for article text. Over the 14-day window we recorded 7 items at 0.5 per day, the same count and daily rate as the prior assessment. Extracted article text averaged 12,896 characters (median 11,648, range 10,585 to 16,730), up from the 12,598 characters in the prior assessment. The most recent item moved from 2026-10-05 in the prior assessment to 2026-11-02. Of 335 requests to www.ftc.gov, all returned content, an error rate of 0 percent. The prior assessment recorded 342 requests with no errors. The feed's descriptions averaged about 520 characters at the 2026-07-26 probe, and the full text comes from the article pages.
+We ingest the FTC Press Releases RSS feed in full mode, fetching each new item's page for article text; the feed descriptions average about 520 characters. Over the 14-day window we recorded 8 items at 0.57 per day, up from 7 items at 0.5 per day in the prior assessment. Extracted article text averaged 11,423 characters (median 11,484, range 9,219 to 13,045), compared with 12,896 characters in the prior assessment. The most recent item is dated 2026-12-03, compared with 2026-11-02. Of 335 requests to www.ftc.gov, all returned content, an error rate of 0.0 percent. The prior assessment recorded 342 requests with no errors. Within the seven displayed days, one item was recorded on 2026-12-02 and four on 2026-12-03, with none on the other displayed days.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

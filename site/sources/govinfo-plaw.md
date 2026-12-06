@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**degraded** — 4197 of 21643 request(s) to api.govinfo.gov returned no content (19.4%, at or above the 10% mark).
+**degraded** — 4363 of 23265 request(s) to api.govinfo.gov returned no content (18.8%, at or above the 10% mark).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,7 +71,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 2,253 request(s) (1,924 answered, 329 returned no content) · no items ingested
+Last 24 hours: 2,570 request(s) (2,155 answered, 415 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -79,15 +79,15 @@ Last 24 hours: 2,253 request(s) (1,924 answered, 329 returned no content) · no 
 |---|---|
 | Items ingested | 7 in 14 days (0.5 per day) · most recent 2026-12-03 |
 | Content length | 3,992 characters average, 2,961 median (shortest 1,389, longest 12,767) |
-| Our requests to api.govinfo.gov | 21,643 request(s) · 17,446 answered · 168 declined (4xx) · 3,966 server declined (5xx) · 63 no response — 19.4% returned no content |
+| Our requests to api.govinfo.gov | 23,265 request(s) · 18,902 answered · 131 declined (4xx) · 4,187 server declined (5xx) · 45 no response — 18.8% returned no content |
 
-last answered request 2026-12-05T05:00:08.962+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
+last answered request 2026-12-06T05:00:21.920+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
 
-4197 of 21643 request(s) to api.govinfo.gov returned no content (19.4%, at or above the 10% mark).
+4363 of 23265 request(s) to api.govinfo.gov returned no content (18.8%, at or above the 10% mark).
 
 ### All time
 
-- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 266,723 request(s) · 206,148 answered · 60,575 returned no content
+- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 269,293 request(s) · 208,303 answered · 60,990 returned no content
 
 This host serves 5 registered sources, so these figures are host-wide.
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.govinfo.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 0 | 2631 | 820 |
 | 2026-11-07 | 0 | 2323 | 563 |
 | 2026-11-08 | 0 | 440 | 716 |
 | 2026-11-09 | 2 | 424 | 944 |
@@ -128,12 +127,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-02 | 0 | 2813 | 997 |
 | 2026-12-03 | 3 | 3083 | 856 |
 | 2026-12-04 | 0 | 2256 | 562 |
-| 2026-12-05 | 0 | 5 | 234 |
+| 2026-12-05 | 0 | 2565 | 663 |
+| 2026-12-06 | 0 | 10 | 2738 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Over the 14-day window we recorded 17 public and private law items, about 1.2 per day, with a mean of 4,650 characters (median 4,443, range 1,412 to 11,309). Daily activity shows one item on 2026-10-30 and two on 2026-11-04, with none on the other measured days in that view. The most recent item is dated 2026-11-04. The shared api.govinfo.gov host returned no content for 17.1 percent of attempts, and the collection is marked degraded on that basis. The registry notes from the 2026-07-30 backfill state that no slip law had been listed since activation; the current measurement shows items in the window. Compared with the 2026-10-06 assessment, which recorded 12 items at about 0.86 per day, a mean of 8,441 characters, and a last item of 2026-10-02, the daily rate is higher, the mean size is lower, and the last item date has advanced.
+Over the 14-day window we recorded 7 public and private law items, about 0.5 per day, with a mean of 3,992 characters (median 2,961, range 1,389 to 12,767). The registry describes the collection as enacted text that typically appears weeks after enactment, delta-only from 2026-07-25. Daily activity shows 4 items on 2026-12-01 and 3 on 2026-12-03, with none on 2026-11-30, 2026-12-02, 2026-12-04, 2026-12-05, or 2026-12-06. The 2026-07-30 backfill note states that no packages were listed in the window, which no longer matches this measurement. Requests to api.govinfo.gov, shared with five sources, returned no content for 18.8 percent of attempts (4,363 of 23,265), and the collection is marked degraded on that basis. We cannot tell from outside whether a given failure reflects load, maintenance, or a limit set by the publisher. The most recent item is dated 2026-12-03. Compared with the 2026-11-05 assessment (17 items, about 1.2 per day, mean 4,650 characters, median 4,443, last item 2026-11-04), the item count, daily rate, mean size, and median size are lower, the host failure rate is higher, and the last item date has advanced. The registry notes record no other incidents.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

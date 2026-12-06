@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 320 item(s) in the last 14 days; most recent 2026-12-03; 1 of 330 request(s) to api.congress.gov returned no content.
+**delivering** — 337 item(s) in the last 14 days; most recent 2026-12-04; 1 of 329 request(s) to api.congress.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-05T04:49:18Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (25 answered, 1 returned no content) · 116 item(s) ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · 17 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 320 in 14 days (22.86 per day) · most recent 2026-12-03 |
-| Content length | 429 characters average, 399 median (shortest 271, longest 1,084) |
+| Items ingested | 337 in 14 days (24.07 per day) · most recent 2026-12-04 |
+| Content length | 429 characters average, 400 median (shortest 271, longest 1,084) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to api.congress.gov | 330 request(s) · 329 answered · 0 declined (4xx) · 1 server declined (5xx) · 0 no response — 0.3% returned no content |
+| Our requests to api.congress.gov | 329 request(s) · 328 answered · 0 declined (4xx) · 1 server declined (5xx) · 0 no response — 0.3% returned no content |
 
-last answered request 2026-12-05T05:00:13.127+00:00 UTC.
+last answered request 2026-12-06T05:00:24.562+00:00 UTC.
 
-320 item(s) in the last 14 days; most recent 2026-12-03; 1 of 330 request(s) to api.congress.gov returned no content.
+337 item(s) in the last 14 days; most recent 2026-12-04; 1 of 329 request(s) to api.congress.gov returned no content.
 
 ### All time
 
-- **Our requests to api.congress.gov, all time (since 2026-08-01):** 3,353 request(s) · 3,329 answered · 24 returned no content
+- **Our requests to api.congress.gov, all time (since 2026-08-01):** 3,377 request(s) · 3,353 answered · 24 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.congress.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-06 | 0 | 26 | 300 |
 | 2026-11-07 | 0 | 33 | 1096 |
 | 2026-11-08 | 0 | 28 | 285 |
 | 2026-11-09 | 41 | 26 | 463 |
@@ -126,13 +125,14 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-01 | 60 | 27 | 306 |
 | 2026-12-02 | 66 | 25 | 308 |
 | 2026-12-03 | 116 | 25 | 322 |
-| 2026-12-04 | 0 | 26 | 306 |
-| 2026-12-05 | 0 | 1 | 351 |
+| 2026-12-04 | 17 | 26 | 306 |
+| 2026-12-05 | 0 | 24 | 333 |
+| 2026-12-06 | 0 | 1 | 281 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ingestion of the Congress.gov API runs through the bill endpoint only, polled once per run as a conditional GET of one page of 250 records. Items are structured JSON bill-action records, one per bill, carrying the measure's identity and latest action, and no article pages are fetched. Items are dated by the publisher's action date, and the registry notes record that the action typically appears in the API the morning after it occurs. Over the 14-day window we recorded 77 items, or 5.5 per day, with the most recent on 2026-11-03. Daily detail shows 53 items on 2026-10-30, 7 on 2026-11-03 and 2 on 2026-11-04, with none on the other displayed days. Of 334 requests, 5 returned no content (1.5 percent), all of them in the 00:00 hour on 2026-11-03. Delivery mode is feed-only, and the bill page links returned HTTP 403 to our identified client, so no article fetch is made. Compared with the previous assessment, which recorded 647 items over 14 days at 46.21 per day, the item count is substantially lower in this window. Committee, nomination, treaty and House roll-call endpoints are not ingested.
+We ingest the Congress.gov API through the bill endpoint only: one conditional GET of a page of 250 bill records per poll, with no article fetches. Each item is one bill's latest action, dated by the publisher's actionDate; the registry notes that records appear the morning after the action. Over the 14-day window we recorded 337 items at 24.07 per day, up from 77 items at 5.5 per day in the prior assessment. Item text averaged 429 characters (median 400, range 271 to 1,084). The most recent item is dated 2026-12-04, compared with 2026-11-03. Of 329 requests, 328 returned content and one returned no content (0.3 percent) in the 05 hour on 2026-12-04; the prior assessment recorded 334 requests, with 5 returning no content (1.5 percent). Items cluster in a few hours: 116 items were recorded on 2026-12-04 and 66 on 2026-12-03, with peaks in the 04 and 07 hours. The registry records that a burst of more than 250 updates within one poll interval is not currently detected, and that two actions on one bill on one day collapse to one item.
 
-_Model-written assessment of our own ingestion, generated 2026-11-05 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
