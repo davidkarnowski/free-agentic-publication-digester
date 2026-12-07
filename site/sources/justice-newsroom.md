@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 416 item(s) in the last 14 days; most recent 2026-12-04; 24 of 330 request(s) to www.justice.gov returned no content.
+**delivering** — 340 item(s) in the last 14 days; most recent 2026-12-04; 24 of 329 request(s) to www.justice.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 416 in 14 days (29.71 per day) · most recent 2026-12-04 |
-| Content length | 315 characters average, 304 median (shortest 35, longest 1,054) |
+| Items ingested | 340 in 14 days (24.29 per day) · most recent 2026-12-04 |
+| Content length | 316 characters average, 306 median (shortest 35, longest 1,054) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.justice.gov | 330 request(s) · 306 answered · 21 declined (4xx) · 3 server declined (5xx) · 0 no response — 7.3% returned no content |
+| Our requests to www.justice.gov | 329 request(s) · 305 answered · 21 declined (4xx) · 3 server declined (5xx) · 0 no response — 7.3% returned no content |
 
-last answered request 2026-12-06T05:00:22.844+00:00 UTC.
+last answered request 2026-12-07T05:00:23.328+00:00 UTC.
 
-416 item(s) in the last 14 days; most recent 2026-12-04; 24 of 330 request(s) to www.justice.gov returned no content.
+340 item(s) in the last 14 days; most recent 2026-12-04; 24 of 329 request(s) to www.justice.gov returned no content.
 
 ### All time
 
-- **Our requests to www.justice.gov, all time (since 2026-07-30):** 3,407 request(s) · 3,339 answered · 68 returned no content
+- **Our requests to www.justice.gov, all time (since 2026-07-30):** 3,431 request(s) · 3,363 answered · 68 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.justice.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-07 | 0 | 25 | 177 |
 | 2026-11-08 | 0 | 25 | 214 |
 | 2026-11-09 | 71 | 27 | 300 |
 | 2026-11-10 | 74 | 25 | 379 |
@@ -125,7 +124,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 48 | 25 | 328 |
 | 2026-12-04 | 28 | 25 | 277 |
 | 2026-12-05 | 0 | 25 | 284 |
-| 2026-12-06 | 0 | 1 | 348 |
+| 2026-12-06 | 0 | 24 | 234 |
+| 2026-12-07 | 0 | 1 | 298 |
 
 ## Our ingestion assessment
 

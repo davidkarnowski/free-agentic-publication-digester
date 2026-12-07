@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 9 item(s) in the last 14 days; most recent 2026-12-04; 9 of 336 request(s) to www.dol.gov returned no content.
+**delivering** — 8 item(s) in the last 14 days; most recent 2026-12-04; 8 of 335 request(s) to www.dol.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,18 +72,18 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 
 | Measure | Value |
 |---|---|
-| Items ingested | 9 in 14 days (0.64 per day) · most recent 2026-12-04 |
-| Content length | 1,627 characters average, 1,660 median (shortest 460, longest 4,068) |
+| Items ingested | 8 in 14 days (0.57 per day) · most recent 2026-12-04 |
+| Content length | 1,321 characters average, 1,642 median (shortest 460, longest 2,098) |
 | Delivery mode | feed-fallback — the feed's summary, used because the article page could not be read |
-| Our requests to www.dol.gov | 336 request(s) · 327 answered · 9 declined (4xx) · 0 server declined (5xx) · 0 no response — 2.7% returned no content |
+| Our requests to www.dol.gov | 335 request(s) · 327 answered · 8 declined (4xx) · 0 server declined (5xx) · 0 no response — 2.4% returned no content |
 
-last answered request 2026-12-06T05:00:24.141+00:00 UTC.
+last answered request 2026-12-07T05:00:23.279+00:00 UTC.
 
-9 item(s) in the last 14 days; most recent 2026-12-04; 9 of 336 request(s) to www.dol.gov returned no content.
+8 item(s) in the last 14 days; most recent 2026-12-04; 8 of 335 request(s) to www.dol.gov returned no content.
 
 ### All time
 
-- **Our requests to www.dol.gov, all time (since 2026-07-30):** 3,482 request(s) · 3,401 answered · 81 returned no content
+- **Our requests to www.dol.gov, all time (since 2026-07-30):** 3,507 request(s) · 3,426 answered · 81 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.dol.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-07 | 0 | 25 | 132 |
 | 2026-11-08 | 0 | 26 | 147 |
 | 2026-11-09 | 1 | 27 | 183 |
 | 2026-11-10 | 3 | 28 | 110 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 2 | 27 | 158 |
 | 2026-12-04 | 1 | 26 | 198 |
 | 2026-12-05 | 0 | 25 | 174 |
-| 2026-12-06 | 0 | 1 | 1618 |
+| 2026-12-06 | 0 | 25 | 218 |
+| 2026-12-07 | 0 | 1 | 240 |
 
 ## Our ingestion assessment
 

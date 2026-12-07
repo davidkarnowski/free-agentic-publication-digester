@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 42 item(s) in the last 14 days; most recent 2026-12-05; 0 of 369 request(s) to news.va.gov returned no content.
+**delivering** — 40 item(s) in the last 14 days; most recent 2026-12-06; 0 of 367 request(s) to news.va.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-06T04:58:07Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,18 +72,18 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 2 item(s) i
 
 | Measure | Value |
 |---|---|
-| Items ingested | 42 in 14 days (3.0 per day) · most recent 2026-12-05 |
-| Content length | 7,238 characters average, 6,804 median (shortest 5,260, longest 11,479) |
+| Items ingested | 40 in 14 days (2.86 per day) · most recent 2026-12-06 |
+| Content length | 7,187 characters average, 6,842 median (shortest 5,260, longest 10,794) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to news.va.gov | 369 request(s) · 369 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to news.va.gov | 367 request(s) · 367 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-06T05:00:22.870+00:00 UTC.
+last answered request 2026-12-07T05:00:23.413+00:00 UTC.
 
-42 item(s) in the last 14 days; most recent 2026-12-05; 0 of 369 request(s) to news.va.gov returned no content.
+40 item(s) in the last 14 days; most recent 2026-12-06; 0 of 367 request(s) to news.va.gov returned no content.
 
 ### All time
 
-- **Our requests to news.va.gov, all time (since 2026-07-30):** 3,766 request(s) · 3,760 answered · 6 returned no content
+- **Our requests to news.va.gov, all time (since 2026-07-30):** 3,793 request(s) · 3,787 answered · 6 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to news.va.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-07 | 2 | 27 | 234 |
 | 2026-11-08 | 2 | 28 | 260 |
 | 2026-11-09 | 5 | 31 | 255 |
 | 2026-11-10 | 6 | 32 | 388 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 3 | 28 | 276 |
 | 2026-12-04 | 3 | 28 | 246 |
 | 2026-12-05 | 2 | 26 | 277 |
-| 2026-12-06 | 0 | 1 | 357 |
+| 2026-12-06 | 2 | 27 | 236 |
+| 2026-12-07 | 0 | 1 | 374 |
 
 ## Our ingestion assessment
 
