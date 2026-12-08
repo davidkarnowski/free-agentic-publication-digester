@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-02; 1 of 327 request(s) to ofac.treasury.gov returned no content.
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-07; 1 of 327 request(s) to ofac.treasury.gov returned no content.
 
-This label has held since 2026-12-02T15:19:46Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
+This label has held since 2026-12-02T15:19:46Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-02 |
-| Content length | 69 characters average, 69 median (shortest 69, longest 69) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-07 |
+| Content length | 78 characters average, 78 median (shortest 69, longest 88) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to ofac.treasury.gov | 327 request(s) · 326 answered · 0 declined (4xx) · 0 server declined (5xx) · 1 no response — 0.3% returned no content |
 
-last answered request 2026-12-07T05:00:34.905+00:00 UTC.
+last answered request 2026-12-08T05:00:23.444+00:00 UTC.
 
-1 item(s) in the last 14 days; most recent 2026-12-02; 1 of 327 request(s) to ofac.treasury.gov returned no content.
+2 item(s) in the last 14 days; most recent 2026-12-07; 1 of 327 request(s) to ofac.treasury.gov returned no content.
 
 ### All time
 
-- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,760 request(s) · 1,759 answered · 1 returned no content
+- **Our requests to ofac.treasury.gov, all time (since 2026-09-28):** 1,785 request(s) · 1,784 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to ofac.treasury.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-08 | 0 | 25 | 9025 |
 | 2026-11-09 | 1 | 27 | 9007 |
 | 2026-11-10 | 0 | 25 | 9082 |
 | 2026-11-11 | 0 | 25 | 9194 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-04 | 0 | 25 | 9137 |
 | 2026-12-05 | 0 | 25 | 9362 |
 | 2026-12-06 | 0 | 25 | 9253 |
-| 2026-12-07 | 0 | 1 | 9181 |
+| 2026-12-07 | 1 | 25 | 9319 |
+| 2026-12-08 | 0 | 1 | 8154 |
 
 ## Our ingestion assessment
 

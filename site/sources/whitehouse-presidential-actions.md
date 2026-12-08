@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-04; 0 of 1319 request(s) to www.whitehouse.gov returned no content.
+**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-04; 0 of 1315 request(s) to www.whitehouse.gov returned no content.
 
-This label has held since 2026-08-06T23:57:19Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
+This label has held since 2026-08-06T23:57:19Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,7 +69,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 96 request(s) (96 answered, 0 returned no content) · no items ingested
+Last 24 hours: 100 request(s) (100 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -78,15 +78,15 @@ Last 24 hours: 96 request(s) (96 answered, 0 returned no content) · no items in
 | Items ingested | 6 in 14 days (0.43 per day) · most recent 2026-12-04 |
 | Content length | 6,206 characters average, 5,638 median (shortest 4,738, longest 8,211) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.whitehouse.gov | 1,319 request(s) · 1,319 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.whitehouse.gov | 1,315 request(s) · 1,315 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-07T05:00:26.582+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2026-12-08T05:00:16.967+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-6 item(s) in the last 14 days; most recent 2026-12-04; 0 of 1319 request(s) to www.whitehouse.gov returned no content.
+6 item(s) in the last 14 days; most recent 2026-12-04; 0 of 1315 request(s) to www.whitehouse.gov returned no content.
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 9,792 request(s) · 9,775 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 9,892 request(s) · 9,875 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-08 | 0 | 100 | 72 |
 | 2026-11-09 | 1 | 109 | 92 |
 | 2026-11-10 | 3 | 103 | 96 |
 | 2026-11-11 | 0 | 100 | 80 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-04 | 2 | 103 | 77 |
 | 2026-12-05 | 0 | 100 | 66 |
 | 2026-12-06 | 0 | 96 | 76 |
-| 2026-12-07 | 0 | 4 | 46 |
+| 2026-12-07 | 0 | 100 | 82 |
+| 2026-12-08 | 0 | 4 | 113 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest this RSS feed in full mode: we poll the feed, then fetch each new item's page for the full instrument text, because the feed descriptions are teasers of about 400 to 700 characters. Over the 14-day window we measured four items at 0.29 per day, with the most recent dated 2026-11-05. The daily breakdown for 2026-11-01 through 2026-11-07 records two items on 2026-11-03 and one on 2026-11-05. Document length had a median of 8,507 characters, an average of 10,135, and a range of 7,193 to 16,334. Of 1,324 requests to www.whitehouse.gov, none returned no content, and health reads delivering. Compared with the 2026-10-08 assessment, which counted nine items at 0.64 per day with an average of 8,985 characters and seven requests out of 977 that returned no content, the item count and rate are lower and the average length is higher. The feed holds 30 items spanning about six weeks.
+We ingest the White House Presidential Actions RSS feed in full mode: we poll the feed, then fetch each new item's page for the instrument text, because the feed descriptions are teasers of roughly 400 to 700 characters. In the 14-day window we measured six items at 0.43 per day, the most recent dated 2026-12-04, with one item on 2026-12-03 and two on 2026-12-04 in the daily breakdown. Document length had a median of 5,638 characters, an average of 6,206, and a range of 4,738 to 8,211. Of 1,315 requests to www.whitehouse.gov, none returned no content, and health reads delivering with no consecutive collector errors. The registry notes that presidential actions reach this digest through the Federal Register compilation, measured at about a five-day lag, and that items overlap whitehouse-executive-orders with identical link URLs. Compared with the 2026-11-07 assessment, which counted four items at 0.29 per day with the most recent dated 2026-11-05, the window now holds more items, the most recent date has moved to 2026-12-04, and the median and average lengths have fallen from 8,507 and 10,135 characters.
 
-_Model-written assessment of our own ingestion, generated 2026-11-07 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-08 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

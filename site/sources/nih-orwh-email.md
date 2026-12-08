@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-10-28, 40 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-10-28, 41 days ago (quiet past 7 days).
 
-This label has held since 2026-11-05T05:18:40Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
+This label has held since 2026-11-05T05:18:40Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -83,7 +83,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-10-28, 40 days ago (quiet past 7 days).
+Most recent item 2026-10-28, 41 days ago (quiet past 7 days).
 
 ### All time
 
@@ -97,6 +97,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-NIH Office of Research on Women's Health bulletins reach us by email from orwh@subscriptions.nih.gov, through NIH's own subscription flow. The source was activated on 2026-10-01 after observed delivery. Bulletins carry the full item text and are DKIM-verified at ingest. In the current 14-day window we hold one item of 1622 characters, at a rate of 0.07 items per day, dated 2026-10-28, nine days before the measurement. The health label is quiet. The mailbox recorded one bulletin with no administrative messages, errors, or refused deliveries. The registry notes that a meaningful share of this mail is event and webinar invitations, alongside research and funding news, and describes the stream as mixed signal. The previous assessment of 2026-10-17 counted three items in its window at 0.21 per day, with the most recent dated 2026-10-16, a length range of 1250 to 5977 characters, and an average of about 2950 characters. Since then the window holds one item rather than three, the most recent item date has moved to 2026-10-28, and the average length is 1622 characters.
+NIH Office of Research on Women's Health bulletins reach us by email from orwh@subscriptions.nih.gov, through NIH's own subscription flow. The source was activated on 2026-10-01 on observed delivery. The registry describes the stream as mixed signal, since a meaningful share of the mail is event and webinar invitations alongside research and funding news. Bulletins carry full item text and are DKIM-verified at ingest. In the current 14-day window we measured zero items and zero mailbox bulletins, with no administrative messages, errors, or refusals. The most recent item remains dated 2026-10-28, 41 days before the measurement, and health reads quiet, with the health reason stating quiet past 7 days. No average length is reported because the window holds no items. Compared with the 2026-11-06 assessment, which counted one item of 1,622 characters at 0.07 per day, dated 2026-10-28 and nine days before that measurement, the window is now empty, the most recent item date is unchanged, and the health label remains quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-06 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-08 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

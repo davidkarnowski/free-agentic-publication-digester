@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-02; 0 of 671 request(s) to www.occ.gov returned no content.
+**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-02; 0 of 669 request(s) to www.occ.gov returned no content.
 
-This label has held since 2026-11-06T16:29:25Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
+This label has held since 2026-11-06T16:29:25Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,15 +71,15 @@ Last 24 hours: 50 request(s) (50 answered, 0 returned no content) · no items in
 | Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-02 |
 | Content length | 8,743 characters average, 6,230 median (shortest 5,499, longest 17,015) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.occ.gov | 671 request(s) · 671 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.occ.gov | 669 request(s) · 669 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-07T05:00:24.983+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
+last answered request 2026-12-08T05:00:15.026+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
 
-4 item(s) in the last 14 days; most recent 2026-12-02; 0 of 671 request(s) to www.occ.gov returned no content.
+4 item(s) in the last 14 days; most recent 2026-12-02; 0 of 669 request(s) to www.occ.gov returned no content.
 
 ### All time
 
-- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,214 request(s) · 3,213 answered · 1 returned no content
+- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,264 request(s) · 3,263 answered · 1 returned no content
 
 This host serves 2 registered sources, so these figures are host-wide.
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.occ.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-08 | 0 | 52 | 210 |
 | 2026-11-09 | 0 | 52 | 217 |
 | 2026-11-10 | 1 | 51 | 220 |
 | 2026-11-11 | 0 | 50 | 227 |
@@ -120,12 +119,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-04 | 0 | 51 | 207 |
 | 2026-12-05 | 0 | 50 | 213 |
 | 2026-12-06 | 0 | 50 | 206 |
-| 2026-12-07 | 0 | 2 | 224 |
+| 2026-12-07 | 0 | 50 | 216 |
+| 2026-12-08 | 0 | 2 | 250 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest OCC Bulletins in full mode: we poll the RSS feed hourly and fetch each bulletin's text from its own page. The feed has no GUIDs, so items are identified by bulletin link, and its dates use RFC 822 form without a weekday. Over the 14-day window we measured two items at 0.14 per day, with lengths between 5,823 and 6,314 characters (average 6,068). The most recent item is dated 2026-11-06, and the daily breakdown records both items on that day. Of 667 requests to www.occ.gov, none returned no content, and health reads delivering. Compared with the 2026-11-01 assessment, which counted four items at 0.29 per day with the most recent dated 2026-10-23, the window now holds fewer items, the most recent date has moved forward, and the average length has fallen from 8,275 to 6,068 characters. That assessment recorded one request out of 665 that received no response and no items from 2026-10-26 through 2026-11-01.
+We ingest OCC Bulletins in full mode: we poll the RSS feed hourly and fetch each bulletin's text from its own page. The feed has no GUIDs, so items are identified by bulletin link, and its dates use RFC 822 form without a weekday. In the 14-day window we measured four items at 0.29 per day, the most recent dated 2026-12-02, with two items on that date in the daily breakdown. Lengths ranged from 5,499 to 17,015 characters, with a median of 6,230 and an average of 8,743. Of 669 requests to www.occ.gov, none returned no content, and health reads delivering. The registry notes that an OCC rulemaking can also appear in the Federal Register, which we collect separately; the bulletin and the Federal Register document are kept as separate items and not merged. Compared with the 2026-11-07 assessment, which counted two items at 0.14 per day with the most recent dated 2026-11-06 and an average of 6,068 characters, the window holds more items, the most recent date has moved forward to 2026-12-02, and the average length has risen to 8,743 characters. The 2026-11-01 assessment recorded one request out of 665 that received no response; the cause is not visible from our side.
 
-_Model-written assessment of our own ingestion, generated 2026-11-07 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-08 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

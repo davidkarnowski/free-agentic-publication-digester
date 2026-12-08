@@ -53,7 +53,7 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 **delivering** — 6 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
 
-This label has held since 2026-11-05T16:28:41Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
+This label has held since 2026-11-05T16:28:41Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -88,7 +88,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-08 | 0 |
 | 2026-11-09 | 0 |
 | 2026-11-10 | 2 |
 | 2026-11-11 | 0 |
@@ -118,11 +117,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-05 | 0 |
 | 2026-12-06 | 0 |
 | 2026-12-07 | 0 |
+| 2026-12-08 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Federal Reserve Board announcements reach us by email from frb-webannouncements@announcements.federalreserve.gov. The subscription was confirmed on 2026-07-29. The Board runs its own notification system rather than GovDelivery, and the registry notes the adapter does not assume a single platform. Bulletins carry the full message text and are DKIM-verified and archived at ingest. In the current 14-day window we hold one item of 577 characters, at a rate of 0.07 items per day, dated 2026-11-05, one day before the measurement. The health label is delivering. The mailbox recorded three bulletins with no administrative messages, errors, or refused deliveries. The registry notes that Federal Reserve Bank of New York alerts are also confirmed on the same address. The previous assessment of 2026-10-25 recorded two bulletins at 0.14 per day, averaging 540 characters, with the most recent dated 2026-10-16 and none in the prior seven days. Since then the window holds one item rather than two, the most recent item date has moved to 2026-11-05, the mailbox bulletin count has risen from two to three, and the average length is 577 characters.
+Federal Reserve Board announcements reach us by email from frb-webannouncements@announcements.federalreserve.gov, a subscription the registry records as confirmed on 2026-07-29. The Board runs its own notification system rather than a single platform, and the registry describes this source as a corroborating sibling of the active federal-reserve-news feed. Bulletins are ingested with full message text, DKIM-verified and archived at ingest. In the 14-day window we measured six items at 0.43 per day, the most recent dated 2026-12-04. Lengths ranged from 422 to 685 characters, with a median of 543 and an average of 555. The mailbox recorded six bulletins with no administrative messages, errors, or refused deliveries, and health reads delivering. Compared with the 2026-11-06 assessment, which counted one item of 577 characters at 0.07 per day, dated 2026-11-05, the window now holds more items, the most recent date has moved to 2026-12-04, the mailbox bulletin count has risen from three to six, and the average length has fallen slightly.
 
-_Model-written assessment of our own ingestion, generated 2026-11-06 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-08 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

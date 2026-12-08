@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
+**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
 
-This label has held since 2026-11-05T15:54:14Z (UTC) and was last re-checked 2026-12-07T04:58:29Z (UTC).
+This label has held since 2026-11-05T15:54:14Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -73,14 +73,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 6 in 14 days (0.43 per day) · most recent 2026-12-04 |
-| Content length | 2,034 characters average, 880 median (shortest 641, longest 6,688) |
+| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-04 |
+| Content length | 1,103 characters average, 854 median (shortest 641, longest 2,281) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 6 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-04 |
+| Mailbox | 5 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-04 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-6 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
+5 item(s) in the last 14 days; most recent 2026-12-04, delivered by email.
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-08 | 0 |
 | 2026-11-09 | 0 |
 | 2026-11-10 | 2 |
 | 2026-11-11 | 0 |
@@ -122,11 +121,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-05 | 0 |
 | 2026-12-06 | 0 |
 | 2026-12-07 | 0 |
+| 2026-12-08 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Library of Congress bulletins reach us by email from loc@service.govdelivery.com. The subscription was registered on 2026-09-26 through the publisher's own signup flow, and ingestion began with the first poll after deployment. First delivery was on 2026-09-28, and earlier bulletins were not backfilled. Each bulletin carries the full item text and is DKIM-verified, with the signing domain being the delivery platform's, service.govdelivery.com. Our inbox rule labels and ingests this mail, and the same message in the junk folder would be refused. In the current 14-day window we hold three items, one per bulletin, between 756 and 1180 characters, with a median of 982 and an average of 973, at 0.21 items per day. The most recent item is dated 2026-11-05, and the health label is delivering. The mailbox recorded three bulletins with no administrative messages, errors, or refusals, and the collector reports no consecutive errors. The previous assessment of 2026-10-30 counted seven bulletins in its window, with the most recent dated 2026-10-28 and an upper length bound of 1258 characters. We make no claim about coverage of the agency's full output. This stream measures only what this subscription delivers.
+Library of Congress bulletins reach us by email from loc@service.govdelivery.com. The subscription was registered on 2026-09-26, and ingestion began with the first poll after deployment, so earlier bulletins were not backfilled; the first delivery we recorded was on 2026-09-28. Each bulletin carries full item text and is DKIM-verified, with the signing domain being service.govdelivery.com. Our inbox rule labels and ingests this mail, and the same message in the junk folder would be refused. In the 14-day window we measured five items at 0.36 per day, the most recent dated 2026-12-04, with one item on 2026-12-02 and one on 2026-12-04 in the daily breakdown. Lengths ranged from 641 to 2,281 characters, with a median of 854 and an average of 1,103. The mailbox recorded five bulletins with no administrative messages, errors, or refusals. This stream measures only what this subscription delivers, and we make no claim about coverage of the agency's full output. Compared with the 2026-11-06 assessment, which counted three items at 0.21 per day with the most recent dated 2026-11-05 and an average of 973 characters, the window holds more items, the most recent date has moved to 2026-12-04, and the length range has widened.
 
-_Model-written assessment of our own ingestion, generated 2026-11-06 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-08 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
