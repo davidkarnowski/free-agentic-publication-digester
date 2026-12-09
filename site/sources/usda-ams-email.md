@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-30, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-30, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-30T20:10:05Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
+This label has held since 2026-12-08T05:11:30Z (UTC) and was last re-checked 2026-12-09T04:42:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -79,7 +79,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-30, 8 days ago (quiet past 7 days).
+Most recent item 2026-11-30, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-09 | 0 |
 | 2026-11-10 | 0 |
 | 2026-11-11 | 0 |
 | 2026-11-12 | 0 |
@@ -121,11 +120,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-06 | 0 |
 | 2026-12-07 | 0 |
 | 2026-12-08 | 0 |
+| 2026-12-09 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Agricultural Marketing Service bulletins by email from usdaams@public.govdelivery.com through the email adapter. Full text is carried in each message, which is DKIM verified and archived. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The registry status is planned at tier 3, and the Gate-3 coverage evaluation is still pending first ingested bulletins. Over the 14-day window we ingested 1 item at 0.07 per day, dated 2026-11-30, measuring 7,038 characters. The mailbox recorded 1 bulletin and 1 message, with no administrative messages, errors, or refused deliveries, and the collector reports no consecutive errors. Health reads delivering. Since the previous assessment on 2026-11-05, which recorded 1 item of 2,226 characters dated 2026-10-27 with health reading quiet, the item count and mailbox count are unchanged at 1, the most recent item date has moved from 2026-10-27 to 2026-11-30, the single measured item length has moved from 2,226 to 7,038 characters, and health has moved to delivering.
+We ingest Agricultural Marketing Service bulletins by email from usdaams@public.govdelivery.com through the email adapter. Each message carries the full text and is DKIM verified and archived. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The registry status is planned at tier 3, and the Gate-3 coverage evaluation is pending the first ingested bulletins. The 14-day window holds one item, dated 2026-11-30 and measuring 7,038 characters, a rate of 0.07 per day. The mailbox records one message and one bulletin, with no errors, administrative messages, or refused deliveries, and the collector reports no consecutive errors. The most recent item is 9 days old, so health reads quiet. Since the 2026-12-01 assessment, the item count, item date, measured length, and mailbox counts are unchanged. Health is the only change, moving from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-09 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

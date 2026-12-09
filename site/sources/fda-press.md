@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-03; 0 of 331 request(s) to www.fda.gov returned no content.
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-03; 0 of 329 request(s) to www.fda.gov returned no content.
 
-This label has held since 2026-12-03T20:37:04Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
+This label has held since 2026-12-03T20:37:04Z (UTC) and was last re-checked 2026-12-09T04:42:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,15 +71,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-03 |
 | Content length | 6,585 characters average, 6,585 median (shortest 6,585, longest 6,585) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.fda.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fda.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-08T05:00:14.559+00:00 UTC.
+last answered request 2026-12-09T05:00:19.383+00:00 UTC.
 
-1 item(s) in the last 14 days; most recent 2026-12-03; 0 of 331 request(s) to www.fda.gov returned no content.
+1 item(s) in the last 14 days; most recent 2026-12-03; 0 of 329 request(s) to www.fda.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fda.gov, all time (since 2026-07-30):** 3,494 request(s) · 3,492 answered · 2 returned no content
+- **Our requests to www.fda.gov, all time (since 2026-07-30):** 3,519 request(s) · 3,517 answered · 2 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fda.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-09 | 1 | 27 | 308 |
 | 2026-11-10 | 0 | 25 | 144 |
 | 2026-11-11 | 0 | 26 | 145 |
 | 2026-11-12 | 0 | 29 | 255 |
@@ -118,7 +117,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-05 | 0 | 25 | 174 |
 | 2026-12-06 | 0 | 25 | 181 |
 | 2026-12-07 | 0 | 25 | 374 |
-| 2026-12-08 | 0 | 1 | 246 |
+| 2026-12-08 | 0 | 25 | 237 |
+| 2026-12-09 | 0 | 1 | 204 |
 
 ## Our ingestion assessment
 

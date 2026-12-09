@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-07; 0 of 326 request(s) to www.energy.gov returned no content.
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-07; 0 of 325 request(s) to www.energy.gov returned no content.
 
-This label has held since 2026-11-07T17:46:27Z (UTC) and was last re-checked 2026-12-08T04:54:28Z (UTC).
+This label has held since 2026-11-07T17:46:27Z (UTC) and was last re-checked 2026-12-09T04:42:07Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,7 +67,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -76,15 +76,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) i
 | Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-07 |
 | Content length | 175 characters average, 190 median (shortest 92, longest 243) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.energy.gov | 326 request(s) · 326 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.energy.gov | 325 request(s) · 325 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-08T05:00:13.132+00:00 UTC.
+last answered request 2026-12-09T05:00:18.063+00:00 UTC.
 
-3 item(s) in the last 14 days; most recent 2026-12-07; 0 of 326 request(s) to www.energy.gov returned no content.
+3 item(s) in the last 14 days; most recent 2026-12-07; 0 of 325 request(s) to www.energy.gov returned no content.
 
 ### All time
 
-- **Our requests to www.energy.gov, all time (since 2026-09-28):** 1,792 request(s) · 1,792 answered · 0 returned no content
+- **Our requests to www.energy.gov, all time (since 2026-09-28):** 1,817 request(s) · 1,817 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.energy.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-09 | 0 | 26 | 80 |
 | 2026-11-10 | 1 | 25 | 488 |
 | 2026-11-11 | 0 | 25 | 64 |
 | 2026-11-12 | 0 | 31 | 126 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-05 | 0 | 24 | 84 |
 | 2026-12-06 | 0 | 25 | 82 |
 | 2026-12-07 | 1 | 25 | 113 |
-| 2026-12-08 | 0 | 1 | 308 |
+| 2026-12-08 | 0 | 25 | 92 |
+| 2026-12-09 | 0 | 1 | 82 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the Department of Energy newsroom through an HTML index listing, with one listing fetch per poll (about one request per hour) using the index_item_path hint /articles/. Article pages are not fetched. The 14-day window holds 7 items carrying the publisher's own dates, the most recent dated 2026-11-07, with a median of 194 characters, an average of 389, and a range of 112 to 915. The seven-day daily breakdown records one item, on 2026-11-07. No machine-readable feed is advertised. All 329 requests to www.energy.gov were answered, with none failing. The registry notes record probes and an activation on 2026-09-28, but no delivery incidents. The listing shows its first page only, and entries we cannot date are dropped rather than dated by observation. Since the 2026-10-30 assessment, which recorded 13 items with the latest dated 2026-10-28, the window count is now 7. The median moved from 192 to 194 characters, the average from 360 to 389, and the request total from 328 to 329, with no failures in either assessment.
+We ingest Energy Press Releases through an HTML index adapter, with one listing fetch per poll using the index_item_path hint /articles/. Article pages are not fetched, and no machine-readable feed is advertised. The 14-day window holds 3 items, the most recent dated 2026-12-07, a rate of 0.21 per day. The seven-day breakdown holds one item, on 2026-12-07. Item lengths have a median of 190 characters, an average of 175, and a range of 92 to 243. Of 325 requests to www.energy.gov, all were answered and none failed, and health reads delivering. The registry notes record that navigation links on the page share the release date markup, so an earlier probe without the path hint dated several of them, and that the listing shows only its first page, with undatable entries dropped rather than dated by observation. Since the 2026-11-08 assessment, which recorded 7 items with the most recent dated 2026-11-07, the window count fell to 3 and the most recent date moved to 2026-12-07. The median moved from 194 to 190 characters, the average from 389 to 175, and the request total from 329 to 325, with no failures in either assessment.
 
-_Model-written assessment of our own ingestion, generated 2026-11-08 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-09 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

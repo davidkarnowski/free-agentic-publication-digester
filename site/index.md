@@ -14,13 +14,13 @@ An automated, citation-bound, opinion-agnostic daily digest of official United S
 
 ## The last 7 days
 
+- [Daily Digest — 2026-12-08](2026-12-08.md) — On the congressional floor, the digest carries four recorded roll call votes, and the floor items observed are from the Senate.
 - [Daily Digest — 2026-12-07](2026-12-07.md) — The digest carries one recorded roll-call vote and one new public law.
 - [Daily Digest — 2026-12-06](2026-12-06.md)
 - [Daily Digest — 2026-12-05](2026-12-05.md) — The digest carries 28 House sections of the Congressional Record, 6 Daily Digest entries and 4 Extensions of Remarks; the items below do not describe recorded votes in either chamber.
 - [Daily Digest — 2026-12-04](2026-12-04.md) — In the House, Representative Walberg called up H.R. 3495, the Direct Seller and Real Estate Agent Harmonization Act, under House Resolution 1679.
 - [Daily Digest — 2026-12-03](2026-12-03.md) — On the floor, the House passed S. 162, the Recruiting Families Using Data Act of 2025, 382-42 under suspension of the rules.
 - [Daily Digest — 2026-12-02](2026-12-02.md) — On the House floor, members ordered the previous question on H. Res. 1678 by 214-211 and adopted the rule 213-210, then voted 249-176 (Roll No. 332) to concur in the Senate amendment to H.R. 2347, which substitutes the Bipartisan American Affordability and Jobs Act of 2026.
-- [Daily Digest — 2026-12-01](2026-12-01.md) — On the House floor, the Congressional Record shows members considering several measures under suspension of the rules, including S. 4631 on whistleblower protections for contractors and S. 494, the National Plan for Epilepsy Act.
 
 ## Earlier days
 
