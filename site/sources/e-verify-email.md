@@ -6,7 +6,7 @@
 
 # E-Verify (email)
 
-planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Homeland Security, U.S. Citizenship and Immigration Services
+planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Homeland Security, U.S. Citizenship and Immigration Services
 
 Official site: https://www.e-verify.gov/ · All sources: [sources.md](../sources.md)
 
@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-12, 27 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-09, delivered by email.
 
-This label has held since 2026-11-20T05:06:08Z (UTC) and was last re-checked 2026-12-09T04:42:07Z (UTC).
+This label has held since 2026-12-09T15:20:24Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,18 +66,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-11-12 |
-| Mailbox | no message from this sender in the last 14 days |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-09 |
+| Content length | 1,723 characters average, 1,723 median (shortest 1,723, longest 1,723) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-09 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-12, 27 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-09, delivered by email.
 
 ### All time
 
@@ -89,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-10 | 0 |
 | 2026-11-11 | 0 |
 | 2026-11-12 | 1 |
 | 2026-11-13 | 0 |
@@ -118,12 +119,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-06 | 0 |
 | 2026-12-07 | 0 |
 | 2026-12-08 | 0 |
-| 2026-12-09 | 0 |
+| 2026-12-09 | 1 |
+| 2026-12-10 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest E-Verify bulletins from e-verify.uscis@messages.dhs.gov through the email adapter in full-text delivery mode, with DKIM verified at ingest. The registry status is planned. The subscription was confirmed through the publisher's signup flow and registered 2026-09-26. Ingestion began at the first poll after deployment, and earlier bulletins were not backfilled. The registry records gate-3 coverage evaluation as pending. In the 14-day window we measured one bulletin, dated 2026-11-12, at 1,719 characters. The mailbox shows one message, with no administrative messages, no errors, and no refused deliveries. Health reads quiet because the item is nine days old. The previous assessment, dated 2026-11-12, measured the same item at 1,719 characters and read health as delivering while the item was the most recent. Since then the item date and length are unchanged, and health has moved from delivering to quiet as the item aged.
+We ingest E-Verify bulletins by email from e-verify.uscis@messages.dhs.gov through the email adapter. Bulletins are delivered with full item text, and DKIM is verified at ingest. The subscription was confirmed through the publisher's signup flow and registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. In the 14-day window we measured one bulletin, dated 2026-12-09, at 1,723 characters. The mailbox shows one message and one bulletin, with no errors and no refused deliveries, last received 2026-12-09T15:14:22Z. Health reads delivering, with one day since the last item. The registry notes record no delivery incident. The previous assessment, dated 2026-11-21, measured one bulletin dated 2026-11-12 at 1,719 characters and recorded health as quiet. Since then the item date has moved to 2026-12-09, the length is now 1,723 characters, and health has changed to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-11-21 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-10 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -6,7 +6,7 @@
 
 # State Travel Advisories
 
-active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of State
+active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of State
 
 Official site: https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html · All sources: [sources.md](../sources.md)
 
@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 8 item(s) in the last 14 days; most recent 2026-12-02; 0 of 326 request(s) to travel.state.gov returned no content.
+**quiet** — Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-11-23T22:04:10Z (UTC) and was last re-checked 2026-12-09T04:42:07Z (UTC).
+This label has held since 2026-11-23T22:04:10Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -74,13 +74,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to travel.state.gov | 326 request(s) · 326 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-09T05:00:18.369+00:00 UTC.
+last answered request 2026-12-10T05:02:20.684+00:00 UTC.
 
-8 item(s) in the last 14 days; most recent 2026-12-02; 0 of 326 request(s) to travel.state.gov returned no content.
+Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to travel.state.gov, all time (since 2026-10-05):** 1,624 request(s) · 1,623 answered · 1 returned no content
+- **Our requests to travel.state.gov, all time (since 2026-10-05):** 1,649 request(s) · 1,648 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to travel.state.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-10 | 0 | 26 | 272 |
 | 2026-11-11 | 0 | 26 | 441 |
 | 2026-11-12 | 0 | 29 | 255 |
 | 2026-11-13 | 0 | 26 | 298 |
@@ -119,7 +118,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-06 | 0 | 24 | 327 |
 | 2026-12-07 | 0 | 25 | 350 |
 | 2026-12-08 | 0 | 25 | 371 |
-| 2026-12-09 | 0 | 1 | 379 |
+| 2026-12-09 | 0 | 25 | 278 |
+| 2026-12-10 | 0 | 1 | 394 |
 
 ## Our ingestion assessment
 

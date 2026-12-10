@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 9 item(s) in the last 14 days; most recent 2026-12-08; 0 of 328 request(s) to www.eeoc.gov returned no content.
+**delivering** — 9 item(s) in the last 14 days; most recent 2026-12-08; 0 of 327 request(s) to www.eeoc.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-09T04:42:07Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -63,7 +63,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 5 item(s) ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -72,15 +72,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 5 item(s) i
 | Items ingested | 9 in 14 days (0.64 per day) · most recent 2026-12-08 |
 | Content length | 627 characters average, 633 median (shortest 584, longest 658) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.eeoc.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.eeoc.gov | 327 request(s) · 327 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-09T05:00:19.327+00:00 UTC.
+last answered request 2026-12-10T05:02:21.353+00:00 UTC.
 
-9 item(s) in the last 14 days; most recent 2026-12-08; 0 of 328 request(s) to www.eeoc.gov returned no content.
+9 item(s) in the last 14 days; most recent 2026-12-08; 0 of 327 request(s) to www.eeoc.gov returned no content.
 
 ### All time
 
-- **Our requests to www.eeoc.gov, all time (since 2026-08-01):** 3,443 request(s) · 3,433 answered · 10 returned no content
+- **Our requests to www.eeoc.gov, all time (since 2026-08-01):** 3,467 request(s) · 3,457 answered · 10 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.eeoc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-10 | 1 | 25 | 295 |
 | 2026-11-11 | 0 | 25 | 267 |
 | 2026-11-12 | 0 | 31 | 459 |
 | 2026-11-13 | 3 | 25 | 359 |
@@ -119,7 +118,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-06 | 0 | 25 | 359 |
 | 2026-12-07 | 1 | 25 | 404 |
 | 2026-12-08 | 5 | 25 | 361 |
-| 2026-12-09 | 0 | 1 | 400 |
+| 2026-12-09 | 0 | 24 | 339 |
+| 2026-12-10 | 0 | 1 | 336 |
 
 ## Our ingestion assessment
 

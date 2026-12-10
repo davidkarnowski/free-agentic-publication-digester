@@ -2,6 +2,12 @@
  "agent_guide": "agents.html",
  "digests": [
   {
+   "canonical_markdown": "digests/2026-12-09.md",
+   "date": "2026-12-09",
+   "html": "https://fapd.info/2026-12-09.html",
+   "teaser": "In the House, recorded votes passed S. 3897, expanding the Public Safety Officers' Benefit Program, 392\u20138 (Roll No. 340), and S. 4395, extending the Terrorism Risk Insurance Program to 2034, 379\u201323 (Roll No. 341)."
+  },
+  {
    "canonical_markdown": "digests/2026-12-08.md",
    "date": "2026-12-08",
    "html": "https://fapd.info/2026-12-08.html",
@@ -812,6 +818,6 @@
    "teaser": "The House introduced 44 bills, 7 with published texts, on topics including offshore oil and gas whistleblower protections, youth mental health and social media, infant formula contaminants, school nutrition, education, trade and manufacturing, occupational safety, and fishing practices, each referred to committee."
   }
  ],
- "generated": "2026-12-09T05:04:23Z",
+ "generated": "2026-12-10T05:07:27Z",
  "title": "Free Agentic Publication Digester \u2014 Daily Federal Digest"
 }

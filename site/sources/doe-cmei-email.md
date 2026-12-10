@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-10-01, 69 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-10-01, 70 days ago (quiet past 7 days).
 
-This label has held since 2026-10-09T04:08:52Z (UTC) and was last re-checked 2026-12-09T04:42:07Z (UTC).
+This label has held since 2026-10-09T04:08:52Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,7 +77,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-10-01, 69 days ago (quiet past 7 days).
+Most recent item 2026-10-01, 70 days ago (quiet past 7 days).
 
 ### All time
 
@@ -91,6 +91,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-Bulletins arrive in our project mailbox from three configured senders: cmei-news@service.govdelivery.com, cmei@service.govdelivery.com, and cmei-funding@service.govdelivery.com. The subscription was confirmed through the publisher's signup flow and registered on 2026-09-26. Earlier bulletins were not backfilled, and ingestion began at the first poll after deploy. The registry lists the govdelivery adapter, while the recorded method is the email adapter with raw RFC-5322 capture and DKIM verify-and-archive. Over the daily buckets shown (2026-11-03 through 2026-11-09) and the 14-day window, we recorded zero requests, zero items, and zero bulletins. The mailbox counters show zero messages, zero errors, and zero refusals, with no last-message timestamp. The registry's last item date is 2026-10-01. The collector reports zero consecutive errors, last cycle at 2026-11-09T04:45:16Z, and health quiet with 39 days since the last item. Registry notes still list a Gate-3 coverage evaluation as pending first ingested bulletins and name energy-newsroom as a related entry. At the previous assessment on 2026-10-10, we had recorded two bulletins averaging 4,194 characters with full text delivery, the latest on 2026-10-01. No new items appear in the current window, the days-since-last-item count has risen from 9 to 39, and no character measurements are available for the current window.
+Bulletins for this source arrive in the project mailbox from three configured senders: cmei-news@service.govdelivery.com, cmei@service.govdelivery.com, and cmei-funding@service.govdelivery.com. The subscription was confirmed through the publisher's signup flow and registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, the Gate-3 coverage evaluation is pending the first ingested bulletins, and the registry lists the govdelivery adapter while the recorded method is the email adapter. Over the 14-day window and the daily buckets shown, we recorded zero items, zero bulletins, and zero messages, and the mailbox has no last-message timestamp. The collector reports zero consecutive errors. The most recent item is dated 2026-10-01, 70 days before this measurement, and health reads quiet. The registry notes record no delivery incident. The previous assessment, dated 2026-11-09, also recorded zero items in its window, with 39 days since the last item. The assessment dated 2026-10-10 had recorded two bulletins averaging 4,194 characters. Since the previous assessment no new items have arrived, and the days since the last item have risen from 39 to 70. No character measurements are available for the current window.
 
-_Model-written assessment of our own ingestion, generated 2026-11-09 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-10 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
