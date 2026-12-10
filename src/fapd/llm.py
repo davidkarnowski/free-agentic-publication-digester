@@ -251,6 +251,8 @@ _UNAVAILABLE_PATTERNS = (
     # away — every call until then is the same refusal.
     ("session limit", "quota exhausted"),
     ("usage limit", "quota exhausted"),
+    # 2026-12-07: "You've hit your 5-hour limit · resets 5:30am (UTC)".
+    ("hour limit", "quota exhausted"),
 )
 
 
@@ -495,12 +497,22 @@ class CLIBackend:
         # therefore retried — 35 times over the next day, identically.
         # Classify it so the breaker stops the run after the ladder.
         result = str(data.get("result") or "")
+        lowered = result.lower()
         unavailable = classify_unavailable(result)
-        if unavailable is None and "rate limit" in result.lower():
+        if unavailable is None and "rate limit" in lowered:
             # Bare "rate limit" text is not decisive for an HTTP body
             # (classify_unavailable leaves it to the status code), but
             # the CLI has no status: its rate-limit envelope IS the
             # subscription window, same class as "session limit".
+            unavailable = "quota exhausted"
+        if unavailable is None and "limit" in lowered and "resets" in lowered:
+            # The CLI has worded its subscription window four ways
+            # ("session limit", "usage limit", "Rate limit reached", and on
+            # 2026-12-07 "5-hour limit"), and each new wording went
+            # unrecognized: no breaker, so no failover, and the 12-07
+            # finalizer ran its whole model layer into the refusal. Every
+            # wording names a limit and when it resets, so that pair is
+            # decisive here, where no status exists.
             unavailable = "quota exhausted"
         # "resets 8:10pm (UTC)" (2026-08-25/26): hours away, so the
         # ladder's capped wait cannot outlast it — the hint is recorded

@@ -566,6 +566,7 @@ def test_classify_unavailable_table():
     assert f("Invalid API key") == "not authenticated"
     assert f("anything", 401) == "not authenticated"
     assert f("Your credit balance is too low") == "quota exhausted"
+    assert f("You've hit your 5-hour limit · resets 5:30am (UTC)") == "quota exhausted"
     assert f(_GEMINI_QUOTA_BODY, 429) == "quota exhausted"
     assert f("Rate limit exceeded", 429) == "quota exhausted"
     assert f("Rate limit exceeded", None) is None   # bare text, no status: not decisive
@@ -764,13 +765,16 @@ def test_cli_session_limit_is_quota_class_and_trips_after_the_ladder(tmp_path, m
 
 
 def test_cli_limit_envelope_wordings_are_all_quota_class():
-    """The three wordings the CLI uses for its subscription windows. Bare
-    "rate limit" text stays undecided for an HTTP body without a status
-    (test_classify_unavailable_table); the CLI envelope has no status,
-    so there it is decisive."""
+    """The wordings the CLI has used for its subscription windows, and one
+    it has not used yet: an envelope naming a limit and its reset is the
+    window, whatever the words. Bare "rate limit" text stays undecided
+    for an HTTP body without a status (test_classify_unavailable_table);
+    the CLI envelope has no status, so there it is decisive."""
     for text in ("You've hit your session limit · resets 8:10pm (UTC)",
                  "You've hit your usage limit · resets 5:10pm (America/Los_Angeles)",
-                 "Rate limit reached · resets 9am (UTC)"):
+                 "Rate limit reached · resets 9am (UTC)",
+                 "You've hit your 5-hour limit · resets 5:30am (UTC)",   # 2026-12-07
+                 "You've reached your weekly limit · resets 9am (UTC)"):  # not seen yet
         err = CLIBackend._envelope_error(json.loads(_session_limit_envelope(text)))
         assert isinstance(err, llm.TransientLLMError), text
         assert err.unavailable == "quota exhausted", text
@@ -782,6 +786,11 @@ def test_cli_limit_envelope_wordings_are_all_quota_class():
     err = CLIBackend._envelope_error(data)
     assert type(err) is LLMError and err.unavailable == "quota exhausted"
     assert llm.classify_unavailable("Rate limit exceeded", None) is None  # unchanged
+    # A limit with no reset is about this prompt, not the window: an
+    # ordinary failure, never the breaker.
+    err = CLIBackend._envelope_error(json.loads(
+        _session_limit_envelope("Prompt is over the output limit for this model")))
+    assert err.unavailable is None
 
 
 def test_parse_cli_reset_hint():
@@ -881,6 +890,24 @@ def test_session_limit_fails_over_to_the_fallback_and_serves_the_call(
     assert len(hop) == 1 and hop[0].levelname == "WARNING"
     assert "cli" in hop[0].getMessage() and "gemini" in hop[0].getMessage()
     assert "quota exhausted" in hop[0].getMessage()
+
+
+def test_five_hour_limit_fails_over_2026_12_07(tmp_path, monkeypatch):
+    """The 2026-12-07 finalizer: every call came back as this zero-billed
+    envelope, the breaker never tripped because the wording was new, and
+    the fallback was never tried. The same envelope now hops."""
+    monkeypatch.setattr(config, "LLM_TRANSIENT_ATTEMPTS", 3)
+    envelope = _session_limit_envelope("You've hit your 5-hour limit · resets 5:30am (UTC)")
+    client, calls, fake = make_failover_client(
+        tmp_path,
+        [FakeProc(stdout=envelope, returncode=1)] * 3,
+        [FakeGeminiResponse(json_data=gemini_json("day in review"))],
+    )
+    client._sleep = lambda s: None
+    result = client.complete("x", purpose="compose:day-in-review")
+    assert result["text"] == "day in review"
+    assert len(calls) == 3 and len(fake.calls) == 1
+    assert client.status()["backends_used"] == ["gemini"]
 
 
 def test_failover_ledgers_each_call_under_the_backend_that_served_it(tmp_path, monkeypatch):
