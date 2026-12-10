@@ -53,6 +53,7 @@ import imaplib
 import json
 import logging
 import re
+import ssl
 import time
 from urllib.parse import unquote, urlsplit, urlunsplit
 
@@ -390,7 +391,10 @@ class MailboxClient:
     def connect(self):
         logger.info("mailbox: connecting to %s as %s (IMAPS, read-only)",
                     self.host, self.user)
-        self._box = imaplib.IMAP4_SSL(self.host)
+        # An explicit context: imaplib's default does not verify the server.
+        self._box = imaplib.IMAP4_SSL(self.host,
+                                      ssl_context=ssl.create_default_context(),
+                                      timeout=config.IMAP_TIMEOUT)
         self._box.login(self.user, self.password)
         self._box.select(self.folder, readonly=True)
         return self

@@ -11,6 +11,7 @@ import argparse
 import email
 import email.policy
 import imaplib
+import ssl
 import sys
 
 from fapd import config
@@ -27,7 +28,9 @@ def main() -> int:
         return 1
 
     print(f"connecting to {config.IMAP_HOST} as {config.IMAP_USER} (IMAPS)…")
-    box = imaplib.IMAP4_SSL(config.IMAP_HOST)
+    box = imaplib.IMAP4_SSL(config.IMAP_HOST,
+                            ssl_context=ssl.create_default_context(),
+                            timeout=config.IMAP_TIMEOUT)
     try:
         box.login(config.IMAP_USER, config.IMAP_PASSWORD)
         print("login: OK")

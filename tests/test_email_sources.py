@@ -537,6 +537,57 @@ def test_mailbox_write_surface_is_mark_read_and_move_only():
         assert banned not in src
 
 
+def test_connect_verifies_the_server_certificate():
+    import ssl
+    from unittest import mock
+
+    seen = {}
+
+    class Box:
+        def login(self, user, password):
+            pass
+
+        def select(self, folder, readonly=False):
+            return "OK", [b"1"]
+
+    def fake_imap4_ssl(host, *args, **kwargs):
+        seen.update(kwargs, host=host)
+        return Box()
+
+    with mock.patch.object(email_sources.imaplib, "IMAP4_SSL", fake_imap4_ssl):
+        email_sources.MailboxClient(host="h", user="u", password="p").connect()
+    ctx = seen["ssl_context"]
+    assert ctx.verify_mode == ssl.CERT_REQUIRED and ctx.check_hostname
+    assert seen["timeout"] == config.IMAP_TIMEOUT
+
+
+def _call_args(src, start):
+    """The argument text of the call whose "(" is at src[start]."""
+    depth = 0
+    for i in range(start, len(src)):
+        depth += {"(": 1, ")": -1}.get(src[i], 0)
+        if depth == 0:
+            return src[start + 1:i]
+    raise AssertionError("unbalanced call")
+
+
+def test_stdlib_tls_mail_connections_name_their_context():
+    """Audit: every stdlib TLS mail connection in src/ and scripts/ passes
+    an explicit TLS context; the stdlib default does not verify the server."""
+    import re
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    found = []
+    for path in [*(root / "src").rglob("*.py"), *(root / "scripts").rglob("*.py")]:
+        src = path.read_text(encoding="utf-8")
+        for m in re.finditer(r"\b(IMAP4_SSL|SMTP_SSL|POP3_SSL|starttls)\(", src):
+            args = _call_args(src, m.end() - 1)
+            found.append(path.name)
+            assert "context=" in args, f"{path.relative_to(root)}: {m.group(1)}({args})"
+    assert {"email_sources.py", "verify_mailbox.py"} <= set(found)
+
+
 # ------------------------------------------------------------- junk folder --
 
 

@@ -647,6 +647,8 @@ TTS_VOICE = os.environ.get("TTS_VOICE", "nova")
 IMAP_HOST = os.environ.get("IMAP_HOST", "")
 IMAP_USER = os.environ.get("IMAP_USER", "")
 IMAP_PASSWORD = os.environ.get("IMAP_PASSWORD", "")
+# Seconds a mailbox socket operation may wait before it fails the poll.
+IMAP_TIMEOUT = 30
 # Post-ingest filing (docs/email-sources.md §3a). Unset: the mailbox is never
 # written — today's read-only behavior. Set (e.g. "FAPD"): registered-sender
 # mail the poll has handled is marked read and moved out of INBOX into
