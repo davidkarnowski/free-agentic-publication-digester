@@ -2,6 +2,12 @@
  "agent_guide": "agents.html",
  "digests": [
   {
+   "canonical_markdown": "digests/2026-12-10.md",
+   "date": "2026-12-10",
+   "html": "https://fapd.info/2026-12-10.html",
+   "teaser": "In the House, the Congressional Record shows the House passing S. 675, the Theodore Roosevelt Presidential Library Act, 390 to 31, and agreeing 344 to 74 to H. Res. 1689, concurring with an amendment in the Senate amendment to H.R. 1520, a continuing appropriations measure."
+  },
+  {
    "canonical_markdown": "digests/2026-12-09.md",
    "date": "2026-12-09",
    "html": "https://fapd.info/2026-12-09.html",
@@ -818,6 +824,6 @@
    "teaser": "The House introduced 44 bills, 7 with published texts, on topics including offshore oil and gas whistleblower protections, youth mental health and social media, infant formula contaminants, school nutrition, education, trade and manufacturing, occupational safety, and fishing practices, each referred to committee."
   }
  ],
- "generated": "2026-12-10T05:07:27Z",
+ "generated": "2026-12-11T05:04:48Z",
  "title": "Free Agentic Publication Digester \u2014 Daily Federal Digest"
 }

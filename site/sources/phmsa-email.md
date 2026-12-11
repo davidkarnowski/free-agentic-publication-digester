@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T17:57:40Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
+This label has held since 2026-12-10T05:14:51Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,7 +75,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -87,7 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-11 | 0 |
 | 2026-11-12 | 0 |
 | 2026-11-13 | 0 |
 | 2026-11-14 | 0 |
@@ -117,11 +116,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 0 |
 | 2026-12-09 | 0 |
 | 2026-12-10 | 0 |
+| 2026-12-11 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest PHMSA bulletins from phmsa.subscriptions@info.dot.gov through the email adapter in full-text mode, with each raw message captured and DKIM recorded at ingest. The source was activated on 2026-10-01 on observed delivery. In the 14-day window ending 2026-12-03 we hold two bulletins, at 0.14 per day, with lengths from 1,847 to 19,128 characters (median and average 10,488). The most recent is dated 2026-12-02. The mailbox shows two messages with no errors, administrative messages, or refused messages, and health reads delivering. The previous assessment, dated 2026-11-29, recorded one item, dated 2026-11-20 at 19,128 characters, at 0.07 per day, with health quiet. Since then the window count has risen from one to two, the rate has doubled, the most recent date has moved to 2026-12-02, the average length has fallen from 19,128 to 10,488 characters, and health has moved from quiet to delivering. The registry notes record no delivery incident.
+We ingest PHMSA bulletins from phmsa.subscriptions@info.dot.gov through the email adapter in full-text mode, with each raw message captured and DKIM recorded at ingest. The source was activated on 2026-10-01 on observed delivery, and the exact topic selection is held in the operator's subscription records. The registry notes that PHMSA bulletins, including the Hazardous Matters newsletter, arrived in the project mailbox during the changeover window, and that a sibling departmental entry, transportation-email, has a web newsroom that refuses our client. In the current 14-day window we hold one bulletin, dated 2026-12-02 and measuring 1,847 characters, at 0.07 per day. The mailbox shows one message, last received 2026-12-02 at 17:55:10 UTC, with zero errors and zero refused messages. Compared with the previous assessment dated 2026-12-03, the window count has fallen from two bulletins to one, the average length has moved from 10,488 to 1,847 characters, the mailbox message count has moved from two to one, and health has moved from delivering to quiet, 9 days after the last item. The 2026-11-20 bulletin of 19,128 characters falls outside the current 14-day window. The registry notes record no delivery incident.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

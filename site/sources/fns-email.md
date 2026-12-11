@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T22:12:35Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
+This label has held since 2026-12-10T05:14:51Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -83,7 +83,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-11 | 0 |
 | 2026-11-12 | 0 |
 | 2026-11-13 | 0 |
 | 2026-11-14 | 0 |
@@ -125,11 +124,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 0 |
 | 2026-12-09 | 0 |
 | 2026-12-10 | 0 |
+| 2026-12-11 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Food and Nutrition Service bulletins sent by usda.fna@service.govdelivery.com through the email adapter, with full item text in each message and raw capture with DKIM verification at ingest. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. The registry lists agriculture-email as a related entry, and the registry notes do not record any incident. In the 14-day window we recorded one item, dated 2026-12-02, measuring 6,015 characters, at 0.07 per day. The mailbox holds one bulletin and one message, last received 2026-12-02 at 21:57:34 UTC, with zero errors and zero refused messages. Health reads delivering. Compared with the 2026-11-08 assessment, which recorded one item dated 2026-10-30 at 2,283 characters with health reading quiet, the item date has moved to 2026-12-02, the length is now 6,015 characters, and health has changed to delivering.
+We ingest Food and Nutrition Service bulletins from usda.fna@service.govdelivery.com through the email adapter in email-full mode, so each bulletin carries the full item text, and each raw message is captured with DKIM verified at ingest. The subscription was registered on 2026-09-26 through the publisher's signup flow, and bulletins observed before registration were not backfilled. The registry status is planned, the Gate-3 coverage evaluation is pending, and the registry lists agriculture-email as a related entry. The registry notes record no incident. In the 14-day window we hold one item, dated 2026-12-02, measuring 6,015 characters, at 0.07 per day, and the daily activity records no items from 2026-12-05 through 2026-12-11. The mailbox shows one bulletin and one message, last received 2026-12-02 at 21:57:34 UTC, with zero errors and zero refused messages. Compared with the previous assessment dated 2026-12-03, the item count, date, and length are unchanged, but the health reading has moved from delivering to quiet, with 9 days since the last item.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

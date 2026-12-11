@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T21:56:51Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
+This label has held since 2026-12-10T05:14:51Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -81,7 +81,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-11 | 0 |
 | 2026-11-12 | 2 |
 | 2026-11-13 | 0 |
 | 2026-11-14 | 0 |
@@ -123,11 +122,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 0 |
 | 2026-12-09 | 0 |
 | 2026-12-10 | 0 |
+| 2026-12-11 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Bureau of Justice Statistics bulletins sent by juststats@public.govdelivery.com through the email adapter, in email-full mode, with raw capture and DKIM verification at ingest. The subscription was registered on 2026-09-26, and ingestion began at the first poll after deployment. Earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. In the 14-day window we recorded one item, dated 2026-12-02, measuring 684 characters, at 0.07 per day. The mailbox holds two bulletins and two messages, the last received 2026-12-02 at 21:43:36 UTC, with zero errors and zero refused messages. Health reads delivering. The registry notes list justice-email and justice-newsroom as related entries that can publish the same news. Compared with the 2026-11-28 assessment, which recorded one item dated 2026-11-19 at 1,773 characters with health reading quiet, the item date has moved to 2026-12-02, the length is now 684 characters, and health has changed to delivering.
+We ingest Bureau of Justice Statistics bulletins sent by juststats@public.govdelivery.com through the email adapter, in email-full mode, with raw capture and DKIM verification at ingest. The subscription was registered on 2026-09-26, and ingestion began at the first poll after deployment; earlier bulletins observed in the mailbox were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending first ingested bulletins. The registry notes list justice-email and justice-newsroom as related entries that can publish the same news. In the 14-day window we recorded one item, dated 2026-12-02, measuring 684 characters, a rate of 0.07 per day. The mailbox counters read one message and one bulletin, with zero errors and zero refused messages, the last received 2026-12-02 at 21:43:36 UTC. Health reads quiet, as the item is 9 days old. Compared with the 2026-12-03 assessment, which recorded the same item at 684 characters with health reading delivering and a mailbox of two bulletins and two messages, the item is unchanged, the mailbox counters have fallen to one message and one bulletin, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

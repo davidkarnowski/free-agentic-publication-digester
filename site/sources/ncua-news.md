@@ -61,9 +61,9 @@ _Model-written orientation, generated 2026-09-30 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-04; 0 of 326 request(s) to ncua.gov returned no content.
+**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-10; 0 of 326 request(s) to ncua.gov returned no content.
 
-This label has held since 2026-10-14T17:01:04Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
+This label has held since 2026-10-14T17:01:04Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -73,24 +73,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-04 |
-| Content length | 117 characters average, 110 median (shortest 95, longest 145) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-10 |
+| Content length | 107 characters average, 102 median (shortest 77, longest 145) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to ncua.gov | 326 request(s) · 326 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-10T05:02:21.256+00:00 UTC.
+last answered request 2026-12-11T05:00:15.064+00:00 UTC.
 
-3 item(s) in the last 14 days; most recent 2026-12-04; 0 of 326 request(s) to ncua.gov returned no content.
+4 item(s) in the last 14 days; most recent 2026-12-10; 0 of 326 request(s) to ncua.gov returned no content.
 
 ### All time
 
-- **Our requests to ncua.gov, all time (since 2026-09-28):** 1,836 request(s) · 1,836 answered · 0 returned no content
+- **Our requests to ncua.gov, all time (since 2026-09-28):** 1,861 request(s) · 1,861 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -100,7 +100,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to ncua.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-11 | 0 | 25 | 322 |
 | 2026-11-12 | 0 | 29 | 351 |
 | 2026-11-13 | 2 | 26 | 344 |
 | 2026-11-14 | 0 | 26 | 347 |
@@ -129,7 +128,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-07 | 0 | 25 | 270 |
 | 2026-12-08 | 0 | 25 | 282 |
 | 2026-12-09 | 0 | 25 | 282 |
-| 2026-12-10 | 0 | 1 | 241 |
+| 2026-12-10 | 1 | 25 | 276 |
+| 2026-12-11 | 0 | 1 | 402 |
 
 ## Our ingestion assessment
 

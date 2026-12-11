@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T16:52:17Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
+This label has held since 2026-12-10T05:14:51Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -76,7 +76,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -88,7 +88,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-11 | 0 |
 | 2026-11-12 | 0 |
 | 2026-11-13 | 1 |
 | 2026-11-14 | 0 |
@@ -118,11 +117,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 0 |
 | 2026-12-09 | 0 |
 | 2026-12-10 | 0 |
+| 2026-12-11 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-NHTSA bulletins reach the project mailbox through the email adapter from two GovDelivery sender lists, nhtsa@service.govdelivery.com and traffic_safety_marketing@service.govdelivery.com, under one entry activated on 2026-10-01. Bulletins are carried in full text, and DKIM is recorded per message at ingest. The registry notes record that the press-release list had not delivered a bulletin as of activation, and that the Traffic Safety Marketing stream carries campaign and awareness content. Our measurements are not broken down by sender. Over the 14-day window we recorded 2 bulletins at 0.14 per day, the most recent dated 2026-12-02, with lengths from 413 to 785 characters and a median of 599. The mailbox shows 2 messages and 2 bulletins, with no administrative, error, or refused messages, the last received 2026-12-02T16:37:36Z. Health reads delivering. The previous assessment, dated 2026-12-02, recorded 1 bulletin dated 2026-11-23 at 785 characters, a rate of 0.07 per day, and a quiet health reading. Since then the count has risen from 1 to 2, the most recent date has moved to 2026-12-02, the shortest bulletin measures 413 characters, and health has moved from quiet to delivering.
+NHTSA bulletins reach the project mailbox through the email adapter from two GovDelivery sender lists, nhtsa@service.govdelivery.com and traffic_safety_marketing@service.govdelivery.com, under one entry activated on 2026-10-01. Bulletins are carried in full text, and DKIM is recorded per message at ingest. The registry notes record that the press-release list had not delivered a bulletin as of activation, and that the Traffic Safety Marketing stream carries campaign and awareness content. Our measurements are not broken down by sender. Over the 14-day window we recorded one bulletin of 413 characters, a rate of 0.07 per day, dated 2026-12-02 and received at 16:37:36 UTC that day. The mailbox shows one message and one bulletin, with no administrative, error, or refused messages. Health reads quiet, as the item is 9 days old. Compared with the 2026-12-03 assessment, which recorded two bulletins at 0.14 per day with lengths from 413 to 785 characters, the window now holds only the 2026-12-02 bulletin, the earlier bulletin dated 2026-11-23 has moved outside the 14-day window, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

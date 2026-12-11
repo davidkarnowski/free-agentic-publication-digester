@@ -6,7 +6,7 @@
 
 # OCC Bulletins
 
-active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of the Treasury
+active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of the Treasury
 
 Official site: https://www.occ.gov/rss/index-rss.html · All sources: [sources.md](../sources.md)
 
@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-10; 0 of 667 request(s) to www.occ.gov returned no content.
 
-This label has held since 2026-11-06T16:29:25Z (UTC) and was last re-checked 2026-12-10T04:57:10Z (UTC).
+This label has held since 2026-12-10T17:22:22Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,24 +62,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 48 request(s) (48 answered, 0 returned no content) · no items ingested
+Last 24 hours: 58 request(s) (58 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-02 |
-| Content length | 9,377 characters average, 5,616 median (shortest 5,499, longest 17,015) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-10 |
+| Content length | 9,796 characters average, 8,334 median (shortest 5,499, longest 17,015) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.occ.gov | 659 request(s) · 659 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.occ.gov | 667 request(s) · 667 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-10T05:02:21.854+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
+last answered request 2026-12-11T05:00:15.359+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
 
-Most recent item 2026-12-02, 8 days ago (quiet past 7 days).
+4 item(s) in the last 14 days; most recent 2026-12-10; 0 of 667 request(s) to www.occ.gov returned no content.
 
 ### All time
 
-- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,360 request(s) · 3,359 answered · 1 returned no content
+- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,418 request(s) · 3,417 answered · 1 returned no content
 
 This host serves 2 registered sources, so these figures are host-wide.
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.occ.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-11 | 0 | 50 | 227 |
 | 2026-11-12 | 0 | 61 | 211 |
 | 2026-11-13 | 1 | 54 | 206 |
 | 2026-11-14 | 0 | 50 | 206 |
@@ -120,12 +119,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-07 | 0 | 50 | 216 |
 | 2026-12-08 | 0 | 48 | 231 |
 | 2026-12-09 | 0 | 48 | 222 |
-| 2026-12-10 | 0 | 2 | 218 |
+| 2026-12-10 | 1 | 58 | 194 |
+| 2026-12-11 | 0 | 2 | 296 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest OCC Bulletins in full mode: we poll the RSS feed hourly and fetch each bulletin's text from its own page. The feed has no GUIDs, so items are identified by bulletin link, and its dates use RFC 822 form without a weekday. In the 14-day window we measured four items at 0.29 per day, the most recent dated 2026-12-02, with two items on that date in the daily breakdown. Lengths ranged from 5,499 to 17,015 characters, with a median of 6,230 and an average of 8,743. Of 669 requests to www.occ.gov, none returned no content, and health reads delivering. The registry notes that an OCC rulemaking can also appear in the Federal Register, which we collect separately; the bulletin and the Federal Register document are kept as separate items and not merged. Compared with the 2026-11-07 assessment, which counted two items at 0.14 per day with the most recent dated 2026-11-06 and an average of 6,068 characters, the window holds more items, the most recent date has moved forward to 2026-12-02, and the average length has risen to 8,743 characters. The 2026-11-01 assessment recorded one request out of 665 that received no response; the cause is not visible from our side.
+We ingest OCC Bulletins in full mode. The RSS feed is polled about hourly, and each bulletin's text is fetched from its own page. The feed carries no GUIDs, so items are identified by bulletin link, and its dates use RFC 822 form without a weekday. In the 14-day window we measured four items at 0.29 per day, the most recent dated 2026-12-10. Lengths range from 5,499 to 17,015 characters, with a median of 8,334 and an average of 9,796. Of 667 requests to www.occ.gov, none returned no content, and health reads delivering. The registry notes that an OCC rulemaking can also appear in the Federal Register, which we collect separately; the bulletin and the Federal Register document are kept as separate items and not merged. Compared with the 2026-12-08 assessment, which recorded four items at the same rate with the most recent dated 2026-12-02, the item count and rate are unchanged, the most recent date has moved forward to 2026-12-10, the median has risen from 6,230 to 8,334 characters, and the average has risen from 8,743 to 9,796 characters.
 
-_Model-written assessment of our own ingestion, generated 2026-12-08 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -161,5 +161,6 @@ Every daily digest, by date. The digest for a day is the canonical record of wha
 - [2026-12-07](2026-12-07.md)
 - [2026-12-08](2026-12-08.md)
 - [2026-12-09](2026-12-09.md)
+- [2026-12-10](2026-12-10.md)
 
 The complete machine-readable index is digests.json, and every digest is also published as Markdown in the public repository: https://github.com/davidkarnowski/free-agentic-publication-digester
