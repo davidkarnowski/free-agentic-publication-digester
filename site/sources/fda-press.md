@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-03, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-03, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-03T20:37:04Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
+This label has held since 2026-12-11T05:06:57Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,7 +62,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -71,15 +71,15 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-03 |
 | Content length | 6,585 characters average, 6,585 median (shortest 6,585, longest 6,585) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.fda.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fda.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-11T05:00:15.784+00:00 UTC.
+last answered request 2026-12-12T05:00:16.665+00:00 UTC.
 
-Most recent item 2026-12-03, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-03, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.fda.gov, all time (since 2026-07-30):** 3,570 request(s) · 3,568 answered · 2 returned no content
+- **Our requests to www.fda.gov, all time (since 2026-07-30):** 3,597 request(s) · 3,595 answered · 2 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fda.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-12 | 0 | 29 | 255 |
 | 2026-11-13 | 0 | 26 | 239 |
 | 2026-11-14 | 0 | 26 | 189 |
 | 2026-11-15 | 0 | 25 | 193 |
@@ -118,12 +117,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 0 | 25 | 237 |
 | 2026-12-09 | 0 | 25 | 186 |
 | 2026-12-10 | 0 | 26 | 190 |
-| 2026-12-11 | 0 | 1 | 350 |
+| 2026-12-11 | 0 | 27 | 227 |
+| 2026-12-12 | 0 | 1 | 193 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest FDA Press Announcements by polling the press-release RSS feed and fetching each item's own page for full article text, which is the recorded delivery mode; the feed descriptions are teasers of about 233 characters on average. The 14-day window holds three items measuring 6,229 to 7,343 characters, averaging 6,719, at a rate of 0.21 per day. The most recent item is dated 2026-12-03, and health reads delivering. Across the seven days shown in the daily activity, the only recorded item falls on 2026-12-03. Of 334 requests to www.fda.gov, all were answered and none returned no content; the host is shared with one other source. The registry notes record end-to-end verification on 2026-07-26 and no incidents, and list the email sibling fda-email, registered 2026-07-29, as a separate entry. Since the 2026-12-02 assessment, the window count has risen from two items to three, the most recent date has moved from 2026-11-23 to 2026-12-03, health has moved from quiet to delivering, and the request count has risen from 333 to 334.
+We ingest FDA Press Announcements by polling the press-release RSS feed and fetching each item's own page for full article text, which is the recorded delivery mode. The registry describes the feed descriptions as teasers of about 233 characters. The 14-day window holds one item, dated 2026-12-03, measuring 6,585 characters, at a rate of 0.07 per day. Our daily view shows no items from 2026-12-06 through 2026-12-12. Of 331 requests to www.fda.gov, all were answered and none returned no content. Health reads quiet, nine days after that item. The registry notes record only the 2026-07-26 end-to-end verification. Since the previous assessment, the window count has fallen from three items to one, and the two earlier items are no longer in the window. The average length has moved from 6,719 to 6,585 characters, the rate has fallen from 0.21 to 0.07 per day, the most recent date is unchanged at 2026-12-03, health has moved from delivering to quiet, and the request count has moved from 334 to 331.
 
-_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-12 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

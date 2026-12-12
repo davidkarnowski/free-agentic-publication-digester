@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 25 item(s) in the last 14 days; most recent 2026-12-10; 0 of 327 request(s) to www.defense.gov returned no content.
+**delivering** — 27 item(s) in the last 14 days; most recent 2026-12-11; 0 of 330 request(s) to www.defense.gov returned no content.
 
-This label has held since 2026-08-11T18:00:02Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
+This label has held since 2026-08-11T18:00:02Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 3 item(s) ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 25 in 14 days (1.79 per day) · most recent 2026-12-10 |
-| Content length | 266 characters average, 266 median (shortest 166, longest 348) |
+| Items ingested | 27 in 14 days (1.93 per day) · most recent 2026-12-11 |
+| Content length | 267 characters average, 270 median (shortest 166, longest 348) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.defense.gov | 327 request(s) · 327 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.defense.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-11T05:00:13.752+00:00 UTC.
+last answered request 2026-12-12T05:00:15.668+00:00 UTC.
 
-25 item(s) in the last 14 days; most recent 2026-12-10; 0 of 327 request(s) to www.defense.gov returned no content.
+27 item(s) in the last 14 days; most recent 2026-12-11; 0 of 330 request(s) to www.defense.gov returned no content.
 
 ### All time
 
-- **Our requests to www.defense.gov, all time (since 2026-07-30):** 3,519 request(s) · 3,508 answered · 11 returned no content
+- **Our requests to www.defense.gov, all time (since 2026-07-30):** 3,546 request(s) · 3,535 answered · 11 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.defense.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-12 | 4 | 30 | 541 |
 | 2026-11-13 | 3 | 26 | 555 |
 | 2026-11-14 | 0 | 26 | 351 |
 | 2026-11-15 | 0 | 25 | 373 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 3 | 25 | 353 |
 | 2026-12-09 | 3 | 25 | 335 |
 | 2026-12-10 | 3 | 26 | 370 |
-| 2026-12-11 | 0 | 1 | 626 |
+| 2026-12-11 | 2 | 27 | 354 |
+| 2026-12-12 | 0 | 1 | 556 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Defense News Releases in feed-only mode: we poll the RSS feed daily and retain the title-only item summaries, because a sample article fetch at probe returned HTTP 403 to our identified client. Measured summaries average 289 characters (median 288, range 212 to 359). Over the 14-day window we recorded 24 items, or 1.71 per day, most recently dated 2026-11-10. Daily item counts from 2026-11-05 through 2026-11-10 were 3, 3, 0, 0, 2, and 3. Our 332 requests to www.defense.gov returned 331 answers; one request returned no content on 2026-11-06, a 0.3 percent error rate. Health reads delivering. Since the 2026-10-12 assessment, the window count fell from 27 items to 24, the request count moved from 336 to 332, the average summary length rose from 287 to 289 characters, and the most recent item date advanced from 2026-10-09 to 2026-11-10.
+We ingest Defense News Releases in feed-only mode. We poll the RSS feed daily and retain the item summaries, because a sample article request at probe returned HTTP 403 to our identified client. The registry describes the feed items as title-only. Measured summaries average 267 characters (median 270, range 166 to 348). Over the 14-day window we recorded 27 items, or 1.93 per day, the most recent dated 2026-12-11. Daily counts from 2026-12-07 through 2026-12-11 were 2, 3, 3, 3, and 2, with the 2026-12-08 through 2026-12-10 days carrying a high-active status. Of 330 requests to www.defense.gov, all 330 returned content. Health reads delivering. Since the previous assessment, the window count has risen from 24 to 27 items, the rate has risen from 1.71 to 1.93 per day, the most recent date has moved from 2026-11-10 to 2026-12-11, the average summary length has fallen from 289 to 267 characters, and the request count has moved from 332 to 330. In the previous window one request returned no content, and in this window none did.
 
-_Model-written assessment of our own ingestion, generated 2026-11-11 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-12 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

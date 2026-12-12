@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-10; 6 of 331 request(s) to www.federalreserve.gov returned no content.
+**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-11; 7 of 334 request(s) to www.federalreserve.gov returned no content.
 
-This label has held since 2026-10-28T18:35:23Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
+This label has held since 2026-10-28T18:35:23Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,24 +68,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 28 request(s) (27 answered, 1 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-10 |
-| Content length | 9,911 characters average, 9,560 median (shortest 9,036, longest 11,717) |
+| Items ingested | 6 in 14 days (0.43 per day) · most recent 2026-12-11 |
+| Content length | 9,847 characters average, 9,546 median (shortest 9,036, longest 11,717) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.federalreserve.gov | 331 request(s) · 325 answered · 6 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.8% returned no content |
+| Our requests to www.federalreserve.gov | 334 request(s) · 327 answered · 7 declined (4xx) · 0 server declined (5xx) · 0 no response — 2.1% returned no content |
 
-last answered request 2026-12-11T05:00:14.499+00:00 UTC.
+last answered request 2026-12-12T05:00:15.761+00:00 UTC.
 
-5 item(s) in the last 14 days; most recent 2026-12-10; 6 of 331 request(s) to www.federalreserve.gov returned no content.
+6 item(s) in the last 14 days; most recent 2026-12-11; 7 of 334 request(s) to www.federalreserve.gov returned no content.
 
 ### All time
 
-- **Our requests to www.federalreserve.gov, all time (since 2026-07-30):** 3,570 request(s) · 3,532 answered · 38 returned no content
+- **Our requests to www.federalreserve.gov, all time (since 2026-07-30):** 3,598 request(s) · 3,559 answered · 39 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.federalreserve.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-12 | 3 | 32 | 118 |
 | 2026-11-13 | 1 | 28 | 93 |
 | 2026-11-14 | 0 | 25 | 88 |
 | 2026-11-15 | 0 | 25 | 78 |
@@ -124,7 +123,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 0 | 25 | 81 |
 | 2026-12-09 | 2 | 27 | 77 |
 | 2026-12-10 | 1 | 26 | 79 |
-| 2026-12-11 | 0 | 1 | 183 |
+| 2026-12-11 | 1 | 28 | 73 |
+| 2026-12-12 | 0 | 1 | 87 |
 
 ## Our ingestion assessment
 

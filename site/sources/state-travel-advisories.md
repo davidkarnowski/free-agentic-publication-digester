@@ -6,7 +6,7 @@
 
 # State Travel Advisories
 
-active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of State
+active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of State
 
 Official site: https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html · All sources: [sources.md](../sources.md)
 
@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
+**delivering** — 10 item(s) in the last 14 days; most recent 2026-12-11; 0 of 329 request(s) to travel.state.gov returned no content.
 
-This label has held since 2026-12-10T05:14:51Z (UTC) and was last re-checked 2026-12-11T04:48:15Z (UTC).
+This label has held since 2026-12-11T13:17:03Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -63,24 +63,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 8 in 14 days (0.57 per day) · most recent 2026-12-02 |
-| Content length | 1,468 characters average, 1,154 median (shortest 333, longest 3,130) |
+| Items ingested | 10 in 14 days (0.71 per day) · most recent 2026-12-11 |
+| Content length | 1,559 characters average, 1,200 median (shortest 333, longest 3,130) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to travel.state.gov | 326 request(s) · 326 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to travel.state.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-11T05:00:13.705+00:00 UTC.
+last answered request 2026-12-12T05:00:15.424+00:00 UTC.
 
-Most recent item 2026-12-02, 9 days ago (quiet past 7 days).
+10 item(s) in the last 14 days; most recent 2026-12-11; 0 of 329 request(s) to travel.state.gov returned no content.
 
 ### All time
 
-- **Our requests to travel.state.gov, all time (since 2026-10-05):** 1,675 request(s) · 1,674 answered · 1 returned no content
+- **Our requests to travel.state.gov, all time (since 2026-10-05):** 1,702 request(s) · 1,701 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to travel.state.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-12 | 0 | 29 | 255 |
 | 2026-11-13 | 0 | 26 | 298 |
 | 2026-11-14 | 0 | 24 | 259 |
 | 2026-11-15 | 0 | 25 | 269 |
@@ -119,12 +118,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-08 | 0 | 25 | 371 |
 | 2026-12-09 | 0 | 25 | 278 |
 | 2026-12-10 | 0 | 26 | 285 |
-| 2026-12-11 | 0 | 1 | 569 |
+| 2026-12-11 | 2 | 27 | 311 |
+| 2026-12-12 | 0 | 1 | 328 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest State Travel Advisories through a dedicated travel-advisories adapter that polls the RSS feed only. Advisory text is taken from each item's description, and advisory pages are not requested. The feed is a snapshot of every advisory in force, and we keep items dated inside the 14-day window. Over that window we measured eight items at 0.57 per day, the most recent dated 2026-12-02, with description lengths from 333 to 3,130 characters (median 1,154, average 1,468). The feed sends no ETag or Last-Modified header, so each hourly poll is a full fetch. Of 326 requests to travel.state.gov, all 326 returned content. Health reads quiet, as the latest item is 9 days old. Compared with the 2026-11-24 assessment, which recorded two items at 0.14 per day, the most recent dated 2026-11-23, an average of 654 characters, and one of 329 requests returning no content, the window now holds eight items, the latest date has moved to 2026-12-02, the average length has risen to 1,468 characters, no request in the window returned empty, and health has moved from delivering to quiet.
+We ingest State Travel Advisories through the travel-advisories adapter, which polls the RSS feed only. Advisory text is taken from each item's description, and advisory pages are not requested. The feed is a snapshot of every advisory in force, and we keep items dated inside the 14-day window. In that window we measured 10 items, or 0.71 per day, the most recent dated 2026-12-11. Description lengths run from 333 to 3,130 characters, with a median of 1,200 and an average of 1,559. The feed sends no ETag or Last-Modified header, so each hourly poll is a full fetch. The registry records that an edit made without a new advisory date is not seen. Of 329 requests to travel.state.gov, all 329 returned content. Our daily view shows two items, both on 2026-12-11. Since the previous assessment, the window count has risen from 8 to 10, the most recent date has moved from 2026-12-02 to 2026-12-11, the rate has risen from 0.57 to 0.71 per day, the average length has risen from 1,468 to 1,559 characters, and health has moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-12 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
