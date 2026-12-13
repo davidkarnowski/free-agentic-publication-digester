@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-04, 38 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-04, 39 days ago (quiet past 7 days).
 
-This label has held since 2026-11-12T05:13:32Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
+This label has held since 2026-11-12T05:13:32Z (UTC) and was last re-checked 2026-12-13T04:47:41Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -81,7 +81,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-04, 38 days ago (quiet past 7 days).
+Most recent item 2026-11-04, 39 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,6 +95,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-Bulletins from the Federal Transit Administration are ingested through the email adapter from usdotfta@info.dot.gov, with delivery mode email-full, meaning each bulletin carried its full item text. In the 14-day window the project mailbox recorded one message, classed as a bulletin, with no errors and no refused messages. The one item measured 183 characters. The most recent item is dated 2026-11-04, the last mailbox message arrived at 2026-11-04T20:38:00Z, and the collector reports its last successful cycle at 2026-11-12T05:27:24Z with zero consecutive errors. This corresponds to 0.07 items per day. The previous assessment, dated 2026-11-05, read health as delivering; the current health reading is quiet, because the most recent item is 8 days old. The registry status remains planned, and the registry notes still list the gate-3 coverage evaluation as pending the first ingested bulletins. Bulletins observed before the 2026-09-26 registration were not backfilled, and the registry notes record no incident history.
+We ingest Federal Transit Administration bulletins by email from usdotfta@info.dot.gov. The subscription was made through the publisher's own signup flow, and the source was registered on 2026-09-26. Bulletins observed before registration were not backfilled. The registry notes record no incidents and list the gate-3 coverage evaluation as pending the first ingested bulletins. The registry status reads planned. The project mailbox shows zero messages and zero bulletins in the 14-day window, and the collector reports zero consecutive errors. The most recent item is dated 2026-11-04, 39 days before 2026-12-13, and health reads quiet. Average length is null in the current figures. Since the previous assessment dated 2026-11-12, the window item count has fallen from one (183 characters) to zero, the rate from 0.07 to 0.0 per day, and the mailbox message count from one to zero. The most recent item date and health reading are unchanged.
 
-_Model-written assessment of our own ingestion, generated 2026-11-12 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-13 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

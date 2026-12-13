@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-04, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-04, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-04T15:00:34Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
+This label has held since 2026-12-12T05:06:51Z (UTC) and was last re-checked 2026-12-13T04:47:41Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,7 +75,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-04, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-04, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -87,7 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-13 | 1 |
 | 2026-11-14 | 0 |
 | 2026-11-15 | 0 |
 | 2026-11-16 | 1 |
@@ -117,11 +116,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-10 | 0 |
 | 2026-12-11 | 0 |
 | 2026-12-12 | 0 |
+| 2026-12-13 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest this source by email. The email adapter reads bulletins from the project mailbox, each carrying full item text, and DKIM is verified and the raw message archived at ingest. The sender is usdafarmers@public.govdelivery.com. The source was activated on 2026-10-01 on observed delivery, after bulletins arrived during the late-September changeover window, and the registry notes record no incidents. The 14-day window holds one item, dated 2026-12-04, a rate of 0.07 per day, measuring 1,310 characters. The mailbox shows one bulletin and one message, with no errors, administrative messages, or refused deliveries, last received 2026-12-04T14:45:50Z. The collector reports zero consecutive errors. Because delivery is by mailbox, no requests are recorded, and health reads delivering. Since the previous assessment, the window count has fallen from 3 to 1, the most recent item date has moved from 2026-11-19 to 2026-12-04, the mailbox bulletin count has fallen from 3 to 1, the average length has risen from 1,224 to 1,310 characters, and health has moved from quiet to delivering.
+We ingest USDA NRCS bulletins by email from usdafarmers@public.govdelivery.com, with delivery mode email-full, so each bulletin carries its full item text. DKIM posture is recorded per message at ingest. The source was activated on 2026-10-01 on observed delivery, and the registry notes record no incidents. The 14-day window holds one item, dated 2026-12-04, measuring 1,310 characters, at a rate of 0.07 per day. The mailbox shows one bulletin and one message, with no errors, administrative messages, or refused deliveries, last received 2026-12-04T14:45:50Z. The collector reports zero consecutive errors. Because delivery is by mailbox, no requests are recorded. Health reads quiet, nine days after the item. Since the previous assessment dated 2026-12-05, the item count, mailbox count, most recent date, and average length of 1,310 characters are unchanged, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-13 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

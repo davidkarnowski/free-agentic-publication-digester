@@ -57,7 +57,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 4 item(s) in the last 14 days; most recent 2026-12-11; 5 of 334 request(s) to www.gsa.gov returned no content.
 
-This label has held since 2026-11-18T16:45:34Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
+This label has held since 2026-11-18T16:45:34Z (UTC) and was last re-checked 2026-12-13T04:47:41Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,7 +67,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -78,13 +78,13 @@ Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 1 item(s) i
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.gsa.gov | 334 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 5 no response — 1.5% returned no content |
 
-last answered request 2026-12-12T05:00:15.718+00:00 UTC.
+last answered request 2026-12-13T05:00:18.469+00:00 UTC.
 
 4 item(s) in the last 14 days; most recent 2026-12-11; 5 of 334 request(s) to www.gsa.gov returned no content.
 
 ### All time
 
-- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 1,898 request(s) · 1,883 answered · 15 returned no content
+- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 1,923 request(s) · 1,908 answered · 15 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.gsa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-13 | 0 | 27 | 222 |
 | 2026-11-14 | 0 | 25 | 206 |
 | 2026-11-15 | 0 | 25 | 229 |
 | 2026-11-16 | 0 | 24 | 235 |
@@ -123,7 +122,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-09 | 0 | 25 | 394 |
 | 2026-12-10 | 1 | 26 | 247 |
 | 2026-12-11 | 1 | 27 | 290 |
-| 2026-12-12 | 0 | 1 | 100 |
+| 2026-12-12 | 0 | 25 | 261 |
+| 2026-12-13 | 0 | 1 | 449 |
 
 ## Our ingestion assessment
 

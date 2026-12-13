@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-03, 39 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-03, 40 days ago (quiet past 7 days).
 
-This label has held since 2026-11-11T05:15:03Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
+This label has held since 2026-11-11T05:15:03Z (UTC) and was last re-checked 2026-12-13T04:47:41Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -70,7 +70,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -79,13 +79,13 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Items ingested | none in the last 14 days — most recent 2026-11-03 |
 | Our requests to www.odni.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-12T05:00:17.158+00:00 UTC.
+last answered request 2026-12-13T05:00:19.614+00:00 UTC.
 
-Most recent item 2026-11-03, 39 days ago (quiet past 7 days).
+Most recent item 2026-11-03, 40 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.odni.gov, all time (since 2026-08-01):** 3,577 request(s) · 3,577 answered · 0 returned no content
+- **Our requests to www.odni.gov, all time (since 2026-08-01):** 3,602 request(s) · 3,602 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.odni.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-13 | 0 | 27 | 164 |
 | 2026-11-14 | 0 | 26 | 206 |
 | 2026-11-15 | 0 | 25 | 147 |
 | 2026-11-16 | 0 | 25 | 146 |
@@ -124,12 +123,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-09 | 0 | 25 | 162 |
 | 2026-12-10 | 0 | 25 | 183 |
 | 2026-12-11 | 0 | 26 | 213 |
-| 2026-12-12 | 0 | 1 | 159 |
+| 2026-12-12 | 0 | 25 | 151 |
+| 2026-12-13 | 0 | 1 | 116 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Our ODNI Newsroom ingestion reads the press-release category feed on www.odni.gov in full delivery mode, so each article is fetched from its own page, and the registry records the 10-second crawl-delay as honored. The 14-day window holds one item, 3,359 characters, dated 2026-11-03, a rate of 0.07 items per day. Health reads quiet, with the most recent item nine days old as of 2026-11-12. In that window we made 331 requests to www.odni.gov, all answered, with no client errors, server errors, or unanswered requests. The registry notes that the originally registered feed address returned 404 in a probe on 2026-07-31, and they record that the publisher's site has moved to a new domain and platform, which is why the source is now read through the category feed. Compared with the previous assessment dated 2026-11-04, the item count and most recent item date are unchanged, the request count rose from 329 to 331, and the health status changed from delivering to quiet.
+We ingest the ODNI Newsroom through the press-release category feed on www.odni.gov in full delivery mode, fetching each article from its own page and honoring the host's 10-second crawl-delay. The registry notes record that the originally registered feed address returned 404 on a 2026-07-31 probe, that the publisher's site moved to a new domain and platform, and that the category feed held 54 items at activation. Sibling remarks and reports categories are not covered by this entry. The 14-day window holds no items, so no article lengths are recorded, and the most recent item is dated 2026-11-03, 40 days before 2026-12-13. Health reads quiet. Of 328 requests in the fetch record, all were answered, with no client errors, server errors, or unanswered requests. Since the previous assessment dated 2026-11-12, the window count has fallen from one item (3,359 characters) to zero, the rate from 0.07 to 0.0 per day, and the request count reads 328 against the 331 previously recorded. The most recent item date and quiet health reading are unchanged.
 
-_Model-written assessment of our own ingestion, generated 2026-11-12 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-13 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-04, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-04, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-04T21:39:24Z (UTC) and was last re-checked 2026-12-12T04:49:54Z (UTC).
+This label has held since 2026-12-12T05:06:51Z (UTC) and was last re-checked 2026-12-13T04:47:41Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -80,7 +80,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-04, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-04, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-13 | 0 |
 | 2026-11-14 | 0 |
 | 2026-11-15 | 0 |
 | 2026-11-16 | 0 |
@@ -122,11 +121,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-10 | 0 |
 | 2026-12-11 | 0 |
 | 2026-12-12 | 0 |
+| 2026-12-13 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We receive Office of Financial Research bulletins through the email adapter from updates@subscribe.financialresearch.gov, with the subscription confirmed on 2026-07-29. The registry status still reads planned. No signup URL was recorded, because the inferred address did not resolve. The mailbox shows one message and one bulletin, with no errors, administrative messages, or refused deliveries, last received 2026-12-04T21:37:02Z. Delivery carries the full item text, and that one item measured 1,475 characters. The 14-day window holds one item, dated 2026-12-04, a rate of 0.07 per day, and health reads delivering. The collector reports zero consecutive errors. Since the previous assessment, which recorded zero messages and a health reading of no-data, the mailbox has received its first recorded bulletin, the item count has moved from zero to one, and health has moved from no-data to delivering.
+We receive Office of Financial Research bulletins through the email adapter from updates@subscribe.financialresearch.gov, with the subscription confirmed on 2026-07-29. Delivery mode is email-full, meaning each bulletin carried its full item text. The project mailbox shows one message and one bulletin in the 14-day window, with no errors or refused messages, last received 2026-12-04T21:37:02Z. The single item measured 1,475 characters, the rate is 0.07 per day, and the most recent item is dated 2026-12-04, nine days before 2026-12-13. Health reads quiet, and the collector reports zero consecutive errors. The registry status reads planned, and no signup URL is recorded because the inferred address did not resolve. Since the previous assessment dated 2026-12-05, the item count, average length, mailbox counts, and most recent date are unchanged, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-13 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
