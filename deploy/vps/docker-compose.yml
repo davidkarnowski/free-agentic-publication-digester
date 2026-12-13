@@ -13,16 +13,17 @@ name: fapd
 
 services:
   web:
-    # The official nginx 1.30.7-alpine image, pinned by digest, with the
+    # The official nginx 1.30.9-alpine image, pinned by digest, with the
     # Alpine fixes published since it was built installed at build time
-    # (web-image/Dockerfile says why it stays a local build). 1.30.7-p2:
-    # 2026-11-20, the same build with openssl 3.5.9-r1 and libxml2 2.13.9-r3;
-    # 1.30.7-p1 stays on the box for rollback.
+    # (web-image/Dockerfile says why it stays a local build). 1.30.9-p1:
+    # 2026-12-13, nginx 1.30.9 with openssl 3.5.10-r0, libxml2 2.13.9-r5,
+    # expat 2.11.0-r0 and busybox 1.37.0-r32; 1.30.7-p2 stays on the box
+    # for rollback.
     # Parity with the edge proxy (the current nginx STABLE branch); bump
     # both together during CVE sweeps, never just one.
     build:
       context: ./web-image
-    image: fapd-web:1.30.7-p2
+    image: fapd-web:1.30.9-p1
     container_name: fapd-web
     restart: unless-stopped
     expose: ["80"]                # private network only — never published

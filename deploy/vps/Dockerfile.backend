@@ -19,12 +19,29 @@
 # pin as fapd-mcp, and it retires the 3.12 base's pip 25.0.1, which
 # carried twelve fixed advisories (this image installs uv with it, then
 # never calls it again).
-FROM python:3.14.10-slim-trixie@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f
+# 2026-12-13: Python 3.14.11 (2026-12-11 build). A code-only deploy reuses
+# the cached `apt-get upgrade` layer, so the image built 2026-12-10 still ran
+# the Debian packages of 2026-11-18; re-pinning the base is what makes the
+# layer run again, and the floors below make a stale layer fail the build
+# instead of passing it: glibc deb13u6, OpenSSL 3.5.10 (DSA-6682-1), krb5
+# deb13u2, zstd deb13u1 (DSA-6657-1), shadow deb13u1 (DSA-6661-1), all from
+# trixie-security. Raise a floor when a sweep finds a newer fix; never lower
+# one.
+FROM python:3.14.11-slim-trixie@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
 
 RUN apt-get update && apt-get upgrade -y \
     && apt-get install -y --no-install-recommends git openssh-client curl \
     && rm -rf /var/lib/apt/lists/* \
-    && dpkg --compare-versions "$(dpkg-query -W -f='${Version}' libbrotli1)" ge 1.1.0-2+deb13u1 \
+    && need() { v="$(dpkg-query -W -f='${Version}' "$1")" \
+         && dpkg --compare-versions "$v" ge "$2" \
+         && echo "ok $1 $v (>= $2)" \
+         || { echo "$1 ${v:-is not installed} is below $2" >&2; exit 1; }; } \
+    && need libbrotli1 1.1.0-2+deb13u1 \
+    && need libc6 2.41-12+deb13u6 \
+    && need libssl3t64 3.5.10-1~deb13u1 && need openssl 3.5.10-1~deb13u1 \
+    && need libkrb5-3 1.21.3-5+deb13u2 \
+    && need libzstd1 1.5.7+dfsg-1+deb13u1 \
+    && need passwd 1:4.17.4-2+deb13u1 \
     && pip install --no-cache-dir uv==0.13.9
 
 # The claude CLI (LLM_BACKEND=cli, the operator's decision 2026-07-30;
@@ -38,6 +55,8 @@ RUN apt-get update && apt-get upgrade -y \
 # Node 26 since 2026-11-16: the newest LTS line ("Lithium"), whose
 # 26.13.1 security release of 2026-11-10 carries the same OpenSSL 3.5.9 as
 # the Node 22 release it replaces (22 leaves maintenance in April 2027).
+# 2026-12-13: floor raised to 26.15.0, the security release of 2026-12-07,
+# which moves Node's bundled OpenSSL to 3.5.10.
 # The floor is checked at build time so an old NodeSource package cannot
 # slip through (CVE sweep 2026-10-25 added the check, for the October 2026
 # Brotli fixes); raise it at each sweep, never lower it. The claude CLI is
@@ -47,7 +66,7 @@ RUN apt-get update && apt-get upgrade -y \
 RUN curl -fsSL https://deb.nodesource.com/setup_26.x | bash - \
     && apt-get install -y --no-install-recommends nodejs \
     && rm -rf /var/lib/apt/lists/* \
-    && node -e 'const [a,b,c]=process.versions.node.split(".").map(Number); if (a!==26 || b<13 || (b===13 && c<1)) { console.error("node " + process.version + " is not 26.13.1 or later on the 26 line"); process.exit(1) }' \
+    && node -e 'const [a,b,c]=process.versions.node.split(".").map(Number); if (a!==26 || b<15) { console.error("node " + process.version + " is not 26.15.0 or later on the 26 line"); process.exit(1) }' \
     && npm install -g @anthropic-ai/claude-code@2.1.327 \
     && claude --version
 

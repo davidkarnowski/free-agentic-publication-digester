@@ -175,7 +175,7 @@ anyway: the supervisor pauses collector workers during finalization
 
 ## §9 Backend container (OB-1 — LIVE since 2026-07-30)
 
-- `deploy/vps/Dockerfile.backend`: `python:3.14.10-slim-trixie` (exact
+- `deploy/vps/Dockerfile.backend`: `python:3.14.11-slim-trixie` (exact
   patch pin since 2026-10-30 and by hash since 2026-11-13, re-pinned each
   sweep; Python 3.14 since 2026-11-16) + uv + git + curl
   + openssh-client + Node 26 with `@anthropic-ai/claude-code` (the CLI

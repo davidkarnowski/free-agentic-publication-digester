@@ -152,15 +152,17 @@ def test_web_services_share_the_nginx_image_pin():
     assert prod["build"] == {"context": "./web-image"}
     assert dev["build"] == {"context": "../vps/web-image"}
     dockerfile = (VPS / "web-image" / "Dockerfile").read_text(encoding="utf-8")
-    pin = r"^FROM nginx:1\.30\.7-alpine@sha256:[0-9a-f]{64}$"
+    pin = r"^FROM nginx:1\.30\.9-alpine@sha256:[0-9a-f]{64}$"
     assert re.search(pin, dockerfile, re.MULTILINE)
     # The guard that makes a stale cache fail the build, not pass it.
     assert "need brotli-libs 1.2.1-r0" in dockerfile and "need curl 8.23.0-r0" in dockerfile
     assert "need zlib 1.4-r0" in dockerfile and "need libxslt 1.1.43-r4" in dockerfile
-    # 1.30.7-p2 (2026-11-20): openssl 3.5.9-r1 and libxml2 2.13.9-r3.
-    assert "need libssl3 3.5.9-r1" in dockerfile and "need libcrypto3 3.5.9-r1" in dockerfile
-    assert "need libxml2 2.13.9-r3" in dockerfile
-    assert "grep -q 'nginx/1.30.7$'" in dockerfile
+    # 1.30.9-p1 (2026-12-13): openssl 3.5.10-r0, libxml2 2.13.9-r5, expat
+    # 2.11.0-r0 and busybox 1.37.0-r32 (p2 of 2026-11-20 had 3.5.9-r1/-r3).
+    assert "need libssl3 3.5.10-r0" in dockerfile and "need libcrypto3 3.5.10-r0" in dockerfile
+    assert "need libxml2 2.13.9-r5" in dockerfile and "need libexpat 2.11.0-r0" in dockerfile
+    assert "need busybox 1.37.0-r32" in dockerfile
+    assert "grep -q 'nginx/1.30.9$'" in dockerfile
     # The deploy-time syntax gate and the rehearsal used to be checked here
     # for the same pin. Both moved to the operator's private host tree with the config on 2026-09-21,
     # so the pin parity that remains in this repo is prod <-> dev, above.

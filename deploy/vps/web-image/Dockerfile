@@ -21,7 +21,7 @@
 # and a refresh is a visible one-line change. Re-pin at each sweep.
 #
 # nginx itself is untouched: the guard fails the build if it moved off the
-# stable 1.30.7 (parity with the edge proxy), and the `need` lines fail it
+# stable release named below (parity with the edge proxy), and the `need` lines fail it
 # if a fixed library is missing, so a stale layer cache cannot pass. Raise
 # a floor when a sweep finds a newer fix; never lower one.
 #
@@ -34,7 +34,15 @@
 # nginx process loads libxml2. nginx links libssl3/libcrypto3, though, and
 # the rule is to rebuild when fixes land, so the floors rise. Base digest and
 # nginx unchanged.
-FROM nginx:1.30.7-alpine@sha256:b24de00298eb7fb23839442d46c780991be7bc7ddb081b6c0876ac777012e352
+#
+# 2026-12-13 (1.30.9-p1): nginx 1.30.9, the stable security release of
+# 2026-12-09 (six CVEs; 1.30.8 of 2026-11-23 fixed ssl_early_data), in step
+# with the edge proxy, which already runs 1.30.9 on Alpine 3.24.4. Floors
+# raised to what Alpine 3.24 has fixed since p2: openssl 3.5.10-r0, libxml2
+# 2.13.9-r5, expat 2.11.0-r0, busybox 1.37.0-r32. As with p2, none of the
+# library fixes is reachable here (no QUIC, no early data, no libxml2 or
+# expat loaded by nginx), but nginx links libssl3/libcrypto3.
+FROM nginx:1.30.9-alpine@sha256:f4d899d80aace5e118306956588eb256be0a1bcac97058d98e4788cd1c9082d5
 RUN set -eu; \
     apk upgrade --no-cache; \
     need() { v="$(apk info -v 2>/dev/null | grep -E "^$1-[0-9]" | head -n1)"; v="${v#"$1"-}"; \
@@ -42,6 +50,7 @@ RUN set -eu; \
              if [ "$(apk version -t "$v" "$2")" = "<" ]; then echo "$1 $v is below $2" >&2; exit 1; fi; \
              echo "ok $1 $v (>= $2)"; }; \
     need brotli-libs 1.2.1-r0; need libcurl 8.23.0-r0; need curl 8.23.0-r0; \
-    need libexpat 2.10.0-r0; need libxslt 1.1.43-r4; need zlib 1.4-r0; \
-    need libssl3 3.5.9-r1; need libcrypto3 3.5.9-r1; need libxml2 2.13.9-r3; \
-    nginx -v 2>&1 | grep -q 'nginx/1.30.7$' || { echo "nginx is no longer 1.30.7" >&2; exit 1; }
+    need libexpat 2.11.0-r0; need libxslt 1.1.43-r4; need zlib 1.4-r0; \
+    need libssl3 3.5.10-r0; need libcrypto3 3.5.10-r0; need libxml2 2.13.9-r5; \
+    need busybox 1.37.0-r32; \
+    nginx -v 2>&1 | grep -q 'nginx/1.30.9$' || { echo "nginx is no longer 1.30.9" >&2; exit 1; }
