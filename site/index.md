@@ -14,13 +14,13 @@ An automated, citation-bound, opinion-agnostic daily digest of official United S
 
 ## The last 7 days
 
+- [Daily Digest — 2026-12-13](2026-12-13.md) — This is a short review: few publications were observed for this digest day and none met the digest's summary rules, so there are no item summaries to draw on.
 - [Daily Digest — 2026-12-12](2026-12-12.md) — The Senate's recorded votes in the digest include an 85-14 vote to invoke cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520, concerning disability discrimination in organ transplants, and a 51-41 vote to invoke cloture on the nomination of James Cody Hiland to the Eighth Circuit.
 - [Daily Digest — 2026-12-11](2026-12-11.md) — On the House floor, a motion to adjourn was rejected 12–343.
 - [Daily Digest — 2026-12-10](2026-12-10.md) — In the House, the Congressional Record shows the House passing S. 675, the Theodore Roosevelt Presidential Library Act, 390 to 31, and agreeing 344 to 74 to H. Res. 1689, concurring with an amendment in the Senate amendment to H.R. 1520, a continuing appropriations measure.
 - [Daily Digest — 2026-12-09](2026-12-09.md) — In the House, recorded votes passed S. 3897, expanding the Public Safety Officers' Benefit Program, 392–8 (Roll No. 340), and S. 4395, extending the Terrorism Risk Insurance Program to 2034, 379–23 (Roll No. 341).
 - [Daily Digest — 2026-12-08](2026-12-08.md) — On the congressional floor, the digest carries four recorded roll call votes, and the floor items observed are from the Senate.
 - [Daily Digest — 2026-12-07](2026-12-07.md) — The digest carries one recorded roll-call vote and one new public law.
-- [Daily Digest — 2026-12-06](2026-12-06.md)
 
 ## Earlier days
 
