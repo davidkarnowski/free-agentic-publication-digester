@@ -6,7 +6,7 @@
 
 # NOAA News Releases
 
-active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of Commerce
+active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of Commerce
 
 Official site: https://www.noaa.gov/news-releases · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-07; 0 of 329 request(s) to www.noaa.gov returned no content.
+**quiet** — Most recent item 2026-12-07, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T17:57:40Z (UTC) and was last re-checked 2026-12-14T04:52:35Z (UTC).
+This label has held since 2026-12-02T17:57:40Z (UTC) and was last re-checked 2026-12-15T04:55:48Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -76,15 +76,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-07 |
 | Content length | 1,437 characters average, 462 median (shortest 317, longest 4,689) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.noaa.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.noaa.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-14T05:00:17.789+00:00 UTC.
+last answered request 2026-12-15T05:00:15.358+00:00 UTC.
 
-5 item(s) in the last 14 days; most recent 2026-12-07; 0 of 329 request(s) to www.noaa.gov returned no content.
+Most recent item 2026-12-07, 8 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.noaa.gov, all time (since 2026-07-30):** 3,688 request(s) · 3,579 answered · 109 returned no content
+- **Our requests to www.noaa.gov, all time (since 2026-07-30):** 3,713 request(s) · 3,604 answered · 109 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.noaa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-15 | 0 | 25 | 209 |
 | 2026-11-16 | 0 | 25 | 200 |
 | 2026-11-17 | 0 | 25 | 178 |
 | 2026-11-18 | 0 | 24 | 206 |
@@ -123,7 +122,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-11 | 0 | 27 | 173 |
 | 2026-12-12 | 0 | 26 | 169 |
 | 2026-12-13 | 0 | 25 | 227 |
-| 2026-12-14 | 0 | 1 | 155 |
+| 2026-12-14 | 0 | 25 | 178 |
+| 2026-12-15 | 0 | 1 | 213 |
 
 ## Our ingestion assessment
 

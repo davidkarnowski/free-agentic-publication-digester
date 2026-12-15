@@ -6,7 +6,7 @@
 
 # USDA NRCS (email)
 
-active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Agriculture (NRCS)
+active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Agriculture (NRCS)
 
 Official site: https://www.nrcs.usda.gov/news · All sources: [sources.md](../sources.md)
 
@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-04, 10 days ago (quiet past 7 days).
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-14, delivered by email.
 
-This label has held since 2026-12-12T05:06:51Z (UTC) and was last re-checked 2026-12-14T04:52:35Z (UTC).
+This label has held since 2026-12-14T16:46:55Z (UTC) and was last re-checked 2026-12-15T04:55:48Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,20 +62,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-04 |
-| Content length | 1,310 characters average, 1,310 median (shortest 1,310, longest 1,310) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-14 |
+| Content length | 1,258 characters average, 1,258 median (shortest 1,206, longest 1,310) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-04 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-14 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-04, 10 days ago (quiet past 7 days).
+2 item(s) in the last 14 days; most recent 2026-12-14, delivered by email.
 
 ### All time
 
@@ -87,7 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-15 | 0 |
 | 2026-11-16 | 1 |
 | 2026-11-17 | 0 |
 | 2026-11-18 | 1 |
@@ -116,12 +115,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-11 | 0 |
 | 2026-12-12 | 0 |
 | 2026-12-13 | 0 |
-| 2026-12-14 | 0 |
+| 2026-12-14 | 1 |
+| 2026-12-15 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest USDA NRCS bulletins by email from usdafarmers@public.govdelivery.com, with delivery mode email-full, so each bulletin carries its full item text. DKIM posture is recorded per message at ingest. The source was activated on 2026-10-01 on observed delivery, and the registry notes record no incidents. The 14-day window holds one item, dated 2026-12-04, measuring 1,310 characters, at a rate of 0.07 per day. The mailbox shows one bulletin and one message, with no errors, administrative messages, or refused deliveries, last received 2026-12-04T14:45:50Z. The collector reports zero consecutive errors. Because delivery is by mailbox, no requests are recorded. Health reads quiet, nine days after the item. Since the previous assessment dated 2026-12-05, the item count, mailbox count, most recent date, and average length of 1,310 characters are unchanged, and health has moved from delivering to quiet.
+We ingest USDA NRCS bulletins by email from usdafarmers@public.govdelivery.com in email-full delivery mode, so each bulletin carries its full item text, and DKIM posture is recorded per message at ingest. The source was activated on 2026-10-01 on observed delivery. The registry notes record the activation and subscription details and no incidents. In the 14-day window we recorded two items, a rate of 0.14 per day, measuring 1,206 to 1,310 characters (average 1,258). The most recent is dated 2026-12-14 and was received at 16:35 UTC that day. The mailbox shows two bulletins and two messages, with zero errors, zero administrative messages, and zero refused deliveries. The collector reports zero consecutive errors. Because delivery is by mailbox, no requests are recorded. Health reads delivering. Compared with the 2026-12-13 assessment, which recorded one item dated 2026-12-04 measuring 1,310 characters at 0.07 per day with health reading quiet, the window count has risen from one to two, the most recent item has advanced to 2026-12-14, the average length has fallen from 1,310 to 1,258 characters, and health has moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-13 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-15 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

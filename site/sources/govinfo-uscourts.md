@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**degraded** — 6043 of 29550 request(s) to api.govinfo.gov returned no content (20.5%, at or above the 10% mark).
+**degraded** — 5996 of 28214 request(s) to api.govinfo.gov returned no content (21.3%, at or above the 10% mark).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-14T04:52:35Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-15T04:55:48Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,23 +71,23 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 625 request(s) (507 answered, 118 returned no content) · 100 item(s) ingested
+Last 24 hours: 1,113 request(s) (828 answered, 285 returned no content) · 97 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 9,872 in 14 days (705.14 per day) · most recent 2026-12-13 |
-| Content length | 11,491 characters average, 5,068 median (shortest 58, longest 657,359) |
-| Our requests to api.govinfo.gov | 29,550 request(s) · 23,507 answered · 32 declined (4xx) · 5,942 server declined (5xx) · 69 no response — 20.5% returned no content |
+| Items ingested | 8,889 in 14 days (634.93 per day) · most recent 2026-12-14 |
+| Content length | 11,316 characters average, 4,925 median (shortest 58, longest 657,359) |
+| Our requests to api.govinfo.gov | 28,214 request(s) · 22,218 answered · 26 declined (4xx) · 5,906 server declined (5xx) · 64 no response — 21.3% returned no content |
 
-last answered request 2026-12-14T05:00:15.497+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
+last answered request 2026-12-15T05:00:12.164+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
 
-6043 of 29550 request(s) to api.govinfo.gov returned no content (20.5%, at or above the 10% mark).
+5996 of 28214 request(s) to api.govinfo.gov returned no content (21.3%, at or above the 10% mark).
 
 ### All time
 
-- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 285,667 request(s) · 221,084 answered · 64,583 returned no content
+- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 286,780 request(s) · 221,912 answered · 64,868 returned no content
 
 This host serves 5 registered sources, so these figures are host-wide.
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.govinfo.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-15 | 117 | 494 | 359 |
 | 2026-11-16 | 37 | 440 | 345 |
 | 2026-11-17 | 929 | 3762 | 1237 |
 | 2026-11-18 | 941 | 4723 | 672 |
@@ -120,7 +119,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-03 | 849 | 3083 | 856 |
 | 2026-12-04 | 998 | 2256 | 562 |
 | 2026-12-05 | 1108 | 2565 | 663 |
-| 2026-12-06 | 52 | 492 | 4539 |
+| 2026-12-06 | 54 | 492 | 4539 |
 | 2026-12-07 | 20 | 788 | 989 |
 | 2026-12-08 | 948 | 3139 | 403 |
 | 2026-12-09 | 1043 | 3018 | 496 |
@@ -128,7 +127,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-11 | 360 | 1453 | 549 |
 | 2026-12-12 | 1287 | 3587 | 555 |
 | 2026-12-13 | 100 | 625 | 434 |
-| 2026-12-14 | 0 | 5 | 245 |
+| 2026-12-14 | 97 | 1113 | 598 |
+| 2026-12-15 | 0 | 5 | 414 |
 
 ## Our ingestion assessment
 

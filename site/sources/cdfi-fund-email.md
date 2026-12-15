@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-05, 39 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-05, 40 days ago (quiet past 7 days).
 
-This label has held since 2026-11-13T05:07:31Z (UTC) and was last re-checked 2026-12-14T04:52:35Z (UTC).
+This label has held since 2026-11-13T05:07:31Z (UTC) and was last re-checked 2026-12-15T04:55:48Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,7 +77,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-05, 39 days ago (quiet past 7 days).
+Most recent item 2026-11-05, 40 days ago (quiet past 7 days).
 
 ### All time
 
@@ -91,6 +91,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-CDFI Fund bulletins arrive by email in the project mailbox, and the email adapter ingests each one with full item text, DKIM verification, and raw capture. The subscription was confirmed on 2026-09-26, and ingestion began after confirmation without backfill. In the 14-day window we recorded one item, a rate of 0.07 per day, measuring 2,574 characters and dated 2026-11-05; its message arrived at 15:41 UTC that day. The mailbox records one bulletin message, with zero administrative messages, zero errors, and zero refused deliveries. Our health label reads quiet, nine days after the last item, because no item has arrived in the past seven days. Compared with the 2026-10-31 assessment, which recorded four items at 0.29 per day, with lengths from 2,480 to 3,930 characters and a most recent item dated 2026-10-30, the window now holds one item and the most recent item has advanced to 2026-11-05. The registry status is planned, and Gate-3 coverage evaluation remains pending the first ingested bulletins.
+CDFI Fund bulletins arrive by email in the project mailbox, and the email adapter ingests each one with full item text, DKIM verification, and raw capture. The subscription was confirmed through the publisher's own signup flow, and the source was registered on 2026-09-26. Bulletins observed before registration are not backfilled. In the 14-day window we recorded no items, and the mailbox shows zero messages, zero bulletins, zero administrative messages, zero errors, and zero refused deliveries. The most recent item remains the bulletin dated 2026-11-05, 40 days before this measurement. Health reads quiet, because no item has arrived in the past seven days. The collector reports zero consecutive errors. The registry status is planned, and Gate-3 coverage evaluation remains pending the first ingested bulletins. Compared with the 2026-11-14 assessment, which recorded one item at 0.07 per day, measuring 2,574 characters and dated 2026-11-05, the window count has fallen from one to zero and the rate from 0.07 to 0.00 per day. The most recent item date is unchanged, and health reads quiet in both assessments.
 
-_Model-written assessment of our own ingestion, generated 2026-11-14 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-15 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 7 item(s) in the last 14 days; most recent 2026-12-10; 10 of 344 request(s) to www.ftc.gov returned no content.
+**delivering** — 7 item(s) in the last 14 days; most recent 2026-12-10; 10 of 343 request(s) to www.ftc.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-14T04:52:35Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-15T04:55:48Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,15 +75,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 7 in 14 days (0.5 per day) · most recent 2026-12-10 |
 | Content length | 11,969 characters average, 12,569 median (shortest 9,219, longest 13,159) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.ftc.gov | 344 request(s) · 334 answered · 0 declined (4xx) · 10 server declined (5xx) · 0 no response — 2.9% returned no content |
+| Our requests to www.ftc.gov | 343 request(s) · 333 answered · 0 declined (4xx) · 10 server declined (5xx) · 0 no response — 2.9% returned no content |
 
-last answered request 2026-12-14T05:00:16.726+00:00 UTC.
+last answered request 2026-12-15T05:00:13.978+00:00 UTC.
 
-7 item(s) in the last 14 days; most recent 2026-12-10; 10 of 344 request(s) to www.ftc.gov returned no content.
+7 item(s) in the last 14 days; most recent 2026-12-10; 10 of 343 request(s) to www.ftc.gov returned no content.
 
 ### All time
 
-- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 3,688 request(s) · 3,663 answered · 25 returned no content
+- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 3,713 request(s) · 3,688 answered · 25 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.ftc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-15 | 0 | 25 | 242 |
 | 2026-11-16 | 0 | 25 | 292 |
 | 2026-11-17 | 1 | 26 | 296 |
 | 2026-11-18 | 0 | 24 | 440 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-11 | 0 | 26 | 290 |
 | 2026-12-12 | 0 | 26 | 245 |
 | 2026-12-13 | 0 | 25 | 265 |
-| 2026-12-14 | 0 | 1 | 255 |
+| 2026-12-14 | 0 | 25 | 312 |
+| 2026-12-15 | 0 | 1 | 368 |
 
 ## Our ingestion assessment
 
