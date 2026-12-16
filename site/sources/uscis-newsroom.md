@@ -61,7 +61,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 7 item(s) in the last 14 days; most recent 2026-12-11; 0 of 328 request(s) to www.uscis.gov returned no content.
 
-This label has held since 2026-12-04T21:07:57Z (UTC) and was last re-checked 2026-12-15T04:55:48Z (UTC).
+This label has held since 2026-12-04T21:07:57Z (UTC) and was last re-checked 2026-12-16T04:40:47Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -82,13 +82,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.uscis.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-15T05:00:15.383+00:00 UTC.
+last answered request 2026-12-16T05:00:17.273+00:00 UTC.
 
 7 item(s) in the last 14 days; most recent 2026-12-11; 0 of 328 request(s) to www.uscis.gov returned no content.
 
 ### All time
 
-- **Our requests to www.uscis.gov, all time (since 2026-09-28):** 1,970 request(s) · 1,939 answered · 31 returned no content
+- **Our requests to www.uscis.gov, all time (since 2026-09-28):** 1,995 request(s) · 1,964 answered · 31 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.uscis.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-16 | 0 | 26 | 165 |
 | 2026-11-17 | 0 | 25 | 142 |
 | 2026-11-18 | 0 | 24 | 253 |
 | 2026-11-19 | 0 | 25 | 205 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-12 | 0 | 25 | 249 |
 | 2026-12-13 | 0 | 26 | 206 |
 | 2026-12-14 | 0 | 25 | 189 |
-| 2026-12-15 | 0 | 1 | 249 |
+| 2026-12-15 | 0 | 25 | 348 |
+| 2026-12-16 | 0 | 1 | 127 |
 
 ## Our ingestion assessment
 

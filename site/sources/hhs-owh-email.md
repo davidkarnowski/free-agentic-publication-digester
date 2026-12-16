@@ -6,7 +6,7 @@
 
 # HHS Office on Women's Health (email)
 
-planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Health and Human Services, Office on Women's Health
+planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Health and Human Services, Office on Women's Health
 
 Official site: https://womenshealth.gov/ · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-08, delivered by email.
+**quiet** — Most recent item 2026-12-08, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T18:48:50Z (UTC) and was last re-checked 2026-12-15T04:55:48Z (UTC).
+This label has held since 2026-12-02T18:48:50Z (UTC) and was last re-checked 2026-12-16T04:40:47Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -74,14 +74,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-08 |
-| Content length | 126 characters average, 110 median (shortest 71, longest 207) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-08 |
+| Content length | 106 characters average, 92 median (shortest 71, longest 167) |
 | Delivery mode | email-teaser — the bulletin carried a short teaser, not the full item |
-| Mailbox | 5 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-08 |
+| Mailbox | 4 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-08 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-5 item(s) in the last 14 days; most recent 2026-12-08, delivered by email.
+Most recent item 2026-12-08, 8 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-16 | 0 |
 | 2026-11-17 | 0 |
 | 2026-11-18 | 0 |
 | 2026-11-19 | 0 |
@@ -123,6 +122,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-13 | 0 |
 | 2026-12-14 | 0 |
 | 2026-12-15 | 0 |
+| 2026-12-16 | 0 |
 
 ## Our ingestion assessment
 
