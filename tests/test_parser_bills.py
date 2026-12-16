@@ -178,3 +178,85 @@ def test_real_corpus_smoke():
     assert 119 in congresses
     assert congresses <= {118, 119}
     assert len(doc_types) >= 5, doc_types
+
+
+# --- The ZIP form: bills the publisher offers with no bill XML -------------
+
+ZIP_FIXTURE = (
+    Path(__file__).resolve().parent / "fixtures" / "bills_zip" / "BILLS-108hconres430eh.zip"
+)
+
+
+def _zip(tmp_path, name, members):
+    import zipfile
+
+    path = tmp_path / name
+    with zipfile.ZipFile(path, "w") as zf:
+        for member, body in members.items():
+            zf.writestr(member, body)
+    return path
+
+
+def test_zip_package_is_read_from_its_html_member():
+    """Captured package (html and mods.xml members byte-identical to
+    govinfo's ZIP; the PDF and preservation files are left out). Before
+    2026-12-16 the ZIP itself was handed to the XML parser and every such
+    bill failed at "line 1, column 2" until its retry ceiling."""
+    package = {"package_id": "BILLS-108hconres430eh", "collection": "BILLS",
+               "date_issued": "2004-11-17"}
+    records = list(bills.parse(ZIP_FIXTURE, package))
+    assert len(records) == 1
+    rec = records[0]
+    assert rec["granule_id"] == ""
+    assert rec["doc_type"] == "eh"
+    assert rec["title"].startswith("Recognizing the importance of early diagnosis")
+    md = rec["metadata"]
+    assert (md["congress"], md["bill_type"], md["bill_number"]) == (108, "hconres", 430)
+    assert md["bill_version"] == "eh"
+    assert md["chamber"] == "House"
+    assert md["stage"] is None
+    assert md["legis_num"] == "H. Con. Res. 430"
+    assert md["source_format"] == "html"
+
+    text = rec["text"]
+    assert text.startswith("2d Session H. CON. RES. 430")
+    assert "Whereas Tourette Syndrome is an inherited neurological disorder" in text
+    assert text.endswith("Attest: Clerk.")
+    # The publication banner and the markup are not bill text.
+    assert "[Congressional Bills" not in text
+    assert "Government Publishing Office" not in text
+    assert "<pre>" not in text and "</html>" not in text
+    assert "\n" not in text and "  " not in text
+
+
+def test_zip_html_entities_are_decoded_and_the_doc_marker_dropped(tmp_path):
+    page = (
+        "<html><body><pre>\n[Congressional Bills 119th Congress]\n"
+        "[From the U.S. Government Publishing Office]\n[H.R. 1 Received in Senate (RDS)]\n\n"
+        "&lt;DOC&gt;\n119th CONGRESS\n  AN ACT\nTo amend sections 1 &amp; 2, ``as amended''.\n"
+        "</pre></body></html>"
+    )
+    path = _zip(tmp_path, "BILLS-119hr1rds.zip",
+                {"BILLS-119hr1rds/html/BILLS-119hr1rds.htm": page})
+    (rec,) = bills.parse(path, {"package_id": "BILLS-119hr1rds"})
+    assert rec["text"] == "119th CONGRESS AN ACT To amend sections 1 & 2, ``as amended''."
+    # No mods.xml: the text still arrives, without the described facts.
+    assert rec["title"] is None
+    assert rec["metadata"]["legis_num"] is None
+    assert rec["doc_type"] == "rds"
+
+
+def test_zip_with_unreadable_mods_still_yields_the_text(tmp_path):
+    path = _zip(tmp_path, "BILLS-119s2es.zip", {
+        "BILLS-119s2es/html/BILLS-119s2es.htm": "<html><body><pre>\nAN ACT\n</pre></body></html>",
+        "BILLS-119s2es/mods.xml": "<mods",
+    })
+    (rec,) = bills.parse(path, {"package_id": "BILLS-119s2es"})
+    assert rec["text"] == "AN ACT"
+    assert rec["metadata"]["chamber"] == "Senate"
+
+
+def test_zip_without_bill_html_is_a_recorded_failure(tmp_path):
+    path = _zip(tmp_path, "BILLS-119hr3eh.zip", {"BILLS-119hr3eh/pdf/BILLS-119hr3eh.pdf": b"%PDF"})
+    with pytest.raises(ValueError, match="no HTML bill text"):
+        list(bills.parse(path, {"package_id": "BILLS-119hr3eh"}))
