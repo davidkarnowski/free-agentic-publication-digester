@@ -6,7 +6,7 @@
 
 # NHTSA (email)
 
-active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Transportation (NHTSA)
+active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Transportation (NHTSA)
 
 Official site: https://www.nhtsa.gov/press-releases · All sources: [sources.md](../sources.md)
 
@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-02, 14 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-16, delivered by email.
 
-This label has held since 2026-12-10T05:14:51Z (UTC) and was last re-checked 2026-12-16T04:40:47Z (UTC).
+This label has held since 2026-12-16T21:32:29Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -63,18 +63,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-12-02 |
-| Mailbox | no message from this sender in the last 14 days |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-16 |
+| Content length | 1,289 characters average, 1,289 median (shortest 1,289, longest 1,289) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-16 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-02, 14 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-16, delivered by email.
 
 ### All time
 
@@ -86,7 +88,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-17 | 0 |
 | 2026-11-18 | 0 |
 | 2026-11-19 | 0 |
 | 2026-11-20 | 0 |
@@ -115,12 +116,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-13 | 0 |
 | 2026-12-14 | 0 |
 | 2026-12-15 | 0 |
-| 2026-12-16 | 0 |
+| 2026-12-16 | 1 |
+| 2026-12-17 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-NHTSA bulletins reach the project mailbox through the email adapter from two GovDelivery sender lists, nhtsa@service.govdelivery.com and traffic_safety_marketing@service.govdelivery.com, under one entry activated on 2026-10-01. Bulletins are carried in full text, and DKIM is recorded per message at ingest. The registry notes record that the press-release list had not delivered a bulletin as of activation, and that the Traffic Safety Marketing stream carries campaign and awareness content. Our measurements are not broken down by sender. Over the 14-day window we recorded one bulletin of 413 characters, a rate of 0.07 per day, dated 2026-12-02 and received at 16:37:36 UTC that day. The mailbox shows one message and one bulletin, with no administrative, error, or refused messages. Health reads quiet, as the item is 9 days old. Compared with the 2026-12-03 assessment, which recorded two bulletins at 0.14 per day with lengths from 413 to 785 characters, the window now holds only the 2026-12-02 bulletin, the earlier bulletin dated 2026-11-23 has moved outside the 14-day window, and health has moved from delivering to quiet.
+NHTSA bulletins reach the project mailbox through the email adapter from two GovDelivery sender lists, nhtsa@service.govdelivery.com and traffic_safety_marketing@service.govdelivery.com, under one entry activated on 2026-10-01. Bulletins are carried in full text (email-full), and DKIM is recorded per message at ingest. Our measurements are not broken down by sender. The registry notes record that the press-release list had not delivered a bulletin as of activation, and that the Traffic Safety Marketing stream carries campaign and awareness content. Over the 14-day window we recorded one bulletin of 1,289 characters, a rate of 0.07 per day, dated 2026-12-16 and received at 21:21:07 UTC that day. The mailbox shows one message and one bulletin, with no administrative, error, or refused messages. Health reads delivering. Compared with the 2026-12-11 assessment, the 2026-12-02 bulletin of 413 characters has moved outside the 14-day window, the window now holds only the 2026-12-16 bulletin, and health has moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-17 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

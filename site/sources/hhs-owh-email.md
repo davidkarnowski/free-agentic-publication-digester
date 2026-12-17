@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-08, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-08, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T18:48:50Z (UTC) and was last re-checked 2026-12-16T04:40:47Z (UTC).
+This label has held since 2026-12-16T05:06:31Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -74,14 +74,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-08 |
-| Content length | 106 characters average, 92 median (shortest 71, longest 167) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-08 |
+| Content length | 116 characters average, 110 median (shortest 71, longest 167) |
 | Delivery mode | email-teaser — the bulletin carried a short teaser, not the full item |
-| Mailbox | 4 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-08 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-08 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-08, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-08, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-17 | 0 |
 | 2026-11-18 | 0 |
 | 2026-11-19 | 0 |
 | 2026-11-20 | 0 |
@@ -123,11 +122,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-14 | 0 |
 | 2026-12-15 | 0 |
 | 2026-12-16 | 0 |
+| 2026-12-17 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest HHS Office on Women's Health bulletins sent by owh@service.govdelivery.com through the email adapter, which captures raw messages and verifies DKIM before parsing. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending first ingested bulletins. The registry notes do not record an incident. Delivery mode is recorded as email-full, so the message carries the full item text. In the 14-day window we recorded one item, dated 2026-12-02, measuring 207 characters, at 0.07 per day. The mailbox holds one bulletin and one message, last received 2026-12-02 at 18:42:19 UTC, with zero errors and zero refused messages. Health reads delivering. Compared with the 2026-11-18 assessment, which recorded one item dated 2026-11-09 at 70 characters in email-teaser mode with health reading quiet, the item date has moved to 2026-12-02, the length is now 207 characters, the delivery mode reads full text, and health has changed to delivering.
+We ingest HHS Office on Women's Health bulletins sent by owh@service.govdelivery.com through the email adapter, which captures raw messages and verifies DKIM before parsing. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending first ingested bulletins. The registry notes do not record an incident. Over the 14-day window we recorded three items at 0.21 per day, with the most recent dated 2026-12-08, and no items were recorded in the last 24 hours. Item text averaged 116 characters (median 110, range 71 to 167). Delivery mode is recorded as email-teaser, meaning the bulletin carried a short teaser rather than the full item. The mailbox holds three bulletins and three messages, last received 2026-12-08 at 16:02:07 UTC, with zero errors and zero refused messages. Health reads quiet, as the most recent item is 9 days old. Compared with the 2026-12-03 assessment, which recorded one item dated 2026-12-02 at 207 characters in email-full mode with health reading delivering, the window now holds three items, the average length is 116 characters, the delivery mode reads teaser, and health has changed to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-17 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

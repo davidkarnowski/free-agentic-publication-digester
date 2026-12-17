@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-08, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-08, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-16T04:40:47Z (UTC).
+This label has held since 2026-12-16T05:06:31Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 15 in 14 days (1.07 per day) · most recent 2026-12-08 |
-| Content length | 537 characters average, 496 median (shortest 277, longest 849) |
+| Items ingested | 14 in 14 days (1.0 per day) · most recent 2026-12-08 |
+| Content length | 547 characters average, 501 median (shortest 277, longest 849) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.fema.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fema.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-16T05:00:17.161+00:00 UTC.
+last answered request 2026-12-17T05:00:15.801+00:00 UTC.
 
-Most recent item 2026-12-08, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-08, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,627 request(s) · 3,581 answered · 46 returned no content
+- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,653 request(s) · 3,607 answered · 46 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fema.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-17 | 9 | 25 | 143 |
 | 2026-11-18 | 0 | 24 | 267 |
 | 2026-11-19 | 0 | 24 | 208 |
 | 2026-11-20 | 1 | 25 | 180 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-13 | 0 | 25 | 175 |
 | 2026-12-14 | 0 | 25 | 348 |
 | 2026-12-15 | 0 | 25 | 203 |
-| 2026-12-16 | 0 | 1 | 111 |
+| 2026-12-16 | 0 | 26 | 218 |
+| 2026-12-17 | 0 | 1 | 131 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We read the FEMA Press Releases national index in feed-only mode through the html-index adapter, with one listing fetch per poll and no article fetches. Each entry carries FEMA's own full timestamp, so items are dated from the publisher's markup, and the stored text is the listing's body paragraph. The index paginates at 10 entries per page and we read page 1 only, so more than ten releases between two polls would not be seen. The per-disaster release pages are a separate channel that this entry does not cover. Over the 14-day window we recorded 24 items at 1.71 per day, up from 19 items at 1.36 per day in the prior assessment. Item text averaged 514 characters (median 499, range 226 to 984), compared with 488 characters in the prior assessment. The most recent item is dated 2026-12-04, compared with 2026-11-02. Of 330 requests to www.fema.gov, all returned content, an error rate of 0.0 percent. The prior assessment recorded 328 requests, of which 13 returned no content (4.0 percent), 12 of them on 2026-11-04. Within the displayed days, four items were recorded on 2026-12-02, one each on 2026-12-01, 2026-12-03 and 2026-12-04.
+We read the FEMA Press Releases national index through the html-index adapter in feed-only mode, with one listing fetch per poll and no article fetches. Each listed item carries FEMA's own full timestamp, and the index paginates at 10 entries per page. We read page 1 only, so more than ten releases between polls would not be seen. The per-disaster release pages are a separate channel that this entry does not cover. Over the 14-day window we recorded 14 items at 1.0 per day, compared with 24 items at 1.71 per day in the previous assessment. The most recent item is dated 2026-12-08, compared with 2026-12-04 previously, and no items were recorded on any displayed day from 2026-12-11 through 2026-12-17. Health reads quiet, as the item is 9 days old. Item text averaged 547 characters (median 501, range 277 to 849), compared with an average of 514 characters (median 499, range 226 to 984). Of 331 requests to www.fema.gov, all returned content, an error rate of 0.0 percent. The previous assessment recorded 13 of 328 requests returning no content, an error rate of 4.0 percent.
 
-_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-17 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

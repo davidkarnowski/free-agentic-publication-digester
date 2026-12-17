@@ -52,7 +52,7 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 **delivering** — 3 item(s) in the last 14 days; most recent 2026-12-14; 0 of 665 request(s) to www.occ.gov returned no content.
 
-This label has held since 2026-12-10T17:22:22Z (UTC) and was last re-checked 2026-12-16T04:40:47Z (UTC).
+This label has held since 2026-12-10T17:22:22Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,7 +62,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 52 request(s) (52 answered, 0 returned no content) · no items ingested
+Last 24 hours: 50 request(s) (50 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -73,13 +73,13 @@ Last 24 hours: 52 request(s) (52 answered, 0 returned no content) · no items in
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.occ.gov | 665 request(s) · 665 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-16T05:00:17.296+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
+last answered request 2026-12-17T05:00:15.778+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
 
 3 item(s) in the last 14 days; most recent 2026-12-14; 0 of 665 request(s) to www.occ.gov returned no content.
 
 ### All time
 
-- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,676 request(s) · 3,675 answered · 1 returned no content
+- **Our requests to www.occ.gov, all time (since 2026-10-05):** 3,726 request(s) · 3,725 answered · 1 returned no content
 
 This host serves 2 registered sources, so these figures are host-wide.
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.occ.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-17 | 0 | 51 | 238 |
 | 2026-11-18 | 0 | 53 | 216 |
 | 2026-11-19 | 1 | 51 | 209 |
 | 2026-11-20 | 0 | 52 | 202 |
@@ -120,7 +119,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-13 | 0 | 50 | 210 |
 | 2026-12-14 | 2 | 52 | 207 |
 | 2026-12-15 | 0 | 52 | 212 |
-| 2026-12-16 | 0 | 2 | 234 |
+| 2026-12-16 | 0 | 50 | 203 |
+| 2026-12-17 | 0 | 2 | 241 |
 
 ## Our ingestion assessment
 
