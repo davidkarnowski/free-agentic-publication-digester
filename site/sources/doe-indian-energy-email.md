@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-09, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-09, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-03T20:21:51Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
+This label has held since 2026-12-17T05:15:41Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -83,7 +83,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-09, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-09, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-18 | 1 |
 | 2026-11-19 | 0 |
 | 2026-11-20 | 0 |
 | 2026-11-21 | 0 |
@@ -125,11 +124,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-15 | 0 |
 | 2026-12-16 | 0 |
 | 2026-12-17 | 0 |
+| 2026-12-18 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest DOE Office of Indian Energy bulletins by email from indianenergy@public.govdelivery.com through the email adapter, with full item text, DKIM verification, and raw capture. Registration was 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned at tier 3, the Gate-3 coverage evaluation is pending, and energy-newsroom is listed as a related entry. The 14-day window holds three items measuring 241 to 328 characters, averaging 291 with a median of 305, at a rate of 0.21 per day. The most recent is dated 2026-12-03, and health reads delivering. The mailbox counters record four bulletins and four messages, with no errors and no refused messages. The bulletin count is one above the measured window count, and this assessment does not reconcile the two. Since the previous assessment dated 2026-12-03, the window count has risen from two items to three, the rate has risen from 0.14 to 0.21, and the most recent date has moved from 2026-11-24 to 2026-12-03. Health has moved from quiet to delivering, and the mailbox has risen from three bulletins to four. The shortest item measures 241 characters, below the earlier 305-character minimum.
+We ingest DOE Office of Indian Energy bulletins by email from indianenergy@public.govdelivery.com through the email adapter, with full item text, DKIM verification, and raw capture. Registration was 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned at tier 3, the Gate-3 coverage evaluation is pending, and energy-newsroom is listed as a related entry. In the 14-day window we measured one bulletin, dated 2026-12-09 and measuring 224 characters, at a rate of 0.07 per day. The mailbox shows one message and one bulletin, with no errors and no refused messages, last received 2026-12-09T19:00:55Z. Health reads quiet, nine days after the last item. The registry notes do not record an incident. The previous assessment, dated 2026-12-04, recorded three items measuring 241 to 328 characters, averaging 291, with the most recent dated 2026-12-03, four bulletins in the mailbox, and health reading delivering. Since then the window count has fallen from three to one, the average length has fallen from 291 to 224 characters, the most recent date has moved to 2026-12-09, the mailbox count has fallen from four to one, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-18 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

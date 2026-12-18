@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-09, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-09, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-09T19:34:42Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
+This label has held since 2026-12-17T05:15:41Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,7 +75,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-09, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-09, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -87,7 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-18 | 0 |
 | 2026-11-19 | 0 |
 | 2026-11-20 | 0 |
 | 2026-11-21 | 0 |
@@ -117,11 +116,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-15 | 0 |
 | 2026-12-16 | 0 |
 | 2026-12-17 | 0 |
+| 2026-12-18 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Election Assistance Commission bulletins by email from newsletter@updates.eac.gov through the email adapter, which captures the raw message and verifies DKIM. Each bulletin carries the full item text. The subscription was confirmed on 2026-07-29, and the registry status is planned. No signup URL is recorded, because the address inferred from the sender did not resolve. In the 14-day window we measured one item, dated 2026-12-09, at 7,867 characters. The mailbox shows one message and one bulletin, with no errors and no refused messages, last received 2026-12-09T19:14:52Z. Health reads delivering, with one day since the last item. The registry notes record no delivery incident. The previous assessment, dated 2026-11-18, recorded one item dated 2026-11-09 at 9,778 characters and health as quiet. Since then the item date has moved to 2026-12-09, the length is now 7,867 characters, and health has changed to delivering.
+We ingest Election Assistance Commission bulletins by email from newsletter@updates.eac.gov through the email adapter, which captures the raw message and verifies DKIM. The measured delivery mode is email-full, so each bulletin carries the full item text. The subscription was confirmed on 2026-07-29, and the registry status is planned. No signup URL is recorded, because the address inferred from the sender did not resolve. In the 14-day window we measured one item, dated 2026-12-09 and measuring 7,867 characters, at a rate of 0.07 per day. The mailbox shows one message and one bulletin, with no errors and no refused messages, last received 2026-12-09T19:14:52Z. Health reads quiet, nine days after the last item. The registry notes do not record an incident. The previous assessment, dated 2026-12-10, recorded the same item date and length, with health reading delivering one day after the item. The item date and length are unchanged, and health has moved from delivering to quiet as the item aged.
 
-_Model-written assessment of our own ingestion, generated 2026-12-10 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-18 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

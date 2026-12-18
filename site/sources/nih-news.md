@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-16; 6 of 338 request(s) to www.nih.gov returned no content.
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-16; 9 of 335 request(s) to www.nih.gov returned no content.
 
-This label has held since 2026-12-04T13:49:49Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
+This label has held since 2026-12-04T13:49:49Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,24 +66,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 30 request(s) (25 answered, 5 returned no content) · 1 item(s) ingested
+Last 24 hours: 24 request(s) (21 answered, 3 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-16 |
-| Content length | 8,341 characters average, 8,699 median (shortest 7,381, longest 8,955) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-16 |
+| Content length | 8,298 characters average, 8,699 median (shortest 7,381, longest 8,814) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.nih.gov | 338 request(s) · 332 answered · 6 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.8% returned no content |
+| Our requests to www.nih.gov | 335 request(s) · 326 answered · 9 declined (4xx) · 0 server declined (5xx) · 0 no response — 2.7% returned no content |
 
-last answered request 2026-12-17T05:00:15.457+00:00 UTC.
+last answered request 2026-12-18T02:02:12.288+00:00 UTC.
 
-5 item(s) in the last 14 days; most recent 2026-12-16; 6 of 338 request(s) to www.nih.gov returned no content.
+3 item(s) in the last 14 days; most recent 2026-12-16; 9 of 335 request(s) to www.nih.gov returned no content.
 
 ### All time
 
-- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,469 request(s) · 3,453 answered · 16 returned no content
+- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,493 request(s) · 3,474 answered · 19 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nih.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-18 | 2 | 27 | 295 |
 | 2026-11-19 | 0 | 25 | 278 |
 | 2026-11-20 | 1 | 26 | 216 |
 | 2026-11-21 | 0 | 26 | 219 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-14 | 0 | 25 | 240 |
 | 2026-12-15 | 0 | 26 | 264 |
 | 2026-12-16 | 1 | 30 | 200 |
-| 2026-12-17 | 0 | 1 | 195 |
+| 2026-12-17 | 0 | 24 | 210 |
+| 2026-12-18 | 0 | 1 | 92 |
 
 ## Our ingestion assessment
 

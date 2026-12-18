@@ -6,7 +6,7 @@
 
 # NIST News
 
-active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of Commerce
+active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of Commerce
 
 Official site: https://www.nist.gov/news-events/news · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-09, 8 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-17; 0 of 333 request(s) to www.nist.gov returned no content.
 
-This label has held since 2026-12-02T16:36:46Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
+This label has held since 2026-12-17T20:57:31Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,24 +68,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-09 |
-| Content length | 6,166 characters average, 6,166 median (shortest 5,475, longest 6,856) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-17 |
+| Content length | 6,924 characters average, 6,856 median (shortest 5,475, longest 8,441) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.nist.gov | 332 request(s) · 332 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.nist.gov | 333 request(s) · 333 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-17T05:00:15.867+00:00 UTC.
+last answered request 2026-12-18T05:00:25.814+00:00 UTC.
 
-Most recent item 2026-12-09, 8 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-17; 0 of 333 request(s) to www.nist.gov returned no content.
 
 ### All time
 
-- **Our requests to www.nist.gov, all time (since 2026-07-30):** 3,694 request(s) · 3,688 answered · 6 returned no content
+- **Our requests to www.nist.gov, all time (since 2026-07-30):** 3,720 request(s) · 3,714 answered · 6 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nist.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-18 | 1 | 25 | 157 |
 | 2026-11-19 | 1 | 26 | 151 |
 | 2026-11-20 | 0 | 25 | 147 |
 | 2026-11-21 | 0 | 26 | 114 |
@@ -124,12 +123,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-14 | 0 | 25 | 153 |
 | 2026-12-15 | 0 | 25 | 149 |
 | 2026-12-16 | 0 | 26 | 136 |
-| 2026-12-17 | 0 | 1 | 145 |
+| 2026-12-17 | 1 | 26 | 126 |
+| 2026-12-18 | 0 | 1 | 160 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest NIST News from the documented news RSS feed at nist.gov/news-events/news/rss.xml in full delivery mode, fetching each linked article page because the feed descriptions are teasers of about 134 characters. Only the news feed is registered; the roughly 24 topic feeds listed in the agency's feed documentation are not. The source was activated on 2026-07-28. Over the 14-day window we recorded 1 item, a rate of 0.07 per day, dated 2026-12-02 and measuring 6,828 characters. All 332 requests to www.nist.gov returned content, with no errors. The previous assessment, dated 2026-11-28, recorded 2 items at 0.14 per day, the most recent dated 2026-11-19, with extracted article text averaging 10,187 characters. Since then the window count has fallen from 2 to 1, the most recent date has moved to 2026-12-02, and the average text length has fallen from 10,187 to 6,828 characters. Health has moved from quiet to delivering. The registry notes record no incidents.
+Our ingestion of NIST News uses the documented news RSS feed at nist.gov/news-events/news/rss.xml. Full article text is fetched from each item's own page because the feed descriptions are teasers of about 134 characters. The source was activated on 2026-07-28, and only the news feed is registered; the roughly 24 topic feeds listed in the agency's feed documentation are not. Over the 14-day window we recorded 3 items, a rate of 0.21 per day, with the most recent dated 2026-12-17. Extracted text ranged from 5,475 to 8,441 characters, with a median of 6,856. All 333 requests to www.nist.gov returned content, and the collector shows no consecutive errors. The registry notes do not record an incident. The previous assessment, dated 2026-12-03, recorded one item dated 2026-12-02 measuring 6,828 characters across 332 requests. Since then the window count has risen from one to three, the rate from 0.07 to 0.21, and the most recent date has moved to 2026-12-17.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-18 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

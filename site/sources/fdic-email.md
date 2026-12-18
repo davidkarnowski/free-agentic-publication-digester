@@ -6,7 +6,7 @@
 
 # FDIC Press Releases (email)
 
-active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Federal Deposit Insurance Corporation
+active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Federal Deposit Insurance Corporation
 
 Official site: https://www.fdic.gov/news/press-releases · All sources: [sources.md](../sources.md)
 
@@ -52,9 +52,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 7 item(s) in the last 14 days; most recent 2026-12-10, delivered by email.
+**quiet** — Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-10-26T16:09:20Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
+This label has held since 2026-10-26T16:09:20Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -70,14 +70,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 7 in 14 days (0.5 per day) · most recent 2026-12-10 |
-| Content length | 1,487 characters average, 1,471 median (shortest 534, longest 2,169) |
+| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-10 |
+| Content length | 1,462 characters average, 1,462 median (shortest 534, longest 2,169) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 7 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-10 |
+| Mailbox | 5 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-10 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-7 item(s) in the last 14 days; most recent 2026-12-10, delivered by email.
+Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
 
 ### All time
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-18 | 0 |
 | 2026-11-19 | 0 |
 | 2026-11-20 | 0 |
 | 2026-11-21 | 0 |
@@ -119,6 +118,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-15 | 0 |
 | 2026-12-16 | 0 |
 | 2026-12-17 | 0 |
+| 2026-12-18 | 0 |
 
 ## Our ingestion assessment
 

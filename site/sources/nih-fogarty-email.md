@@ -6,7 +6,7 @@
 
 # Fogarty International Center (email)
 
-active · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Health and Human Services (NIH / FIC)
+active · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Health and Human Services (NIH / FIC)
 
 Official site: https://www.fic.nih.gov/ · All sources: [sources.md](../sources.md)
 
@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-10-08, 70 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-17, delivered by email.
 
-This label has held since 2026-10-16T04:16:49Z (UTC) and was last re-checked 2026-12-17T04:56:10Z (UTC).
+This label has held since 2026-12-17T15:57:47Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,18 +72,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-10-08 |
-| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-16 |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-17 |
+| Content length | 745 characters average, 745 median (shortest 745, longest 745) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-17 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-10-08, 70 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-17, delivered by email.
 
 ### All time
 
@@ -91,12 +93,45 @@ Bulletins from this source are delivered to the project mailbox, so there are no
 
 ### Last 30 days, day by day
 
-No requests and no items were recorded in the last 30 days, so there is nothing to chart.
+Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publication day the digests use; the stored request stamps remain UTC.
+
+| Day | Items ingested |
+|---|---|
+| 2026-11-19 | 0 |
+| 2026-11-20 | 0 |
+| 2026-11-21 | 0 |
+| 2026-11-22 | 0 |
+| 2026-11-23 | 0 |
+| 2026-11-24 | 0 |
+| 2026-11-25 | 0 |
+| 2026-11-26 | 0 |
+| 2026-11-27 | 0 |
+| 2026-11-28 | 0 |
+| 2026-11-29 | 0 |
+| 2026-11-30 | 0 |
+| 2026-12-01 | 0 |
+| 2026-12-02 | 0 |
+| 2026-12-03 | 0 |
+| 2026-12-04 | 0 |
+| 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
+| 2026-12-07 | 0 |
+| 2026-12-08 | 0 |
+| 2026-12-09 | 0 |
+| 2026-12-10 | 0 |
+| 2026-12-11 | 0 |
+| 2026-12-12 | 0 |
+| 2026-12-13 | 0 |
+| 2026-12-14 | 0 |
+| 2026-12-15 | 0 |
+| 2026-12-16 | 0 |
+| 2026-12-17 | 1 |
+| 2026-12-18 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Fogarty International Center bulletins reach the project mailbox through the email adapter from sender ficinfo@subscriptions.nih.gov, with DKIM recorded per message at ingest. The registry notes record activation on 2026-10-01 on observed delivery during the changeover window, and no incidents. No HTTP requests are made, so health is read from delivery recency alone. Over the 14-day window we measured 0 items, so no size statistics are available for this measurement. The most recent item is dated 2026-10-08, 70 days before the measurement, and health reads quiet. The mailbox counts show 1 bulletin and 1 message, with no administrative messages, errors, or refused deliveries, and the last mailbox message is timestamped 2026-12-16 19:07:07 UTC. Compared with the 2026-11-16 assessment, the last mailbox message has moved from 2026-11-03 13:16 UTC to 2026-12-16, the window still holds no items, and the days since the last item has risen from 39 to 70. The previous assessment recorded two bulletins, dated 2026-10-06 (1,105 characters) and 2026-10-08 (680 characters). The mailbox bulletin count is still 1, and the measurement does not show why the two earlier bulletins are not reflected in that count.
+We ingest Fogarty International Center bulletins by email from ficinfo@subscriptions.nih.gov through the email adapter, with DKIM recorded per message at ingest. The source was activated on 2026-10-01 on observed delivery during the changeover window, and the measured delivery mode is email-full. No HTTP requests are made, so health is read from delivery recency alone. In the 14-day window we measured one item, dated 2026-12-17 and measuring 745 characters, at a rate of 0.07 per day. The mailbox shows two bulletins and two messages, with no errors, no administrative messages, and no refused messages, last received 2026-12-17T15:49:17Z. Health reads delivering, one day after the last item. The registry notes do not record an incident. The previous assessment, dated 2026-12-17, recorded no items in the window, with the most recent item dated 2026-10-08, one bulletin in the mailbox, and health reading quiet at 70 days since the last item. Since then the window holds one item, the most recent date has moved to 2026-12-17, the mailbox bulletin count has risen from one to two, and health has moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-17 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-18 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
