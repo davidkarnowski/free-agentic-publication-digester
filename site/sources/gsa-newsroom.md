@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-15; 5 of 336 request(s) to www.gsa.gov returned no content.
+**delivering** — 7 item(s) in the last 14 days; most recent 2026-12-18; 5 of 336 request(s) to www.gsa.gov returned no content.
 
-This label has held since 2026-11-18T16:45:34Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
+This label has held since 2026-11-18T16:45:34Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,24 +67,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 6 in 14 days (0.43 per day) · most recent 2026-12-15 |
-| Content length | 241 characters average, 231 median (shortest 192, longest 300) |
+| Items ingested | 7 in 14 days (0.5 per day) · most recent 2026-12-18 |
+| Content length | 238 characters average, 231 median (shortest 192, longest 300) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.gsa.gov | 336 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 5 no response — 1.5% returned no content |
 
-last answered request 2026-12-18T05:00:23.392+00:00 UTC.
+last answered request 2026-12-19T05:00:24.262+00:00 UTC.
 
-6 item(s) in the last 14 days; most recent 2026-12-15; 5 of 336 request(s) to www.gsa.gov returned no content.
+7 item(s) in the last 14 days; most recent 2026-12-18; 5 of 336 request(s) to www.gsa.gov returned no content.
 
 ### All time
 
-- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 2,050 request(s) · 2,035 answered · 15 returned no content
+- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 2,075 request(s) · 2,060 answered · 15 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.gsa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-19 | 1 | 25 | 197 |
 | 2026-11-20 | 0 | 25 | 239 |
 | 2026-11-21 | 0 | 25 | 210 |
 | 2026-11-22 | 0 | 25 | 216 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-15 | 3 | 24 | 313 |
 | 2026-12-16 | 0 | 26 | 208 |
 | 2026-12-17 | 0 | 26 | 165 |
-| 2026-12-18 | 0 | 1 | 236 |
+| 2026-12-18 | 1 | 25 | 164 |
+| 2026-12-19 | 0 | 1 | 167 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the GSA News Releases index through the html-index adapter in feed-only mode, with one listing fetch per poll and no article fetches. The source was activated on 2026-09-28. The /about-us/ address redirects to /about-gsa/, which is the registered index. Only the first listing page is read, and entries the parser cannot date are dropped rather than dated by observation. Over the 14-day window we recorded 1 item at 0.07 per day, dated 2026-11-18, with item text of 363 characters. The previous assessment recorded 2 items at 0.14 per day, the most recent dated 2026-11-04, and a 347-character average with a range of 336 to 358, so the count, rate, most recent date, and average have changed. All 333 requests returned content, an error rate of 0.0 percent. The previous assessment recorded 10 of 337 requests with no content and a 3.0 percent error rate, a difference it did not reconcile and this assessment does not reconcile either. The registry notes record probes, the activation, and the redirect, with no incidents. Health reads delivering, with the most recent item 1 day old.
+We ingest GSA News Releases through the html-index adapter in feed-only mode, with one listing fetch per poll and no article fetches. The source was activated on 2026-09-28, and the /about-us/ address redirects to /about-gsa/, which is the registered index. Over the 14-day window we recorded 7 items at 0.5 per day, with text from 192 to 300 characters (median 231, average 238) and the most recent item dated 2026-12-18. Requests ran about hourly, with 336 attempts: 331 returned content and 5 returned no content, which is 1.5 percent of attempts. The adapter reads only the first listing page and drops entries it cannot date rather than dating them by observation. The registry notes record probes, the activation, and the redirect, with no delivery incident. Compared with the previous assessment of 2026-11-19, which recorded 1 item at 0.07 per day dated 2026-11-18, the item count has risen to 7, the rate to 0.5 per day, and the most recent date has advanced to 2026-12-18. The average length has fallen from the 363 characters that assessment cited for its item to 238. Health reads delivering, with the most recent item 1 day old.
 
-_Model-written assessment of our own ingestion, generated 2026-11-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

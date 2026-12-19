@@ -6,7 +6,7 @@
 
 # FEMA Press Releases
 
-active · ingestion health: quiet · Executive · Tier 2 · HTML index · Department of Homeland Security
+active · ingestion health: delivering · Executive · Tier 2 · HTML index · Department of Homeland Security
 
 Official site: https://www.fema.gov/about/news-multimedia/press-releases · All sources: [sources.md](../sources.md)
 
@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-08, 10 days ago (quiet past 7 days).
+**delivering** — 14 item(s) in the last 14 days; most recent 2026-12-18; 0 of 330 request(s) to www.fema.gov returned no content.
 
-This label has held since 2026-12-16T05:06:31Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
+This label has held since 2026-12-19T02:25:20Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 13 in 14 days (0.93 per day) · most recent 2026-12-08 |
-| Content length | 568 characters average, 506 median (shortest 308, longest 849) |
+| Items ingested | 14 in 14 days (1.0 per day) · most recent 2026-12-18 |
+| Content length | 581 characters average, 547 median (shortest 308, longest 849) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.fema.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-18T05:00:25.151+00:00 UTC.
+last answered request 2026-12-19T05:00:25.810+00:00 UTC.
 
-Most recent item 2026-12-08, 10 days ago (quiet past 7 days).
+14 item(s) in the last 14 days; most recent 2026-12-18; 0 of 330 request(s) to www.fema.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,678 request(s) · 3,632 answered · 46 returned no content
+- **Our requests to www.fema.gov, all time (since 2026-08-01):** 3,703 request(s) · 3,657 answered · 46 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fema.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-19 | 0 | 24 | 208 |
 | 2026-11-20 | 1 | 25 | 180 |
 | 2026-11-21 | 0 | 26 | 185 |
 | 2026-11-22 | 0 | 25 | 155 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-15 | 0 | 25 | 203 |
 | 2026-12-16 | 0 | 26 | 218 |
 | 2026-12-17 | 0 | 25 | 180 |
-| 2026-12-18 | 0 | 1 | 164 |
+| 2026-12-18 | 1 | 25 | 124 |
+| 2026-12-19 | 0 | 1 | 104 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We read the FEMA Press Releases national index through the html-index adapter in feed-only mode, with one listing fetch per poll and no article fetches. Each listed item carries FEMA's own full timestamp, and the index paginates at 10 entries per page. We read page 1 only, so more than ten releases between polls would not be seen. The per-disaster release pages are a separate channel that this entry does not cover. Over the 14-day window we recorded 14 items at 1.0 per day, compared with 24 items at 1.71 per day in the previous assessment. The most recent item is dated 2026-12-08, compared with 2026-12-04 previously, and no items were recorded on any displayed day from 2026-12-11 through 2026-12-17. Health reads quiet, as the item is 9 days old. Item text averaged 547 characters (median 501, range 277 to 849), compared with an average of 514 characters (median 499, range 226 to 984). Of 331 requests to www.fema.gov, all returned content, an error rate of 0.0 percent. The previous assessment recorded 13 of 328 requests returning no content, an error rate of 4.0 percent.
+We read the FEMA Press Releases national index through the html-index adapter in feed-only mode, with one listing fetch per poll and no article fetches. The source was activated on 2026-07-31. Each listed entry carries FEMA's own timestamp and body paragraph. The index paginates at 10 entries per page, and we read page 1 only; the per-disaster release pages are a separate channel that this entry does not cover. Over the 14-day window we recorded 14 items at 1.0 per day, with text from 308 to 849 characters (median 547, average 581) and the most recent dated 2026-12-18. Of 330 requests to www.fema.gov, none returned no content. The registry notes record no delivery incident and state that an hourly poll would miss releases published faster than ten per interval. Compared with the previous assessment of 2026-12-17, which recorded 14 items at 1.0 per day with the most recent dated 2026-12-08, the item count is unchanged, the most recent date has advanced to 2026-12-18, and health has moved from quiet to delivering. The previous assessment reported an average of 547 characters, and the current average is 581. It also recorded 13 of 328 requests with no content (4.0 percent), and the current window records none.
 
-_Model-written assessment of our own ingestion, generated 2026-12-17 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

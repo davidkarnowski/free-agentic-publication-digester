@@ -14,13 +14,13 @@ An automated, citation-bound, opinion-agnostic daily digest of official United S
 
 ## The last 7 days
 
+- [Daily Digest — 2026-12-18](2026-12-18.md) — On the floor, the House considered the President's veto message, dated December 16, on H.R. 185, the Epstein Files Transparency Act II, and Senate messages report that the House passed the bill on reconsideration by a two-thirds vote.
 - [Daily Digest — 2026-12-17](2026-12-17.md) — The digest records three roll call votes and carries 15 enrolled measures.
 - [Daily Digest — 2026-12-16](2026-12-16.md) — The House recorded several close votes.
 - [Daily Digest — 2026-12-15](2026-12-15.md) — The House agreed to H. Res. 1697, concurring in Senate amendments to H.R. 2290 with further amendments, by 358 to 6 (Roll No. 356).
 - [Daily Digest — 2026-12-14](2026-12-14.md) — The digest carries one recorded roll-call vote, one bill introduced in the House, and one bill received in the Senate.
 - [Daily Digest — 2026-12-13](2026-12-13.md) — This is a short review: few publications were observed for this digest day and none met the digest's summary rules, so there are no item summaries to draw on.
 - [Daily Digest — 2026-12-12](2026-12-12.md) — The Senate's recorded votes in the digest include an 85-14 vote to invoke cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520, concerning disability discrimination in organ transplants, and a 51-41 vote to invoke cloture on the nomination of James Cody Hiland to the Eighth Circuit.
-- [Daily Digest — 2026-12-11](2026-12-11.md) — On the House floor, a motion to adjourn was rejected 12–343.
 
 ## Earlier days
 

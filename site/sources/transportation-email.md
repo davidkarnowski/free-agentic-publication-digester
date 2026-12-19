@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-10, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T15:50:40Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
+This label has held since 2026-12-18T05:10:48Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -83,7 +83,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-10, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-19 | 0 |
 | 2026-11-20 | 0 |
 | 2026-11-21 | 0 |
 | 2026-11-22 | 0 |
@@ -125,11 +124,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-16 | 0 |
 | 2026-12-17 | 0 |
 | 2026-12-18 | 0 |
+| 2026-12-19 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Department of Transportation bulletins from usdot@info.dot.gov through the email adapter, which captures each raw message and verifies DKIM at ingest. The registry status is planned, and the subscription was confirmed on 2026-07-29. The registry notes that the modal-administration lists are subscribed under the same platform but not yet split into their own entries, and that a sibling departmental newsroom returned HTTP 403 to our identified client. Over the 14-day window we recorded 1 bulletin, dated 2026-12-02 and measuring 3,635 characters. The mailbox shows 1 message, with no errors and no refused messages, the last received 2026-12-02T15:38:04Z. Health reads delivering, and the measured delivery mode is recorded as email-full. The previous assessment, dated 2026-11-21, recorded 1 bulletin dated 2026-11-12 measuring 138 characters, with its delivery mode recorded as email-teaser and a quiet health reading. Since then the most recent date has moved to 2026-12-02, the bulletin length has risen from 138 to 3,635 characters, the recorded delivery mode has changed from email-teaser to email-full, and health has moved from quiet to delivering.
+We ingest Department of Transportation bulletins from usdot@info.dot.gov through the email adapter, which captures each raw message and verifies DKIM at ingest. The registry status is planned, and the subscription was confirmed on 2026-07-29. The delivery mode is recorded as email-full, meaning the bulletin carries the full item text. Over the 14-day window we recorded 2 bulletins at 0.14 per day, measuring 594 to 2,808 characters (median 1,701), with the most recent dated 2026-12-10. The mailbox holds 2 messages, with no errors, administrative messages, or refused messages; the last was received 2026-12-10T20:20:59Z. The registry notes that the modal-administration lists are subscribed under the same platform but not yet split into their own entries, and that a sibling departmental newsroom returned HTTP 403 to our identified client. Compared with the previous assessment of 2026-12-03, which recorded 1 bulletin dated 2026-12-02 measuring 3,635 characters with health reading delivering, the item count has risen from 1 to 2 and the most recent date has advanced to 2026-12-10. Health has moved from delivering to quiet, as the most recent bulletin is 9 days old.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

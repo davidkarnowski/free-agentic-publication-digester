@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-30 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-10, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-13T21:46:49Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
+This label has held since 2026-12-18T05:10:48Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,7 +71,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -80,15 +80,15 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Items ingested | 7 in 14 days (0.5 per day) · most recent 2026-12-10 |
 | Content length | 98 characters average, 103 median (shortest 57, longest 135) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.fdic.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fdic.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-18T05:00:24.731+00:00 UTC.
+last answered request 2026-12-19T05:00:25.717+00:00 UTC.
 
-Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-10, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.fdic.gov, all time (since 2026-09-28):** 2,036 request(s) · 2,035 answered · 1 returned no content
+- **Our requests to www.fdic.gov, all time (since 2026-09-28):** 2,060 request(s) · 2,059 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fdic.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-19 | 0 | 25 | 225 |
 | 2026-11-20 | 0 | 25 | 238 |
 | 2026-11-21 | 0 | 26 | 260 |
 | 2026-11-22 | 0 | 24 | 195 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-15 | 0 | 25 | 208 |
 | 2026-12-16 | 0 | 25 | 337 |
 | 2026-12-17 | 0 | 26 | 234 |
-| 2026-12-18 | 0 | 1 | 225 |
+| 2026-12-18 | 0 | 24 | 188 |
+| 2026-12-19 | 0 | 1 | 158 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Since activation on 2026-09-28, our html-index adapter has read the FDIC Press Releases listing at www.fdic.gov/news/press-releases on an hourly cycle. The only format we have ingested is HTML index entries, which carry the publisher's own dates. In the 14-day window we recorded ten items, a rate of 0.71 per day, measuring 57 to 135 characters (average 94), with the most recent dated 2026-12-10. Seven of those items fall on 2026-12-10, and none is dated in the five days since. Of 328 requests to www.fdic.gov, none returned no content. The adapter reads only the first page of the listing, and entries without a readable date are dropped rather than given an observation date. Registry notes record that a GovDelivery feed linked from the FDIC page was refused by its host's robots.txt on 2026-08-06 and not retried, and that a guessed feed path returned 404. The email source fdic-email covers the same releases through a separate channel. Compared with the 2026-11-14 assessment, which recorded three items at 0.21 per day with an average length of 104 characters and a most recent item dated 2026-11-13, the window count has risen from three to ten, the most recent item has advanced to 2026-12-10, and the average length has fallen to 94 characters.
+We ingest FDIC Press Releases from the press-release index at www.fdic.gov/news/press-releases through the html-index adapter in feed-only mode, on an hourly cycle since activation on 2026-09-28. The only format we have read is HTML index entries, which carry the publisher's own dates. Over the 14-day window we recorded 7 items at 0.5 per day, measuring 57 to 135 characters (median 103, average 98), with the most recent dated 2026-12-10; no items are recorded in the nine days since. Of 329 requests to www.fdic.gov, none returned no content. The adapter reads only the first page of the listing, and entries without a readable date are dropped rather than dated by observation. The registry notes record that a GovDelivery feed linked from the FDIC page was refused by its host's robots.txt on 2026-08-06 and not retried, and that a guessed feed path returned 404. The email source fdic-email covers the same releases through a separate channel. Compared with the previous assessment of 2026-12-15, which recorded 10 items at 0.71 per day with an average of 94 characters and the same most recent date of 2026-12-10, the item count has fallen from 10 to 7, the rate from 0.71 to 0.50 per day, and the average has risen to 98 characters. Health reads quiet, as the most recent item is 9 days old.
 
-_Model-written assessment of our own ingestion, generated 2026-12-15 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

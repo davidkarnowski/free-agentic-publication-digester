@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**degraded** — 6300 of 28684 request(s) to api.govinfo.gov returned no content (22.0%, at or above the 10% mark).
+**degraded** — 6494 of 28970 request(s) to api.govinfo.gov returned no content (22.4%, at or above the 10% mark).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,23 +71,23 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 3,051 request(s) (2,261 answered, 790 returned no content) · 793 item(s) ingested
+Last 24 hours: 2,852 request(s) (2,243 answered, 609 returned no content) · 833 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 8,956 in 14 days (639.71 per day) · most recent 2026-12-17 |
-| Content length | 11,206 characters average, 4,988 median (shortest 60, longest 270,733) |
-| Our requests to api.govinfo.gov | 28,684 request(s) · 22,384 answered · 8 declined (4xx) · 6,236 server declined (5xx) · 56 no response — 22.0% returned no content |
+| Items ingested | 8,700 in 14 days (621.43 per day) · most recent 2026-12-18 |
+| Content length | 11,250 characters average, 5,144 median (shortest 60, longest 427,646) |
+| Our requests to api.govinfo.gov | 28,970 request(s) · 22,476 answered · 8 declined (4xx) · 6,429 server declined (5xx) · 57 no response — 22.4% returned no content |
 
-last answered request 2026-12-18T05:00:21.644+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
+last answered request 2026-12-19T05:00:22.813+00:00 UTC; this host serves 5 registered sources, so these figures are host-wide.
 
-6300 of 28684 request(s) to api.govinfo.gov returned no content (22.0%, at or above the 10% mark).
+6494 of 28970 request(s) to api.govinfo.gov returned no content (22.4%, at or above the 10% mark).
 
 ### All time
 
-- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 295,402 request(s) · 228,527 answered · 66,875 returned no content
+- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 298,254 request(s) · 230,770 answered · 67,484 returned no content
 
 This host serves 5 registered sources, so these figures are host-wide.
 
@@ -99,36 +99,36 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.govinfo.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-19 | 892 | 3134 | 448 |
 | 2026-11-20 | 881 | 3581 | 428 |
-| 2026-11-21 | 767 | 2273 | 492 |
-| 2026-11-22 | 164 | 948 | 1496 |
+| 2026-11-21 | 771 | 2273 | 492 |
+| 2026-11-22 | 165 | 948 | 1496 |
 | 2026-11-23 | 32 | 522 | 379 |
-| 2026-11-24 | 988 | 2817 | 700 |
+| 2026-11-24 | 991 | 2817 | 700 |
 | 2026-11-25 | 1269 | 2993 | 652 |
-| 2026-11-26 | 691 | 2131 | 916 |
+| 2026-11-26 | 693 | 2131 | 916 |
 | 2026-11-27 | 12 | 419 | 458 |
 | 2026-11-28 | 63 | 432 | 1079 |
 | 2026-11-29 | 2 | 364 | 608 |
 | 2026-11-30 | 18 | 411 | 1683 |
-| 2026-12-01 | 1092 | 2449 | 905 |
+| 2026-12-01 | 1095 | 2449 | 905 |
 | 2026-12-02 | 975 | 2813 | 997 |
 | 2026-12-03 | 857 | 3083 | 856 |
-| 2026-12-04 | 1002 | 2256 | 562 |
-| 2026-12-05 | 1119 | 2565 | 663 |
+| 2026-12-04 | 1005 | 2256 | 562 |
+| 2026-12-05 | 1122 | 2565 | 663 |
 | 2026-12-06 | 54 | 492 | 4539 |
 | 2026-12-07 | 20 | 788 | 989 |
-| 2026-12-08 | 953 | 3139 | 403 |
-| 2026-12-09 | 1050 | 3018 | 496 |
-| 2026-12-10 | 1072 | 3277 | 541 |
+| 2026-12-08 | 955 | 3139 | 403 |
+| 2026-12-09 | 1053 | 3018 | 496 |
+| 2026-12-10 | 1081 | 3277 | 541 |
 | 2026-12-11 | 363 | 1453 | 549 |
-| 2026-12-12 | 1292 | 3587 | 555 |
+| 2026-12-12 | 1298 | 3587 | 555 |
 | 2026-12-13 | 100 | 625 | 434 |
-| 2026-12-14 | 97 | 1113 | 598 |
-| 2026-12-15 | 1065 | 3178 | 511 |
+| 2026-12-14 | 99 | 1113 | 598 |
+| 2026-12-15 | 1069 | 3178 | 511 |
 | 2026-12-16 | 978 | 2393 | 510 |
-| 2026-12-17 | 793 | 3051 | 434 |
-| 2026-12-18 | 0 | 5 | 2258 |
+| 2026-12-17 | 797 | 3051 | 434 |
+| 2026-12-18 | 833 | 2852 | 697 |
+| 2026-12-19 | 0 | 5 | 210 |
 
 ## Our ingestion assessment
 

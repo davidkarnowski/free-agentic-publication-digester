@@ -6,7 +6,7 @@
 
 # FDIC Press Releases (email)
 
-active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Federal Deposit Insurance Corporation
+active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Federal Deposit Insurance Corporation
 
 Official site: https://www.fdic.gov/news/press-releases · All sources: [sources.md](../sources.md)
 
@@ -52,9 +52,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
+**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-18, delivered by email.
 
-This label has held since 2026-10-26T16:09:20Z (UTC) and was last re-checked 2026-12-18T04:47:11Z (UTC).
+This label has held since 2026-12-18T15:32:03Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -64,20 +64,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-10 |
-| Content length | 1,462 characters average, 1,462 median (shortest 534, longest 2,169) |
+| Items ingested | 6 in 14 days (0.43 per day) · most recent 2026-12-18 |
+| Content length | 1,376 characters average, 1,339 median (shortest 534, longest 2,169) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 5 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-10 |
+| Mailbox | 6 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-18 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-10, 8 days ago (quiet past 7 days).
+6 item(s) in the last 14 days; most recent 2026-12-18, delivered by email.
 
 ### All time
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-19 | 0 |
 | 2026-11-20 | 0 |
 | 2026-11-21 | 0 |
 | 2026-11-22 | 0 |
@@ -118,12 +117,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-15 | 0 |
 | 2026-12-16 | 0 |
 | 2026-12-17 | 0 |
-| 2026-12-18 | 0 |
+| 2026-12-18 | 1 |
+| 2026-12-19 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest FDIC Press Releases through the email adapter from subscriptions@subscriptions.fdic.gov, confirmed 2026-07-29. Bulletins arrive as full-text messages to the project mailbox, each DKIM-verified with the key archived. The mailbox shows 9 bulletins and 9 messages, with no administrative messages, errors, or refused deliveries. In the 14-day window we recorded 9 items, a rate of 0.64 per day, sized from 608 to 3,476 characters (median 1,922, average 1,703). Two bulletins arrived in the 08:00 hour and two more in the 10:00 hour on 2026-11-24, and two arrived in the 16:00 hour on 2026-11-25. The most recent item is dated 2026-11-25, and health reads delivering. The collector reports zero consecutive errors, with its last cycle at 2026-11-26T04:46:25Z. The registry notes record that same-URL copies from this channel and from fdic-news merge as corroboration. No incident is recorded. Compared with the previous assessment of 2026-10-27, the item count in the window rose from 1 to 9, the most recent delivery moved from 2026-10-26 to 2026-11-25, and the average extracted size fell from 3,360 to 1,703 characters.
+We ingest FDIC Press Releases through the email adapter from subscriptions@subscriptions.fdic.gov, confirmed on 2026-07-29. Bulletins arrive as full-text messages to the project mailbox, and each is DKIM-verified with the key archived. Over the 14-day window we recorded 6 items at 0.43 per day, sized from 534 to 2,169 characters (median 1,339, average 1,376), with the most recent delivered on 2026-12-18. The mailbox shows 6 bulletins and 6 messages, with no administrative messages, errors, or refused deliveries. The registry notes record that same-URL copies from this channel and from fdic-news merge as corroboration, and that the bulletin stream is the subscription's own measure of coverage. Compared with the previous assessment of 2026-11-26, which recorded 9 items at 0.64 per day with the most recent dated 2026-11-25 and an average of 1,703 characters, the item count has fallen from 9 to 6, the rate from 0.64 to 0.43 per day, and the most recent date has advanced to 2026-12-18. The average has fallen to 1,376 characters. Health reads delivering in both assessments.
 
-_Model-written assessment of our own ingestion, generated 2026-11-26 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
