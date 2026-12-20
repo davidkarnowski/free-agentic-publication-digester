@@ -179,10 +179,10 @@
   <rect class="ref" x="726.51" y="230.80" width="3.79" height="109.20"/>
   <rect class="ref" x="731.51" y="272.80" width="3.79" height="67.20"/>
   <line class="base" x1="52" x2="736" y1="340" y2="340"/>
-  <text class="lab" x="279.2" y="184.6">About one feed check an hour, every day: 25 to 29 requests a day</text>
+  <text class="lab" x="209.3" y="184.6">About one feed check an hour, every day: 25 to 29 requests a day</text>
   <text class="ax" x="105.4" y="150.8">Aug. 15: 46, the most in one day</text>
   <path class="lead" d="M613.7,193.0 L613.7,167.8"/>
-  <text class="ax" x="613.7" y="163.6" text-anchor="middle">Nov. 26: two 503s, each retried in place</text>
+  <text class="ax" x="619.7" y="163.6" text-anchor="end">Nov. 26: two 503s, each retried in place</text>
   <path class="lead" d="M713.5,214.0 L713.5,96.0 L707.5,96.0"/>
   <text class="labb" x="703.5" y="100.0" text-anchor="end">Dec. 15 and 17: asked to slow down (429)</text>
   <path class="lead" d="M728.5,226.6 L728.5,118.0 L722.5,118.0"/>
@@ -193,5 +193,5 @@
   <text class="ax" x="420.8" y="376">Asked to slow down (429)</text>
   <rect class="ref" x="615.6" y="367" width="10" height="10" rx="2"/>
   <text class="ax" x="630.6" y="376">Refused (403)</text>
-  <text class="s" x="52" y="404">Source: FAPD production fetch log, every request to www.nih.gov, 2026-08-06 to 2026-12-20 (polling stopped Dec. 20, 14:16 UTC).</text>
+  <text class="s" x="52" y="404">Source: FAPD request log, every request to www.nih.gov, Aug. 6 to Dec. 20, 2026 (UTC days).</text>
 </svg>

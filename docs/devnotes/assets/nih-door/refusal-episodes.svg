@@ -21,7 +21,7 @@
     .soft { fill: var(--soft); }
   </style>
   <rect class="bg" x="0" y="0" width="760" height="350" rx="12"/>
-<text class="t" x="16" y="32">When federal sites stopped answering FAPD</text><text class="s" x="16" y="52">Each refusal arrived without notice and ended (or has not) without notice. FAPD changed nothing on its side.</text>
+<text class="t" x="16" y="32">When federal sites stopped answering FAPD</text><text class="s" x="16" y="52">Each refusal began without notice and ended (or has not) without notice. FAPD changed nothing.</text>
   <line class="grid" x1="210.0" x2="210.0" y1="76" y2="286"/>
   <text class="ax" x="213.0" y="72">Oct. 1</text>
   <line class="grid" x1="411.3" x2="411.3" y1="76" y2="286"/>

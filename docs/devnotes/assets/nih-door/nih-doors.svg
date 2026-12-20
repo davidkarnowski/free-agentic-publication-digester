@@ -56,5 +56,5 @@
   <text class="labb" x="28" y="412">Grants notices</text>
   <text class="ax" x="28" y="428">grants.nih.gov</text>
   <text class="lab" x="736" y="420" text-anchor="end">publishing on Dec. 18 (not a FAPD source)</text>
-  <text class="s" x="16" y="456">Sources: FAPD fetch log and mailbox log; us-fed-gov-uptime issue #68; Caraway Labs PR #757; NIH grants notices.</text>
+  <text class="s" x="16" y="456">Sources: FAPD logs; us-fed-gov-uptime issue #68; Caraway Labs PR #757; NIH grants notices.</text>
 </svg>
