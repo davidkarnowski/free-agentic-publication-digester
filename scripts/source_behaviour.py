@@ -44,7 +44,9 @@ def main(argv=None):
         refusals = {}
         for url, status in con.execute(
                 "SELECT url, status FROM fetch_log WHERE status IN (429, 401, 403, 451)"
-                " AND ts_utc >= datetime('now', ?)", (since,)):
+                # fetch_log stamps are ISO with a "T"; datetime() writes a
+                # space, which sorts before "T" and would count the whole day.
+                " AND ts_utc >= strftime('%Y-%m-%dT%H:%M:%S', 'now', ?)", (since,)):
             parts = urlsplit(url)
             if parts.path == "/robots.txt":
                 continue  # a few hosts answer robots.txt 403 every day (routine)

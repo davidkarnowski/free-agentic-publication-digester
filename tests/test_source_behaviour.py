@@ -360,3 +360,27 @@ def test_one_refused_source_does_not_mark_its_host_siblings_degraded(tmp_path):
     stats = worker.run_cycle()
     assert "degraded" not in stats and stats["refusals"] == ["test-news refused (HTTP 403)"]
     assert host_row(path)["consecutive_errors"] == 0
+
+
+def test_the_health_script_window_does_not_count_the_whole_day(tmp_path):
+    """Regression (2026-12-20): `datetime('now', ...)` writes a space where
+    fetch_log stamps have a "T", so every row of the current day compared
+    as inside a 3-hour window."""
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "source_behaviour", config.PROJECT_ROOT / "scripts" / "source_behaviour.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    client = agency(tmp_path, Routes({}))
+    old = (dt.datetime.now(dt.UTC) - dt.timedelta(hours=5)).isoformat(timespec="milliseconds")
+    client._db.execute("INSERT INTO fetch_log (ts_utc, url, status, bytes, attempt, client)"
+                       " VALUES (?, ?, 403, 0, 1, 'agency')", (old, FEED))
+    client._db.commit()
+    original = config.FETCH_LOG_DB
+    config.FETCH_LOG_DB = tmp_path / "fetch_log.db"
+    try:
+        assert mod.main(["--hours", "3"]) == 0
+        assert mod.main(["--hours", "6"]) == 1
+    finally:
+        config.FETCH_LOG_DB = original
