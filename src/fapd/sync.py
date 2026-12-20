@@ -25,6 +25,7 @@ from .client import (
     BudgetExceededError,
     RateLimitFloorError,
     RetryLaterError,
+    SlowDownError,
     redact_secrets,
 )
 
@@ -376,8 +377,10 @@ def _download_pending(client, conn, collection, stats, max_downloads):
                 "%s: not ready (try %d) — set aside for %.0fs, the queue continues",
                 item.package_id, item.tries, exc.retry_after)
             return "not_ready"
-        except (BudgetExceededError, RateLimitFloorError):
-            # Budget/rate-floor: stop the whole run, leave the queue pending.
+        except (BudgetExceededError, RateLimitFloorError, SlowDownError):
+            # Budget/rate-floor, or the publisher asked us to slow down
+            # (GUIDE §4, amended 2026-12-20): stop the whole run, leave the
+            # queue pending, and charge no package for our pause.
             conn.rollback()
             logger.error(
                 "%s: run aborted by client halt after %d download(s); queue preserved",

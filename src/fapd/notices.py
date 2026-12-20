@@ -1,4 +1,5 @@
-"""Operator notices: one small JSON file per end-of-day event.
+"""Operator notices: one small JSON file per end-of-day event, and per
+change in a source's behaviour (GUIDE §4, amended 2026-12-20).
 
 GUIDE §2's no-silent-omission rule, applied to operations: a day that does
 not publish should not wait for someone to read a log. This module decides
@@ -50,6 +51,13 @@ EVENTS = {
     "eod.push_failed": "warn",
     "eod.push_halted": "alert",
     "eod.published": "ok",
+    # A source's own signals are its policy (GUIDE §4, amended 2026-12-20):
+    # each change reaches the operator once, when it happens.
+    "source.slowdown": "alert",
+    "source.refused": "alert",
+    "source.held": "alert",
+    "source.robots_changed": "warn",
+    "source.recovered": "ok",
 }
 MAX_BYTES = 4096
 MAX_FACTS = 8
@@ -184,3 +192,66 @@ def published(day, *, pushed, failed_attempts=0, failed_pushes=0):
     facts = {"Repository": "pushed" if pushed else "push not configured"}
     detail = "Finalized and published." + (" Evidence is in the repository." if pushed else "")
     return _event("eod.published", day, subject, detail, facts, link=_site_link(day))
+
+
+# ---------------------------------------------------------------------------
+# Source behaviour (GUIDE §4, amended 2026-12-20). The client decides when a
+# change happened and calls one of these once per change; the wording lives
+# here. NIH asked us to slow down twice and then refused us, and the first
+# anyone heard of it was an error rate two days later: these close that gap.
+# ---------------------------------------------------------------------------
+
+def _today():
+    """The publication day now (GUIDE §3: days are on the publication clock)."""
+    return datetime.now(UTC).astimezone(config.PUBLICATION_TZ).date().isoformat()
+
+
+def source_slowdown(host, status, retry_after, not_before, interval_factor):
+    """A host asked us to slow down for the first time since it was last
+    normal (a 429, or an agency host's 503 with Retry-After)."""
+    asked = f"Retry-After {int(retry_after)} s" if retry_after else "no Retry-After"
+    return _event(
+        "source.slowdown", _today(), f"{host} asked us to slow down (HTTP {status})",
+        "FAPD did not retry. It stopped asking this host for the rest of the cycle and"
+        f" slowed its polling to {interval_factor}x the normal interval. Each further"
+        " request to slow down doubles it again, up to 24 hours.",
+        {"Host": host, "HTTP status": status, "Server asked": asked,
+         "Next request no sooner than": not_before})
+
+
+def source_refused(source_id, host, status):
+    """A source's feed or index URL refused us (401/403/451) where it had
+    not been refusing."""
+    return _event(
+        "source.refused", _today(), f"{source_id}: refused with HTTP {status}",
+        "The source's feed or index answered with a refusal. Nothing tries another path."
+        " A second refusal in a row holds the source to one poll a day until you rule"
+        " on it.",
+        {"Source": source_id, "Host": host, "HTTP status": status})
+
+
+def source_held(source_id, host, status, refusals):
+    """A source refused twice in a row and is now held."""
+    return _event(
+        "source.held", _today(), f"{source_id}: held after {refusals} refusals in a row",
+        "The source is now polled at most once a day, never by another path, client or"
+        " identity, until you rule on it: mark it unavailable, or let a fresh normal"
+        " answer return it.",
+        {"Source": source_id, "Host": host, "Last HTTP status": status,
+         "Refusals in a row": refusals})
+
+
+def source_robots_changed(host, was, now):
+    """A host's robots.txt answer or directives changed."""
+    return _event(
+        "source.robots_changed", _today(), f"{host}: robots.txt changed",
+        "The host's robots.txt answers differently than at the last check. FAPD follows"
+        " the new file from now on; check whether the change concerns us.",
+        {"Host": host, "Was": was, "Now": now})
+
+
+def source_recovered(subject_name, what):
+    """A slowed host or a refusing/held source is back to normal."""
+    return _event(
+        "source.recovered", _today(), f"{subject_name}: back to normal",
+        what, {"Host or source": subject_name})

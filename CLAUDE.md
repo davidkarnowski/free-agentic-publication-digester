@@ -369,6 +369,20 @@ deploy/dev/scripts/dev-up.sh                  # local prod-image render at local
   a forgeable From header must not put unverified content in the digest.
   `dkim_aligned` is the single gate for both folders; never add an
   ingestion path that stores a message without passing it.
+- **A request to slow down is never retried in place, and it binds the
+  whole host** (GUIDE §4, amended 2026-12-20). A 429 from any host, and an
+  agency host's 503 with `Retry-After`, raises `SlowDownError` at once;
+  the client records `host_pace` in the fetch log and refuses every later
+  request to that host before `not_before`, from any process. The host's
+  interval doubles per signal (cap a day) and steps back one halving per
+  three clean polls. Two refusals (401/403/451) in a row hold a source to
+  one try a day (`source_access`) until a normal answer or the operator's
+  ruling. Each change is a `source_events` row and an operator notice, and
+  a slowed or refusing host records `ok=False` in `collector_state`.
+  NIH's December 2026 feed is why: two 429s answered with four quick
+  retries, then 403 on every poll, and a host row that read 0 errors. Do
+  not make `SlowDownError` a `requests` exception, and do not restore the
+  in-place ladder for 429.
 - **`IMAP_FILE_TO` is set on the production host and nowhere else.**
   Filing moves handled mail out of INBOX, and the poll reads INBOX only,
   so a second host filing mail (a laptop run, the dev stack) would hide

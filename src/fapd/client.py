@@ -24,6 +24,15 @@ logged), parsed with protego (RFC 9309), 4xx treated as allow and 5xx as
 temporary disallow; crawl-delay is honored when longer than our own
 pacing. No WAF evasion of any kind.
 
+A request to slow down is obeyed at once, by the whole host (GUIDE §4,
+amended 2026-12-20). A 429 from any host, or a 503 with Retry-After from
+an agency host, is never retried in place: it raises `SlowDownError`, and
+the client records a hold for the host in its own database (`host_pace`),
+which every later request to that host checks first, from any process.
+A source whose feed refuses us twice in a row is held to one try a day
+(`source_access`), and every change is written to `source_events` and
+sent to the operator as a notice, once per change.
+
 `ProbeClient` is AgencyClient under the 'probe' fetch-log label, so
 source statistics can tell probe traffic from real collection; its spend
 is still agency-class spend (same budget, counted across both labels).
@@ -40,7 +49,7 @@ from urllib.parse import urlencode, urlsplit
 import requests
 from protego import Protego
 
-from . import config
+from . import config, notices
 
 logger = logging.getLogger("fapd.client")
 
@@ -102,6 +111,38 @@ CREATE TABLE IF NOT EXISTS robots_cache (
 );
 
 CREATE INDEX IF NOT EXISTS idx_fetch_log_ts ON fetch_log (ts_utc);
+
+-- Source behaviour (GUIDE §4, amended 2026-12-20). The client keeps its own
+-- record of who asked it to slow down or refused it, so every process that
+-- reaches a host obeys the same hold, the finalizer and probes included.
+CREATE TABLE IF NOT EXISTS host_pace (
+    host           TEXT PRIMARY KEY,
+    factor         INTEGER NOT NULL DEFAULT 1,  -- polling-interval multiplier; 1 = normal
+    not_before     TEXT,                        -- UTC: no request to the host before this
+    clean_polls    INTEGER NOT NULL DEFAULT 0,  -- clean polls in a row since the last signal
+    last_status    INTEGER,
+    last_signal_at TEXT,
+    since          TEXT                         -- when this slow-down began
+);
+CREATE TABLE IF NOT EXISTS source_access (
+    source_id       TEXT PRIMARY KEY,
+    host            TEXT,
+    last_status     INTEGER,                    -- NULL: no answer (network failure)
+    last_ok_at      TEXT,
+    last_try_at     TEXT,
+    refusals_in_row INTEGER NOT NULL DEFAULT 0,
+    held_since      TEXT                        -- set: polled at most once a day
+);
+CREATE TABLE IF NOT EXISTS source_events (
+    id        INTEGER PRIMARY KEY,
+    ts_utc    TEXT NOT NULL,
+    kind      TEXT NOT NULL,  -- slowdown | refused | held | robots_changed | recovered
+    host      TEXT,
+    source_id TEXT,
+    status    INTEGER,
+    detail    TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_source_events_ts ON source_events (ts_utc);
 """
 
 
@@ -133,11 +174,62 @@ class RetryLaterError(RuntimeError):
         self.status = status
 
 
+class SlowDownError(RuntimeError):
+    """A host asked us to slow down (GUIDE §4, amended 2026-12-20): a 429
+    from any host, or a 503 with Retry-After from a client that treats it
+    the same way. Nothing was retried, and the rest of the cycle must not
+    ask that host again: the client refuses to, from its own record.
+
+    `requested` is False when no request was made at all because the host
+    is still inside an earlier slow-down. `not_before` is the UTC time
+    before which nothing goes to the host. Not an HTTP error on purpose: a
+    caller that catches `requests.RequestException` per item must not
+    swallow it and move on to the next item on the same host."""
+
+    def __init__(self, message, host, *, status=None, retry_after=None,
+                 not_before=None, requested=True):
+        super().__init__(message)
+        self.host = host
+        self.status = status
+        self.retry_after = retry_after
+        self.not_before = not_before
+        self.requested = requested
+
+
+def _utc_stamp(when=None):
+    return (when or dt.datetime.now(dt.UTC)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def read_host_pace(host, db_path=None):
+    """The host's pace record without building a client: `factor` (1 =
+    normal) and `not_before` (UTC stamp or None). Read by the collector to
+    size a host worker's wait. A database without the table yet reads as
+    normal."""
+    try:
+        con = sqlite3.connect(db_path or config.FETCH_LOG_DB)
+        try:
+            con.execute("PRAGMA busy_timeout = 30000")
+            row = con.execute(
+                "SELECT factor, not_before FROM host_pace WHERE host = ?",
+                (host.lower(),)).fetchone()
+        finally:
+            con.close()
+    except sqlite3.Error:
+        return {"factor": 1, "not_before": None}
+    if not row:
+        return {"factor": 1, "not_before": None}
+    return {"factor": max(1, int(row[0] or 1)), "not_before": row[1]}
+
+
 class HttpClient:
     """Shared pacing/budget/logging base. Subclasses set CLIENT_NAME and
     may override _daily_budget, _redacted_params, and _post_response."""
 
     CLIENT_NAME = "http"
+    #: An agency host's 503 with Retry-After is a request to come back later
+    #: and is treated like a 429 (operator, 2026-12-20). govinfo's is the
+    #: not-ready file signal and keeps its set-aside rule (2026-10-03).
+    SLOWDOWN_ON_503_RETRY_AFTER = False
 
     def __init__(self, db_path=None, session=None, sleep=time.sleep,
                  monotonic=time.monotonic, reserve_exempt=False):
@@ -266,6 +358,8 @@ class HttpClient:
             raise RateLimitFloorError(self._halt_reason)
         qp = dict(params or {})
         shown_url = self._redacted_url(url, qp)
+        host = urlsplit(url).netloc.lower()
+        self._check_host_pace(host)
         req_headers = {"User-Agent": config.USER_AGENT}
         if headers:
             req_headers.update(headers)
@@ -312,6 +406,9 @@ class HttpClient:
                 self.CLIENT_NAME, self.requests_today(), self._daily_budget(),
             )
 
+            if self._is_slowdown(resp):
+                # Never retried in place (GUIDE §4, amended 2026-12-20).
+                raise self._slowed_down(host, resp, shown_url)
             if resp.status_code == 429 or resp.status_code >= 500:
                 delay = self._retry_delay(resp, attempt)
                 source = "Retry-After" if "Retry-After" in resp.headers else "backoff"
@@ -450,7 +547,10 @@ class HttpClient:
     def _backoff(attempt):
         return config.BACKOFF_BASE_SECONDS * (2 ** (attempt - 1))
 
-    def _retry_delay(self, resp, attempt):
+    @staticmethod
+    def _retry_after_seconds(resp):
+        """The wait a Retry-After header asks for, in seconds, or None when
+        the answer names none (or none we can read)."""
         retry_after = (resp.headers.get("Retry-After") or "").strip()
         if retry_after.isdigit():
             return float(retry_after)
@@ -462,7 +562,183 @@ class HttpClient:
                     return delta
             except (TypeError, ValueError):
                 pass
-        return self._backoff(attempt)
+        return None
+
+    def _retry_delay(self, resp, attempt):
+        asked = self._retry_after_seconds(resp)
+        return asked if asked is not None else self._backoff(attempt)
+
+    # -- source behaviour (GUIDE §4, amended 2026-12-20) ----------------------
+
+    def _pace_interval_min(self):
+        """The polling interval a slow-down multiplies, in minutes."""
+        return config.AGENCY_POLL_INTERVAL_MIN
+
+    def _is_slowdown(self, resp):
+        if resp.status_code == 429:
+            return True
+        return (resp.status_code == 503 and self.SLOWDOWN_ON_503_RETRY_AFTER
+                and "Retry-After" in resp.headers)
+
+    def _check_host_pace(self, host):
+        """Refuse, without a request, to ask a host that is still inside a
+        slow-down it asked for."""
+        row = self._db.execute(
+            "SELECT not_before FROM host_pace WHERE host = ?", (host,)).fetchone()
+        if row and row[0] and row[0] > _utc_stamp():
+            raise SlowDownError(
+                f"{host} asked us to slow down; nothing goes to it before {row[0]}",
+                host, not_before=row[0], requested=False)
+
+    def _slowed_down(self, host, resp, shown_url):
+        """Record the host's request to slow down and return the error to
+        raise. The interval doubles per signal up to the daily cap, and
+        nothing goes to the host before any Retry-After has passed."""
+        status = resp.status_code
+        retry_after = self._retry_after_seconds(resp)
+        now = dt.datetime.now(dt.UTC)
+        row = self._db.execute(
+            "SELECT factor FROM host_pace WHERE host = ?", (host,)).fetchone()
+        previous = max(1, int(row[0])) if row and row[0] else 1
+        interval_min = self._pace_interval_min()
+        cap = max(2, int(config.SLOWDOWN_MAX_INTERVAL_HOURS * 60 // interval_min))
+        factor = min(cap, max(2, previous * 2))
+        wait_s = max(retry_after or 0.0, interval_min * 60.0 * factor)
+        not_before = _utc_stamp(now + dt.timedelta(seconds=wait_s))
+        self._db.execute(
+            "INSERT INTO host_pace (host, factor, not_before, clean_polls,"
+            " last_status, last_signal_at, since) VALUES (?, ?, ?, 0, ?, ?, ?)"
+            " ON CONFLICT (host) DO UPDATE SET factor = excluded.factor,"
+            " not_before = excluded.not_before, clean_polls = 0,"
+            " last_status = excluded.last_status,"
+            " last_signal_at = excluded.last_signal_at,"
+            " since = COALESCE(host_pace.since, excluded.since)",
+            (host, factor, not_before, status, _utc_stamp(now), _utc_stamp(now)))
+        self._db.commit()
+        asked = f"Retry-After {retry_after:.0f}s" if retry_after is not None else "no Retry-After"
+        self._record_event("slowdown", host=host, status=status,
+                           detail=f"{asked}; interval x{factor}; nothing before {not_before}")
+        logger.warning(
+            "GET %s: HTTP %d — the host asked us to slow down (%s). Not retried;"
+            " nothing more to %s this cycle, interval now x%d, next request no"
+            " sooner than %s", shown_url, status, asked, host, factor, not_before)
+        if previous == 1:
+            notices.source_slowdown(host, status, retry_after, not_before, factor)
+        return SlowDownError(
+            f"HTTP {status} from {shown_url}: the host asked us to slow down",
+            host, status=status, retry_after=retry_after, not_before=not_before)
+
+    def host_pace(self, host):
+        """The host's pace record: factor (1 = normal), not_before, clean_polls."""
+        row = self._db.execute(
+            "SELECT factor, not_before, clean_polls FROM host_pace WHERE host = ?",
+            (host.lower(),)).fetchone()
+        if not row:
+            return {"factor": 1, "not_before": None, "clean_polls": 0}
+        return {"factor": max(1, int(row[0] or 1)), "not_before": row[1],
+                "clean_polls": int(row[2] or 0)}
+
+    def record_clean_poll(self, host):
+        """A poll of a slowed host went through without a new request to slow
+        down. Every SLOWDOWN_CLEAN_POLLS in a row halve the interval factor;
+        back at 1 the host is normal again, and the operator is told."""
+        host = host.lower()
+        pace = self.host_pace(host)
+        if pace["factor"] <= 1:
+            return
+        clean = pace["clean_polls"] + 1
+        factor = pace["factor"]
+        if clean >= config.SLOWDOWN_CLEAN_POLLS:
+            factor, clean = factor // 2, 0
+        if factor <= 1:
+            self._db.execute(
+                "UPDATE host_pace SET factor = 1, not_before = NULL, clean_polls = 0,"
+                " since = NULL WHERE host = ?", (host,))
+            self._db.commit()
+            self._record_event("recovered", host=host,
+                               detail="back to the normal polling interval")
+            notices.source_recovered(
+                host, "The host answered normally for several polls in a row after"
+                " asking us to slow down. FAPD is back to its normal polling interval.")
+            return
+        self._db.execute(
+            "UPDATE host_pace SET factor = ?, clean_polls = ? WHERE host = ?",
+            (factor, clean, host))
+        self._db.commit()
+
+    def source_due(self, source_id):
+        """(due, held_since). A held source is due once its daily re-check
+        has come round; every other source is always due."""
+        row = self._db.execute(
+            "SELECT held_since, last_try_at FROM source_access WHERE source_id = ?",
+            (source_id,)).fetchone()
+        if not row or not row[0]:
+            return True, None
+        recheck = dt.timedelta(hours=config.SOURCE_HOLD_RECHECK_HOURS)
+        last = row[1]
+        due = (not last
+               or _utc_stamp(dt.datetime.now(dt.UTC) - recheck) >= last)
+        return due, row[0]
+
+    def record_source_answer(self, source_id, host, status):
+        """What a source's feed or index URL answered (None: no answer).
+        Two refusals in a row hold the source; a normal answer releases it.
+        Each change is an event and a notice, once."""
+        host = (host or "").lower()
+        now = _utc_stamp()
+        row = self._db.execute(
+            "SELECT refusals_in_row, held_since FROM source_access WHERE source_id = ?",
+            (source_id,)).fetchone()
+        refusals, held = (int(row[0] or 0), row[1]) if row else (0, None)
+        ok = status is not None and (200 <= status < 300 or status == 304)
+        if ok:
+            self._db.execute(
+                "INSERT INTO source_access (source_id, host, last_status, last_ok_at,"
+                " last_try_at, refusals_in_row, held_since) VALUES (?, ?, ?, ?, ?, 0, NULL)"
+                " ON CONFLICT (source_id) DO UPDATE SET host = excluded.host,"
+                " last_status = excluded.last_status, last_ok_at = excluded.last_ok_at,"
+                " last_try_at = excluded.last_try_at, refusals_in_row = 0, held_since = NULL",
+                (source_id, host, status, now, now))
+            self._db.commit()
+            if refusals or held:
+                self._record_event("recovered", host=host, source_id=source_id,
+                                   status=status, detail="answered normally again")
+                notices.source_recovered(
+                    source_id, "The source answered normally again after refusing us."
+                    + (" Its hold is lifted." if held else ""))
+            return
+        if status in config.REFUSAL_STATUSES:
+            refusals += 1
+            newly_held = refusals >= config.SOURCE_HOLD_AFTER_REFUSALS and not held
+            if newly_held:
+                held = now
+        self._db.execute(
+            "INSERT INTO source_access (source_id, host, last_status, last_try_at,"
+            " refusals_in_row, held_since) VALUES (?, ?, ?, ?, ?, ?)"
+            " ON CONFLICT (source_id) DO UPDATE SET host = excluded.host,"
+            " last_status = excluded.last_status, last_try_at = excluded.last_try_at,"
+            " refusals_in_row = excluded.refusals_in_row, held_since = excluded.held_since",
+            (source_id, host, status, now, refusals, held))
+        self._db.commit()
+        if status not in config.REFUSAL_STATUSES:
+            return
+        if refusals == 1:
+            self._record_event("refused", host=host, source_id=source_id, status=status,
+                               detail="feed or index refused us")
+            notices.source_refused(source_id, host, status)
+        if newly_held:
+            self._record_event("held", host=host, source_id=source_id, status=status,
+                               detail=f"{refusals} refusals in a row; one try a day")
+            logger.warning("%s: held after %d refusals in a row (HTTP %s) — one try a"
+                           " day until the operator rules", source_id, refusals, status)
+            notices.source_held(source_id, host, status, refusals)
+
+    def _record_event(self, kind, *, host=None, source_id=None, status=None, detail=None):
+        self._db.execute(
+            "INSERT INTO source_events (ts_utc, kind, host, source_id, status, detail)"
+            " VALUES (?, ?, ?, ?, ?, ?)",
+            (_utc_stamp(), kind, host, source_id, status, detail))
+        self._db.commit()
 
     def _redacted_url(self, url, params):
         shown = self._redacted_params(params)
@@ -514,6 +790,9 @@ class GovinfoClient(HttpClient):
     def _hourly_ceiling(self):
         return config.MAX_GOVINFO_REQUESTS_PER_HOUR
 
+    def _pace_interval_min(self):
+        return config.GOVINFO_POLL_INTERVAL_MIN
+
     def _post_response(self, resp):
         remaining = (resp.headers.get("X-RateLimit-Remaining") or "").strip()
         if remaining.isdigit() and int(remaining) < config.MIN_SERVER_REMAINING:
@@ -531,6 +810,7 @@ class AgencyClient(HttpClient):
 
     CLIENT_NAME = "agency"
     ROBOTS_TTL_SECONDS = 24 * 3600
+    SLOWDOWN_ON_503_RETRY_AFTER = True  # operator, 2026-12-20
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -604,12 +884,16 @@ class AgencyClient(HttpClient):
         else:
             parser = self._robots_from_db(host)
             if parser is _MISS:
+                previous = self._db.execute(
+                    "SELECT body FROM robots_cache WHERE host = ?", (host,)).fetchone()
                 parser, body = self._fetch_robots(host)
                 # A temporary disallow (5xx/network) is deliberately not
                 # persisted: it is a statement about this moment, not about
                 # the host, and outliving the outage would be wrong.
                 if parser is not False:
                     self._store_robots(host, body)
+                    if previous is not None:
+                        self._compare_robots(host, previous[0], body)
             self._robots[host] = (parser, self._monotonic())
         if parser is None:  # no robots.txt / 4xx: allow (RFC 9309)
             return True, None
@@ -618,6 +902,46 @@ class AgencyClient(HttpClient):
         allowed = parser.can_fetch(url, config.USER_AGENT)
         delay = parser.crawl_delay(config.USER_AGENT)
         return allowed, float(delay) if delay else None
+
+    @staticmethod
+    def _robots_summary(body):
+        """(signature, description) of a robots.txt answer: the directives
+        that bind a crawler, comments and blank lines ignored, so a file that
+        only re-stamps a comment is not a change."""
+        if body is None:
+            return ("absent",), "no robots.txt (a 4xx answer, or empty): everything allowed"
+        rules = []
+        for raw in body.splitlines():
+            line = raw.split("#", 1)[0].strip()
+            if ":" not in line:
+                continue
+            key, _, value = line.partition(":")
+            key = key.strip().lower()
+            if key in ("user-agent", "allow", "disallow", "crawl-delay",
+                       "request-rate", "visit-time"):
+                rules.append(f"{key}:{value.strip()}")
+        try:
+            delay = Protego.parse(body).crawl_delay(config.USER_AGENT)
+        except Exception:  # noqa: BLE001 — a summary must never raise
+            delay = None
+        desc = f"a robots.txt with {len(rules)} rule line(s)"
+        if delay:
+            desc += f", crawl-delay {float(delay):.0f}s for us"
+        return tuple(rules), desc
+
+    def _compare_robots(self, host, previous_body, body):
+        """Report a robots.txt whose answer or directives changed since the
+        last check (GUIDE §4, amended 2026-12-20). Best-effort."""
+        try:
+            was_sig, was = self._robots_summary(previous_body)
+            now_sig, now = self._robots_summary(body)
+            if was_sig == now_sig:
+                return
+            self._record_event("robots_changed", host=host, detail=f"was: {was}; now: {now}")
+            logger.warning("%s robots.txt changed — was: %s; now: %s", host, was, now)
+            notices.source_robots_changed(host, was, now)
+        except Exception as exc:  # noqa: BLE001 — reporting must not stop a poll
+            logger.warning("%s: robots.txt comparison failed: %r", host, exc)
 
     def _fetch_robots(self, host):
         """(verdict, body). body is the text to cache, or None when the

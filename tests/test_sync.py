@@ -1101,3 +1101,20 @@ def test_rotation_never_asks_more_than_the_ladder_it_replaced():
     # ordinary run of bad luck cannot reach it (0.26 ** 10 is one in a
     # million at the measured second-chance success rate).
     assert 5 <= config.SOURCE_UNAVAILABLE_STREAK <= 20
+
+
+def test_a_request_to_slow_down_stops_the_pass_and_charges_no_package(conn, raw_dir):
+    """GUIDE §4, amended 2026-12-20: a 429 ends the whole govinfo pass. The
+    packages behind it are not asked for and not charged for our pause."""
+    from fapd.client import SlowDownError
+
+    client = FakeClient()
+    queued(client, ["A", "B", "C"])
+    client.raise_on["https://x/A/xml"] = SlowDownError("HTTP 429", "api.govinfo.gov",
+                                                       status=429)
+    with pytest.raises(SlowDownError):
+        sync.sync_collection(client, conn, "BILLS")
+    assert content_gets(client) == ["A"]
+    rows = conn.execute("SELECT fetch_status, COALESCE(fetch_attempts, 0) AS n"
+                        " FROM packages").fetchall()
+    assert {(r["fetch_status"], r["n"]) for r in rows} == {("pending", 0)}

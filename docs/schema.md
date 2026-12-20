@@ -397,7 +397,7 @@ run IDs.
 ## The separate `fetch_log.db`
 
 Already exists; owned by the HTTP client (`config.FETCH_LOG_DB`, at
-`data/fetch_log.db`). Two tables:
+`data/fetch_log.db`). Five tables:
 
 `fetch_log` records every outbound request — columns: `id`, `ts_utc`,
 `url` (logged pre-redacted: `api_key` is stripped from the query string
@@ -413,6 +413,25 @@ client-per-cycle lifecycle; temporary 5xx disallows are deliberately
 NOT persisted (a statement about a moment must not outlive the outage).
 Pragmas: this DB sets `busy_timeout` only — it is not WAL (aligning it
 is on the Corpus backlog).
+
+Three tables record what sources told us (added 2026-12-20, GUIDE §4
+amendment of that date). They live here, beside the request log, because
+the client enforces them itself: every process that reaches a host reads
+the same record, the finalizer and probes included.
+
+- `host_pace` — `host` PK, `factor` (polling-interval multiplier, 1 =
+  normal; doubles per request to slow down, capped at a day), `not_before`
+  (UTC; the client makes no request to the host before it), `clean_polls`
+  (in a row since the last signal; three halve the factor), `last_status`,
+  `last_signal_at`, `since` (when the slow-down began; NULL when normal).
+- `source_access` — `source_id` PK, `host`, `last_status` (what the feed
+  or index URL last answered; NULL = no answer), `last_ok_at`,
+  `last_try_at`, `refusals_in_row` (401/403/451 only), `held_since` (set
+  after two refusals in a row: one try a day until a normal answer).
+- `source_events` — append-only: `ts_utc`, `kind` (`slowdown`, `refused`,
+  `held`, `robots_changed`, `recovered`), `host`, `source_id`, `status`,
+  `detail`. The nightly operations report opens with the window's rows;
+  each kind but an escalated slow-down is also an operator notice.
 
 It stays a **separate database file**, and this document does not redesign
 it:

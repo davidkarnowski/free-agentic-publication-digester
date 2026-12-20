@@ -16,6 +16,7 @@ import logging
 import random
 import threading
 import uuid
+from urllib.parse import urlsplit
 
 from . import config, health, notices
 from .client import BudgetExceededError, redact_secrets
@@ -355,10 +356,25 @@ class Worker:
     #: (config.EOD_FINALIZE_RETRY_MINUTES), a policy, not a multiplier —
     #: the multiplier put all three 2026-08-22 attempts before 06:12Z.
     backoff_on_errors = True
+    #: The publisher host whose pace this worker keeps (GUIDE §4, amended
+    #: 2026-12-20): a host that asked us to slow down widens the wait, and
+    #: nothing is asked of it before the time the client recorded.
+    pace_host = None
 
     def __init__(self, supervisor, interval_min):
         self.sup = supervisor
         self.base_interval_min = interval_min
+
+    def host_pace(self):
+        """The pace host's record ({factor, not_before}), or None."""
+        reader = getattr(self.sup, "host_pace_reader", None)
+        if not self.pace_host or reader is None:
+            return None
+        try:
+            return reader(self.pace_host)
+        except Exception as exc:  # noqa: BLE001 — pacing data must not kill the loop
+            logger.warning("%s: could not read the host's pace: %r", self.name, exc)
+            return None
 
     def cycle(self, conn, cycle_id):  # pragma: no cover — abstract
         raise NotImplementedError
@@ -393,7 +409,11 @@ class Worker:
             return None
         try:
             stats = self.cycle(conn, cycle_id)
-            record_state(conn, self.name, ok=True, stats=stats)
+            # A cycle that ran but was slowed or refused by its publisher is
+            # not a clean one (GUIDE §4, amended 2026-12-20): until then the
+            # host row read 0 errors through 62 refusals from NIH.
+            degraded = stats.get("degraded") if isinstance(stats, dict) else None
+            record_state(conn, self.name, ok=not degraded, stats=stats, error=degraded)
             return stats
         except BudgetExceededError as exc:
             # Our own budget refusing us is the policy working, not a
@@ -442,9 +462,14 @@ class Worker:
                         "SELECT consecutive_errors FROM collector_state WHERE worker = ?",
                         (self.name,)).fetchone()
                     streak = errors["consecutive_errors"] if errors else 0
-                    minutes = self.interval_min(conn) * (
-                        2 ** min(streak, 3) if self.backoff_on_errors else 1)
-                    seconds = self.wait_seconds(conn, minutes)
+                    pace = self.host_pace() or {"factor": 1, "not_before": None}
+                    # A slowed host's own factor is the backoff; the error
+                    # streak does not compound it.
+                    slowed = pace["factor"] > 1
+                    minutes = self.interval_min(conn) * pace["factor"] * (
+                        2 ** min(streak, 3) if self.backoff_on_errors and not slowed else 1)
+                    seconds = max(self.wait_seconds(conn, minutes),
+                                  _seconds_until(pace["not_before"]))
                 finally:
                     conn.close()
             except Exception as exc:  # noqa: BLE001 — see above
@@ -454,8 +479,22 @@ class Worker:
             stop_event.wait(seconds)
 
 
+def _seconds_until(stamp, now=None):
+    """Seconds from now until a stored UTC stamp, plus a minute's margin; 0
+    for none or a past one."""
+    if not stamp:
+        return 0.0
+    try:
+        when = dt.datetime.fromisoformat(stamp)
+    except ValueError:
+        return 0.0
+    left = (when - (now or dt.datetime.now(dt.UTC))).total_seconds()
+    return left + 60.0 if left > 0 else 0.0
+
+
 class GovinfoWorker(Worker):
     name = "govinfo"
+    pace_host = urlsplit(config.API_BASE).netloc.lower()
 
     def cycle(self, conn, cycle_id):
         from . import extract, sync
@@ -467,6 +506,10 @@ class GovinfoWorker(Worker):
                     client, conn, collection,
                     max_downloads=config.GOVINFO_DOWNLOADS_PER_CYCLE)
                 stats[collection] = {"listed": s["listed"], "downloaded": s["downloaded"]}
+            # Reached only when nothing asked us to slow down: a SlowDownError
+            # ends the pass and fails the cycle (GUIDE §4, amended 2026-12-20).
+            if hasattr(client, "record_clean_poll"):
+                client.record_clean_poll(self.pace_host)
         ex = extract.run(conn)
         stats["extracted"] = ex["records"]
         stats["journaled"] = journal_new(conn, "govinfo", cycle_id)
@@ -489,6 +532,7 @@ class AgencyHostWorker(Worker):
     def __init__(self, supervisor, host, entries, interval_min):
         super().__init__(supervisor, interval_min)
         self.name = f"host:{host}"
+        self.pace_host = host.lower()
         self.entries = entries
 
     def interval_min(self, conn):
@@ -507,8 +551,29 @@ class AgencyHostWorker(Worker):
         with self.sup.agency_factory() as client, self.sup.wayback_factory() as wayback:
             results = [agencies._poll_isolated(client, wayback, conn, e)
                        for e in self.entries]
+            slowed = [r for r in results if r.get("slowed")]
+            # A poll that reached the host and was not asked to slow down is
+            # a clean poll; three in a row halve a slowed host's interval.
+            asked = [r for r in results if r.get("feed_status") not in ("held", "slowed")]
+            if asked and not slowed and hasattr(client, "record_clean_poll"):
+                client.record_clean_poll(self.pace_host)
         stats = {"new_items": sum(r["new_items"] for r in results),
                  "journaled": journal_new(conn, "agency", cycle_id)}
+        # The host's row is what the public source pages read, for every
+        # source on the host. It fails when the host asked us to slow down,
+        # or when every source on it is refused or held (NIH: one source,
+        # refused on every poll). One refused source among several does not
+        # mark its siblings degraded; it is reported on its own, through
+        # its notice, the access record and the nightly report.
+        refused = [f"{r['id']} refused (HTTP {r['refused']})"
+                   for r in results if r.get("refused")]
+        held = [f"{r['id']} held after refusals" for r in results if r.get("held")]
+        if refused or held:
+            stats["refusals"] = refused + held
+        if slowed:
+            stats["degraded"] = f"{slowed[0]['slowed']} asked us to slow down"
+        elif results and len(refused) + len(held) == len(results):
+            stats["degraded"] = "; ".join(refused + held)
         if stats["new_items"]:
             provenance.export_manifest(conn)
         return stats
@@ -1051,12 +1116,13 @@ class Supervisor:
                  llm_factory=None, llm_enabled=True, intervals=None,
                  eod_enabled=False, finalizer_runner=None,
                  evidence_runner=None, today_builder=None,
-                 sources_builder=None):
+                 sources_builder=None, host_pace_reader=None):
         from . import db, email_sources
-        from .client import AgencyClient, GovinfoClient
+        from .client import AgencyClient, GovinfoClient, read_host_pace
         from .sources import load_registry
 
         self.registry = registry or load_registry
+        self.host_pace_reader = host_pace_reader or read_host_pace
         self.conn_factory = conn_factory or db.connect
         self.govinfo_factory = govinfo_factory or GovinfoClient
         self.agency_factory = agency_factory or AgencyClient

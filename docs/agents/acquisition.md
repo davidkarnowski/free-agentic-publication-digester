@@ -117,6 +117,15 @@ this file.
 - Bill actions are dated by the publisher; agency releases are not
   (`DATED_BY_PUBLISHER`, GUIDE §3). Do not unify the two.
 - Temporary robots disallows (5xx) are not persisted.
+- A 429, and an agency host's 503 with `Retry-After`, is never retried in
+  place (GUIDE §4, amended 2026-12-20): it raises `SlowDownError`, ends
+  the host's cycle, and the client refuses further requests to the host
+  until `host_pace.not_before`. `SlowDownError` is deliberately not a
+  `requests` exception, so a per-item `except RequestException` cannot
+  swallow it and ask the same host for the next item. Two refusals in a
+  row hold a source to one try a day. Do not restore the in-place ladder
+  for 429: NIH asked twice in December 2026, was asked again four times in
+  30 seconds, and refused us outright the next day.
 - The download pass sets a not-ready package aside instead of sleeping
   on it, orders the queue by fewest failed cycles, gives a package three
   tries a cycle, and once ten second chances in a row are turned down
@@ -167,7 +176,11 @@ this file.
   not a publisher fetch, ledgered in `llm_ledger.db` per GUIDE §6 r7;
   nothing fetches official material around the budget). `tts.py` uses
   `urllib` and is gated off (GUIDE §3a); any new outbound path must be
-  named here or it is an audit escape. No literal API key anywhere
+  named here or it is an audit escape. A request to slow down is never
+  retried: in `HttpClient.get`, the `_is_slowdown` branch must come
+  before the `status_code == 429 or ... >= 500` retry branch
+  (`grep -n "_is_slowdown(resp)\|status_code == 429" src/fapd/client.py`),
+  pinned by `tests/test_source_behaviour.py`. No literal API key anywhere
   (`git grep -i "api_key ="` shows only env reads and the two
   constructor assignments in `llm.py`/`tts.py`).
 

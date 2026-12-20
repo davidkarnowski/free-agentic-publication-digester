@@ -23,7 +23,7 @@ from urllib.parse import parse_qs, urljoin, urlsplit, urlunsplit
 import requests
 
 from . import config, provenance
-from .client import HttpClient, RobotsDisallowedError
+from .client import HttpClient, RobotsDisallowedError, SlowDownError
 from .probe import parse_feed
 from .sync import publication_date, utc_now_iso
 
@@ -1566,13 +1566,39 @@ def _metadata_json(entry, item, mode, capture_id, wayback_url):
     return json.dumps(meta, sort_keys=True)
 
 
+def _source_due(client, source_id):
+    """(due, held_since) from the client's access record (GUIDE §4, amended
+    2026-12-20). A test double without the record is always due."""
+    check = getattr(client, "source_due", None)
+    return check(source_id) if check else (True, None)
+
+
+def _record_answer(client, source_id, url, status):
+    """Tell the client's access record what the feed or index answered."""
+    record = getattr(client, "record_source_answer", None)
+    if record:
+        record(source_id, urlsplit(url).netloc, status)
+
+
 def poll_source(client, wayback, conn, entry):
-    """One conditional poll of one active source. Returns stats."""
+    """One conditional poll of one active source. Returns stats.
+
+    A host's request to slow down raises `SlowDownError` out of here on
+    purpose (GUIDE §4, amended 2026-12-20): nothing else on that host is
+    asked this cycle. A source held after refusals is skipped until its
+    daily re-check."""
     stats = {"id": entry["id"], "feed_status": None, "new_items": 0,
              "articles_fetched": 0, "wayback_submitted": 0, "errors": 0}
     feed_url = source_url(entry)
     if not feed_url:
         stats["feed_status"] = "no-feed-url"
+        return stats
+    due, held_since = _source_due(client, entry["id"])
+    if not due:
+        stats["feed_status"] = "held"
+        stats["held"] = held_since
+        logger.info("%s: held since %s after refusals — tried once a day until"
+                    " the operator rules", entry["id"], held_since)
         return stats
     # Resolved before the fetch, not after: an API-backed source's query
     # (page size, sort, credential) is the adapter's to state.
@@ -1594,7 +1620,13 @@ def poll_source(client, wayback, conn, entry):
     except (RobotsDisallowedError, requests.RequestException) as exc:
         stats["feed_status"] = f"error:{type(exc).__name__}"
         stats["errors"] += 1
+        if not isinstance(exc, RobotsDisallowedError):
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            if status in config.REFUSAL_STATUSES:
+                stats["refused"] = status
+            _record_answer(client, entry["id"], feed_url, status)
         return stats
+    _record_answer(client, entry["id"], feed_url, resp.status_code)
 
     # The feed's validators (ETag, Last-Modified) are what make the next
     # poll a cheap 304 — so they are stored only once this response has
@@ -1713,9 +1745,20 @@ def _record_poll(conn, entry, resp):
 
 
 def _poll_isolated(client, wayback, conn, entry):
-    """poll_source with per-source crash isolation."""
+    """poll_source with per-source crash isolation. A host's request to slow
+    down is not a crash: it is reported as `slowed`, and the host's later
+    sources this cycle are refused by the client without a request."""
     try:
         return poll_source(client, wayback, conn, entry)
+    except SlowDownError as exc:
+        try:
+            conn.rollback()
+        except Exception as rb_exc:  # noqa: BLE001 — isolation must not raise
+            logger.warning("%s: rollback after slow-down failed: %r", entry["id"], rb_exc)
+        logger.info("%s: not polled further — %s", entry["id"], exc)
+        return {"id": entry["id"], "feed_status": "slowed", "new_items": 0,
+                "articles_fetched": 0, "wayback_submitted": 0, "errors": 1,
+                "slowed": exc.host, "slowdown_requested": exc.requested}
     except Exception as exc:  # noqa: BLE001
         # The host worker polls its next source on this same connection. A
         # write left open by the crash would hold the database's write lock

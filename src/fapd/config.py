@@ -166,6 +166,22 @@ SOURCE_UNAVAILABLE_STREAK = 10
 # one header from one server can never park a worker — or the end-of-day
 # run, which waits for every host — for an hour (review item D22).
 MAX_RETRY_WAIT_SECONDS = 120
+# A request to slow down is obeyed at once, by the whole host (GUIDE §4,
+# amended 2026-12-20, operator). A 429, or an agency host's 503 with
+# Retry-After, is never retried in place: the host's polling interval
+# doubles per signal, up to this many hours, and steps back one halving per
+# SLOWDOWN_CLEAN_POLLS clean polls in a row. NIH asked twice and was asked
+# again four times in 30 seconds; the next day it refused us outright.
+SLOWDOWN_MAX_INTERVAL_HOURS = 24
+SLOWDOWN_CLEAN_POLLS = 3
+# A source whose feed or index answers one of these this many times in a
+# row is held: polled at most once per SOURCE_HOLD_RECHECK_HOURS, never by
+# another path, until the operator rules (GUIDE §4, same amendment). Two,
+# not one: Justice answered a burst of 403s on 2026-12-03/04 and was back
+# the next day.
+REFUSAL_STATUSES = (401, 403, 451)
+SOURCE_HOLD_AFTER_REFUSALS = 2
+SOURCE_HOLD_RECHECK_HOURS = 24
 # Reserved for the end-of-day finalizer. Collectors stop at this fraction of
 # the daily budget; only the finalizer may spend the remainder. On
 # 2026-07-30 the collectors spent all 2,000 govinfo requests on backlog and

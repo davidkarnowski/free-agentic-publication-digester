@@ -66,6 +66,14 @@ source of truth. This skill never writes or restarts anything.
    the **Standing** rows with their nights open. A report older than the
    last finalized day, or a "did not run" line, is a finding. Never paste
    addresses or file hashes from the sweep JSON into a public surface.
+4e. **Did a source change its behaviour?** (GUIDE §4, amended
+   2026-12-20). Read-only: the OPS-GUIDE block of that name,
+   `scripts/source_behaviour.py` in the backend — `source_events` in the
+   last 48 hours, hosts slowed, sources held, and 429/401/403/451 counts
+   per host (robots.txt excluded). Exit 1 means something to report. **Report any of these first, before anything else,** naming
+   the host or source and what it answered: a request to slow down or a
+   refusal is the publisher's policy and the operator decides what
+   follows. Never propose another path, client or User-Agent.
 5. **Verify/report**: state each check's actual observed value against
    its expectation; flag anomalies — never summarize unchecked items as
    fine. If a check could not run, say so and why; an unrunnable check

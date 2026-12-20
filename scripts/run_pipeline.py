@@ -46,7 +46,7 @@ from fapd import (
     provenance,
     report,
 )
-from fapd.client import BudgetExceededError, GovinfoClient
+from fapd.client import BudgetExceededError, GovinfoClient, SlowDownError
 from fapd.publish import build_day, build_site
 from fapd.sources import load_registry
 from fapd.sync import sync_collection
@@ -89,6 +89,11 @@ def stage_sync(conn):
             except BudgetExceededError as exc:
                 print(f"   {collection:9} SKIPPED — {exc}", flush=True)
                 continue
+            except SlowDownError as exc:
+                # The publisher asked us to slow down (GUIDE §4, amended
+                # 2026-12-20): nothing more goes to it in this run.
+                print(f"   {collection:9} STOPPED — {exc}", flush=True)
+                break
             print(f"   {collection:9} listed={stats['listed']:5} "
                   f"downloaded={stats['downloaded']:4} failed={stats['failed']:3} "
                   f"pending_remaining={stats['pending_remaining']:5}", flush=True)

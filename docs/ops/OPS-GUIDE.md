@@ -219,6 +219,29 @@ A day with `available=0` and a provider that should have worked is a
 finding; a day with `available=0` under `LLM_BACKEND=none` is the
 configuration working.
 
+### Did a source change its behaviour?
+
+Since 2026-12-20 (GUIDE §4 amendment of that date) the client records
+every request to slow down (429, or an agency host's 503 with
+`Retry-After`), every refusal of a source's feed or index, every hold, and
+every robots.txt change, in the fetch log beside the requests. Each is
+also an operator notice when it happens. Read the record directly; do not
+infer it from an error rate, which is how NIH's 429s and 403s went unseen
+for two days in December 2026.
+
+```sh
+deploy/vps/scripts/box.sh 'sudo docker exec fapd-backend uv run python scripts/source_behaviour.py'
+#   exit 0 and four zero counts on a normal day; exit 1 when anything is
+#   slowed, held or refusing (the lines name the host or source)
+```
+
+Anything other than zeros is a finding to report first, with the host or
+source named. The response to a slow-down or a hold is never another path,
+client or identity; a held source waits for the operator's ruling
+(`unavailable`, with a dated `change_note`, or a fresh normal answer). The
+daily robots.txt 403s of a few hosts are routine and are left out of the
+refusal counts.
+
 ### Operator notices
 
 With `FAPD_NOTICE_DIR` set in the backend's `.env` (to `/app/notices`,

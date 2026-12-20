@@ -313,6 +313,59 @@ def _error_baseline(fdb, date, *, now=None):
             for c, r in sorted(rates.items())}
 
 
+def _source_behaviour(fdb, start, end):
+    """What sources told us in the window, and what still stands (GUIDE §4,
+    amended 2026-12-20): requests to slow down, refusals, holds, robots.txt
+    changes and returns to normal, from the client's own record. Until then
+    NIH's two 429s and two days of 403s surfaced only as an error rate."""
+    try:
+        events = [
+            {"ts_utc": ts, "kind": k, "host": h, "source_id": sid, "status": st,
+             "detail": d}
+            for ts, k, h, sid, st, d in fdb.execute(
+                "SELECT ts_utc, kind, host, source_id, status, detail FROM source_events"
+                " WHERE ts_utc >= ? AND ts_utc < ? ORDER BY ts_utc, id", (start, end))]
+        slowed = [
+            {"host": h, "factor": f, "not_before": nb, "since": since}
+            for h, f, nb, since in fdb.execute(
+                "SELECT host, factor, not_before, since FROM host_pace"
+                " WHERE factor > 1 ORDER BY host")]
+        held = [
+            {"source_id": sid, "host": h, "last_status": st, "held_since": hs}
+            for sid, h, st, hs in fdb.execute(
+                "SELECT source_id, host, last_status, held_since FROM source_access"
+                " WHERE held_since IS NOT NULL ORDER BY source_id")]
+    except sqlite3.OperationalError:  # a fetch log from before 2026-12-20
+        events, slowed, held = [], [], []
+    return {"source_events": events, "hosts_slowed": slowed, "sources_held": held}
+
+
+def render_source_behaviour(metrics):
+    """The report's first section: what changed at the sources."""
+    events = metrics.get("source_events") or []
+    slowed = metrics.get("hosts_slowed") or []
+    held = metrics.get("sources_held") or []
+    L = ["## Source behaviour changes (work window)", ""]
+    if not events:
+        L += ["None — no host asked us to slow down, no source refused us, and no",
+              "robots.txt changed."]
+    else:
+        L += ["| time (UTC) | change | host | source | HTTP | detail |",
+              "|---|---|---|---|---|---|"]
+        L += [f"| {e['ts_utc'][:16]} | {e['kind']} | {e['host'] or '—'} |"
+              f" {e['source_id'] or '—'} | {e['status'] or '—'} |"
+              f" {(e['detail'] or '').replace('|', '/')} |" for e in events]
+    if slowed or held:
+        L += ["", "Still standing at the end of the window:"]
+        L += [f"- {h['host']}: slowed to {h['factor']}x its polling interval since"
+              f" {h['since'] or '?'}; nothing before {h['not_before'] or '—'}."
+              for h in slowed]
+        L += [f"- {h['source_id']} ({h['host'] or '?'}): held since {h['held_since']},"
+              f" last answer HTTP {h['last_status'] or '—'}; tried once a day until the"
+              " operator rules." for h in held]
+    return L + [""]
+
+
 def gather(conn, date, *, fetch_db=None, ledger_db=None, now=None):
     """Mechanical metrics for the report — zero tokens. `date` is the
     digest date just finalized; request and token accounting cover the
@@ -342,6 +395,7 @@ def gather(conn, date, *, fetch_db=None, ledger_db=None, now=None):
         for r in m["requests"]:
             r["errors_by_status"] = by_status.get(r["client"], {})
         m["error_baseline"] = _error_baseline(fdb, date, now=now)
+        m.update(_source_behaviour(fdb, start, end))
     finally:
         fdb.close()
 
@@ -547,6 +601,7 @@ def render_report(metrics, suggestions=None, withheld=0):
          "loop; all figures mechanical from fetch_log.db, llm_ledger.db,",
          "and the item journal.", ""]
 
+    L += render_source_behaviour(metrics)
     L += ["## HTTP requests (work window, by client)", "",
           "| client | requests | errors/blocked | answers counted as errors |",
           "|---|---|---|---|"]
