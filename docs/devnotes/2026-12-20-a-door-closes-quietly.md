@@ -322,7 +322,9 @@ still retried that way, while one that names a time no longer is.
 | December (to the 20th) | 522 | 184 | 267 | 0 | 6 | 65 | 1.66 | 5 |
 | **Total** | **3,688** | **1,158** | **2,449** | **10** | **6** | **65** | **10.66** | **49** |
 
-Refusal episodes in the timeline chart, from the same log (UTC):
+### Refusal episodes
+
+The episodes in the timeline chart, from the same log (UTC):
 
 | Source | Refused from | Refused until | Notes |
 |---|---|---|---|

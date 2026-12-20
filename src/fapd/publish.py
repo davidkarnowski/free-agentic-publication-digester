@@ -3800,7 +3800,10 @@ def _blog_post_body(date, md_text):
     link back to the index. No digest readability layer — that layer encodes
     digest conventions (inclusion rules, citations) a post does not have."""
     _MD.reset()
-    body = _MD.convert(md_text)
+    # Tables keep their semantics in posts too (A11Y-03): scoped headers in
+    # a labelled, focusable scroll region. No post had a table until
+    # 2026-12-20, so this path never needed it.
+    body = _accessible_tables(_MD.convert(md_text))
     meta = (f'<p class="post-meta">Published {html.escape(date)} · '
             f"{html.escape(_BLOG_POST_DISCLOSURE)}</p>")
     head, sep, tail = body.partition("</h1>")
