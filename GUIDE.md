@@ -1444,6 +1444,51 @@ discipline:
 - **Honor server signals:** back off exponentially on 5xx, respect
   `Retry-After` exactly, watch `X-RateLimit-Remaining` and stop early if it
   drops unexpectedly.
+- **A request to slow down is obeyed at once, by the whole host, and
+  reported (amended 2026-12-20, operator).** A source's own signals are
+  its policy, and a new one is news to the operator the moment it
+  arrives. The incident: NIH's news-release feed answered 429 once on
+  2026-12-15 and again on 2026-12-17, when the client retried in place
+  four times within 30 seconds, as this section then allowed for a 429
+  that named no `Retry-After`; the host kept its hourly pace, and from
+  2026-12-18 every poll was refused with 403. The host's state read clean
+  throughout, and the first signal was the nightly error rate two days
+  later.
+  1. **A 429 is never retried in place,** by any client. Neither is a
+     503 that carries `Retry-After` from an agency host: that is the same
+     request, to come back later. The request ends there, and so does
+     every other request to that host in this cycle. The host's polling
+     interval doubles, and nothing goes to it before any `Retry-After`
+     has passed. Each further signal doubles the interval again, up to
+     24 hours. The host returns to its normal interval one halving at a
+     time, each after three clean polls in a row. The hold is enforced by
+     the client from its own record, so it binds every process that
+     reaches the host, the finalizer and probes included.
+  2. **govinfo** follows the same rule for a 429 (none has ever been
+     received). Its 503 with `Retry-After` for a file that is not built
+     yet is a different signal and keeps the set-aside rule of 2026-10-03.
+  3. **A new refusal holds its source.** When a source's feed or index
+     URL answers 401, 403 or 451 twice in a row, the source is held: it
+     is polled no more than once a day, and never through another path,
+     client or identity, until the operator rules on it (`unavailable`,
+     or back to normal on a fresh answer). A hold survives restarts.
+  4. **Every change in a source's behaviour is reported when it
+     happens,** once per change, never once per request: a host's first
+     429 or `Retry-After`; a source's first refusal, and its hold; a
+     robots.txt whose answer or directives changed; and a host or source
+     that returns to normal. Each is an operator notice through the same
+     path as the end-of-day notices: slow-downs, refusals and holds as
+     alerts, a robots.txt change as a warning. A host that is slowed or
+     refusing never reads clean in the collector's state. The nightly
+     operations report opens with the window's behaviour changes, ahead
+     of its error-rate tables.
+
+  **What this amendment does not do.** It raises no budget, ceiling or
+  pace. It does not change the backoff for other 5xx answers, the
+  govinfo set-aside, crawl-delay, or the rule that a refusal is honored,
+  never evaded and never retried into submission. A robots.txt that
+  answers 4xx still allows what it allowed under RFC 9309; what is new
+  is that a robots.txt answer that *changes* is reported.
 - **Bulk data for bulk needs.** Any backfill of more than a few days of
   history uses the bulkdata endpoints (built for this), run off-peak
   (overnight US Eastern), throttled.
