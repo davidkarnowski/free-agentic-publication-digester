@@ -3307,3 +3307,40 @@ def test_site_pages_keep_their_own_html():
 def test_teaser_drops_markdown_escapes():
     md = "## Day in Review\n\nThe \\[Act\\] passed the House. More text.\n"
     assert publish._teaser(md).startswith("The [Act] passed the House")
+
+
+def test_a_post_teaser_skips_a_leading_figure_or_image():
+    """2026-12-20: the NIH post opened with a <figure>, and its blog card
+    showed the markup instead of the first sentence."""
+    md = ("# Title\n\n*Dev notes, Dec. 20, 2026.*\n\n"
+          '<figure class="post-figure">\n  <img src="a.jpg" alt="x">\n</figure>\n\n'
+          "![alt](b.png)\n\nThe lead sentence is here. A second one follows.")
+    assert publish._post_teaser(md) == "The lead sentence is here."
+
+
+def test_every_post_image_opens_full_size_once():
+    """Operator, 2026-12-20: every image in a post is a link to its own file,
+    with a stated purpose for assistive technology, and never wrapped twice."""
+    body = ('<p><img src="assets/x/chart.svg" alt="A chart"></p>'
+            '<p><a href="https://example.org"><img src="assets/x/logo.png" alt="Logo"></a></p>')
+    out = publish._linked_images(body)
+    assert ('<a class="img-full" href="assets/x/chart.svg"><img src="assets/x/chart.svg" alt="A chart">'
+            '<span class="vh"> (open full size)</span></a>') in out
+    assert out.count("img-full") == 1
+    assert '<a href="https://example.org"><img src="assets/x/logo.png" alt="Logo"></a>' in out
+
+
+def test_the_built_nih_post_links_every_figure_full_size(tmp_path):
+    publish._build_blog(tmp_path)
+    page = (tmp_path / "blog-nih-door.html").read_text(encoding="utf-8")
+    imgs = re.findall(r"<img\b", page)
+    assert imgs and page.count('class="img-full"') == len(imgs)
+    for name in ("spot.jpg", "nih-daily-requests.svg", "fapd-signal-rules.svg"):
+        assert f'class="img-full" href="assets/nih-door/{name}"' in page
+    index = (tmp_path / "blog.html").read_text(encoding="utf-8")
+    assert "&lt;figure" not in index and "<figure" not in index.split("Blog</h1>")[-1][:2000]
+
+
+def test_a_post_teaser_shows_link_text_not_markdown():
+    md = "*Byline.*\n\nOn Sept. 29 the President signed [an order](https://example.gov/eo). More."
+    assert publish._post_teaser(md) == "On Sept. 29 the President signed an order."

@@ -1008,6 +1008,10 @@ h2.filter-lead {
 }
 .post blockquote p { margin: 0.5rem 0; }
 .post blockquote em { color: var(--muted); }
+/* Every image in a post opens at full size (operator, 2026-12-20): the
+   image is a link to its own file, no script needed. */
+.post a.img-full { display: inline-block; cursor: zoom-in; }
+.post a.img-full img { display: block; }
 .post blockquote strong { color: var(--accent); }
 .post ul, .post ol { margin: 0 0 1.15rem; padding-left: 1.4rem; }
 .post li { margin: 0.4rem 0; }
@@ -3713,6 +3717,9 @@ _BLOG_POSTS = (
 )
 
 
+_MD_LINK_RE = re.compile(r"\[([^\]]+)\]\([^)\s]+\)")
+
+
 def _post_teaser(md_text):
     """First sentence of a post's own opening prose, for index cards — the
     blog counterpart of `_teaser` for digests. The title, an italic
@@ -3720,8 +3727,13 @@ def _post_teaser(md_text):
     ordinary paragraph supplies the sentence."""
     for block in md_text.split("\n\n"):
         para = " ".join(block.split())
-        if not para or para[0] in "#*_>-|":
+        # "<" and "!" skip a figure or an image that opens the post: the
+        # 2026-12-20 post led with one, and its card showed the markup.
+        if not para or para[0] in "#*_>-|<!":
             continue
+        # A Markdown link reads as its text in a teaser (the America.gov
+        # card showed "[Streamlining Access ...](https://...)").
+        para = _MD_LINK_RE.sub(r"\1", para)
         return _first_sentence(para) or None
     return None
 
@@ -3794,6 +3806,27 @@ def _blog_md(posts):
     return "\n".join(lines) + "\n"
 
 
+_A_OR_IMG_RE = re.compile(r"(<a\b[^>]*>.*?</a>)|(<img\b[^>]*>)", re.DOTALL | re.IGNORECASE)
+_IMG_SRC_RE = re.compile(r'\bsrc="([^"]+)"', re.IGNORECASE)
+
+
+def _linked_images(html_body):
+    """Every image in a post opens at full size (operator, 2026-12-20): an
+    <img> that is not already inside a link becomes a link to its own file.
+    The link's name is the image's alt text plus visually-hidden words that
+    say where it goes (2.4.4), and no script is involved (GUIDE §2a)."""
+    def wrap(match):
+        if match.group(1):
+            return match.group(1)
+        img = match.group(2)
+        src = _IMG_SRC_RE.search(img)
+        if not src:
+            return img
+        return (f'<a class="img-full" href="{src.group(1)}">{img}'
+                '<span class="vh"> (open full size)</span></a>')
+    return _A_OR_IMG_RE.sub(wrap, html_body)
+
+
 def _blog_post_body(date, md_text):
     """A post rendered through the site's ordinary Markdown pipeline: the
     article's own words, an explicit publication date under its title, and a
@@ -3802,8 +3835,8 @@ def _blog_post_body(date, md_text):
     _MD.reset()
     # Tables keep their semantics in posts too (A11Y-03): scoped headers in
     # a labelled, focusable scroll region. No post had a table until
-    # 2026-12-20, so this path never needed it.
-    body = _accessible_tables(_MD.convert(md_text))
+    # 2026-12-20, so this path never needed it. Images open full size.
+    body = _linked_images(_accessible_tables(_MD.convert(md_text)))
     meta = (f'<p class="post-meta">Published {html.escape(date)} · '
             f"{html.escape(_BLOG_POST_DISCLOSURE)}</p>")
     head, sep, tail = body.partition("</h1>")
