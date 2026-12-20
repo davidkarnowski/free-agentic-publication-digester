@@ -56,7 +56,7 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 **delivering** — 8 item(s) in the last 14 days; most recent 2026-12-17; 10 of 345 request(s) to www.ftc.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-20T04:50:31Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,13 +77,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Delivery mode | full — full article text, fetched from the item's own page |
 | Our requests to www.ftc.gov | 345 request(s) · 335 answered · 0 declined (4xx) · 10 server declined (5xx) · 0 no response — 2.9% returned no content |
 
-last answered request 2026-12-19T05:00:24.280+00:00 UTC.
+last answered request 2026-12-20T05:00:20.599+00:00 UTC.
 
 8 item(s) in the last 14 days; most recent 2026-12-17; 10 of 345 request(s) to www.ftc.gov returned no content.
 
 ### All time
 
-- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 3,819 request(s) · 3,794 answered · 25 returned no content
+- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 3,844 request(s) · 3,819 answered · 25 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.ftc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-20 | 1 | 26 | 272 |
 | 2026-11-21 | 0 | 25 | 243 |
 | 2026-11-22 | 0 | 26 | 238 |
 | 2026-11-23 | 0 | 24 | 264 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-16 | 2 | 27 | 344 |
 | 2026-12-17 | 2 | 27 | 266 |
 | 2026-12-18 | 0 | 25 | 186 |
-| 2026-12-19 | 0 | 1 | 167 |
+| 2026-12-19 | 0 | 25 | 206 |
+| 2026-12-20 | 0 | 1 | 238 |
 
 ## Our ingestion assessment
 

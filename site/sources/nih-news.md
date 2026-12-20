@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**degraded** — 34 of 335 request(s) to www.nih.gov returned no content (10.1%, at or above the 10% mark).
+**degraded** — 59 of 335 request(s) to www.nih.gov returned no content (17.6%, at or above the 10% mark).
 
-This label has held since 2026-12-04T13:49:49Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
+This label has held since 2026-12-19T05:14:48Z (UTC) and was last re-checked 2026-12-20T04:50:31Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,15 +75,15 @@ Last 24 hours: 25 request(s) (0 answered, 25 returned no content) · no items in
 | Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-16 |
 | Content length | 8,298 characters average, 8,699 median (shortest 7,381, longest 8,814) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.nih.gov | 335 request(s) · 301 answered · 34 declined (4xx) · 0 server declined (5xx) · 0 no response — 10.1% returned no content |
+| Our requests to www.nih.gov | 335 request(s) · 276 answered · 59 declined (4xx) · 0 server declined (5xx) · 0 no response — 17.6% returned no content |
 
 last answered request 2026-12-18T02:02:12.288+00:00 UTC.
 
-34 of 335 request(s) to www.nih.gov returned no content (10.1%, at or above the 10% mark).
+59 of 335 request(s) to www.nih.gov returned no content (17.6%, at or above the 10% mark).
 
 ### All time
 
-- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,518 request(s) · 3,474 answered · 44 returned no content
+- **Our requests to www.nih.gov, all time (since 2026-08-06):** 3,543 request(s) · 3,474 answered · 69 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nih.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-20 | 1 | 26 | 216 |
 | 2026-11-21 | 0 | 26 | 219 |
 | 2026-11-22 | 0 | 25 | 207 |
 | 2026-11-23 | 0 | 25 | 223 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-16 | 1 | 30 | 200 |
 | 2026-12-17 | 0 | 24 | 210 |
 | 2026-12-18 | 0 | 25 | 50 |
-| 2026-12-19 | 0 | 1 | 53 |
+| 2026-12-19 | 0 | 25 | 81 |
+| 2026-12-20 | 0 | 1 | 46 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest NIH News Releases from the feed at nih.gov/news-releases/feed.xml in full mode, fetching each release page because the feed descriptions are teasers of about 123 characters. Activation on 2026-08-06 waited for a third dating tier that reads the feed's Drupal-format dates. The registry notes record that an earlier attempt without date parsing would have published the feed's window as current news, and refer to a 721-item failure dated 2026-07-31. Over the 14-day window we recorded 3 items, a rate of 0.21 per day, with the most recent dated 2026-12-04. The daily activity shows two items, both dated 2026-12-04. Article text averaged 8,603 characters, with a range of 7,854 to 9,000. Of 341 requests to www.nih.gov, 331 were answered and 10 went unanswered. The measurement records 10 server errors and reports 10 of 341 requests as returning no content. We cannot tell from our side whether this reflects load, maintenance, or a limit set by the publisher. Since the previous assessment, the item count rose from 2 to 3, the most recent date moved from 2026-11-24 to 2026-12-04, the average length rose from 8,199 to 8,603 characters, the request counts are unchanged, and health moved from quiet to delivering.
+We ingest NIH News Releases from the RSS feed at nih.gov/news-releases/feed.xml in full mode, fetching each release page because the feed descriptions are teasers of about 123 characters. The feed's dates use a Drupal format that our third date-reading tier parses. The registry notes describe a 721-item failure dated 2026-07-31 and record that date parsing was required before activation so the feed's window would not be published as current news. Over the 14-day window we recorded 3 items, a rate of 0.21 per day, with the most recent dated 2026-12-16, four days before this assessment. Article text averaged 8,298 characters, with a median of 8,699 and a range of 7,381 to 8,814. Of 335 requests to www.nih.gov, 276 were answered and 59 returned no content, an error rate of 17.6 percent. In the most recent 24 hours, all 25 requests returned no content, and the last successful request in the fetch record is dated 2026-12-18 at 02:02 UTC. Health is reported as degraded, at or above the 10 percent mark. We cannot tell from our side whether this reflects load, maintenance, or a limit set by the publisher. Since the previous assessment, the most recent item date moved from 2026-12-04 to 2026-12-16, the item count held at 3, the average length fell from 8,603 to 8,298 characters, the no-content count rose from 10 to 59, and health moved from delivering to degraded.
 
-_Model-written assessment of our own ingestion, generated 2026-12-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-20 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

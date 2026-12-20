@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-11, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-11, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-05T02:05:54Z (UTC) and was last re-checked 2026-12-19T04:51:37Z (UTC).
+This label has held since 2026-12-19T05:14:48Z (UTC) and was last re-checked 2026-12-20T04:50:31Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -80,15 +80,15 @@ Last 24 hours: 100 request(s) (100 answered, 0 returned no content) · no items 
 | Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-11 |
 | Content length | 8,652 characters average, 8,386 median (shortest 6,517, longest 11,320) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.whitehouse.gov | 1,320 request(s) · 1,320 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.whitehouse.gov | 1,324 request(s) · 1,324 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-19T05:00:27.155+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2026-12-20T05:00:23.813+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-Most recent item 2026-12-11, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-11, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 11,012 request(s) · 10,995 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 11,112 request(s) · 11,095 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -100,7 +100,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-20 | 1 | 103 | 95 |
 | 2026-11-21 | 0 | 96 | 75 |
 | 2026-11-22 | 0 | 100 | 74 |
 | 2026-11-23 | 0 | 101 | 78 |
@@ -129,12 +128,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-16 | 0 | 100 | 84 |
 | 2026-12-17 | 0 | 100 | 82 |
 | 2026-12-18 | 0 | 100 | 89 |
-| 2026-12-19 | 0 | 4 | 38 |
+| 2026-12-19 | 0 | 100 | 71 |
+| 2026-12-20 | 0 | 4 | 80 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the executive-orders RSS feed of whitehouse.gov's presidential actions and fetch each new item's page for full order text, because feed descriptions are teasers. The feed is capped at 30 items. Our registry notes record a 2026-08-06 measurement showing it reaches about five months back, compared with about six weeks for the parent presidential-actions feed, and that 24 of its 30 orders are absent from the parent. Orders that appear in both feeds carry identical link URLs and merge through corroboration. The 14-day window holds one item, dated 2026-12-04, measuring 5,874 characters, a rate of 0.07 per day. Of 1,324 requests to www.whitehouse.gov, all were answered and 0 returned no content. The registry notes record no delivery incidents. Since the previous assessment, the most recent item date has moved from 2026-11-20 to 2026-12-04, the average length has fallen from 11,476 to 5,874 characters, and health has moved from quiet to delivering.
+We ingest the executive-orders RSS feed of whitehouse.gov's presidential actions, registered separately from the parent presidential-actions feed. Feed descriptions are teasers, so we fetch each item's page for full order text. Article text in the current measurement averages 8,652 characters, with a median of 8,386 and a range of 6,517 to 11,320. Over the 14-day window we recorded 4 items, a rate of 0.29 per day, with the most recent dated 2026-12-11, nine days before this assessment. Health is reported as quiet, and the daily activity from 2026-12-14 through 2026-12-20 shows no items. Our 2026-08-06 measurement recorded that this feed reaches about five months back and that 24 of its 30 orders are absent from the parent feed. Orders present in both feeds carry identical link URLs and merge through corroboration. Of 1,324 requests to www.whitehouse.gov, all were answered and none returned no content. The registry notes do not record a delivery incident. Since the previous assessment, the most recent item date moved from 2026-12-04 to 2026-12-11, the window count rose from 1 to 4 items, the average length rose from 5,874 to 8,652 characters, and health moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-05 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-20 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
