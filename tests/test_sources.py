@@ -105,7 +105,8 @@ def test_registry_seeds_expected_active_sources():
         # it — NIH links RSS from the body, not <head>), and was blocked
         # until the same day by its Drupal date format, which fell to
         # LISTED and would have published a seven-week window as today.
-        "nih-news",
+        # Unavailable since 2026-12-20: the feed answered 429 on 12-15 and
+        # 12-17, then 403 on every poll from 2026-12-18 (not in this set).
         # activated 2026-09-28 (operator) on first live-delivery evidence:
         # registered 2026-09-26, each delivered its first DKIM-verified
         # bulletin (1 bulletin -> 1 item) on the first weekday after:
@@ -366,6 +367,18 @@ def test_senate_source_records_its_refusal_and_its_return():
     assert "not listed in section 7" in entry["change_note"]
     assert "2026-11-08: moved from active to unavailable" in entry["notes"]
     assert "HTTP 403" in entry["notes"]
+
+
+def test_nih_source_records_its_slowdown_and_refusal():
+    """NIH asked us to slow down (429) before it refused (403); the card
+    says both, says we did not slow down at once, and names the re-probe."""
+    entry = next(e for e in sources.load_registry() if e["id"] == "nih-news")
+    assert entry["status"] == "unavailable"
+    note = entry["change_note"]
+    assert note.startswith("2026-12-20: moved from active to unavailable")
+    assert "HTTP 429" in note and "HTTP 403" in note
+    assert "never evaded" in note
+    assert "re-probed once through the identified client" in note
 
 
 def test_change_note_must_be_dated():

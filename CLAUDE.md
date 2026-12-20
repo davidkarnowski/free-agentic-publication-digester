@@ -1003,3 +1003,20 @@ live in `.claude/agents/fapd-*.md` (tracked).
   nightly cross-check; Senate roll calls read from the Congressional Record
   are listed in section 7 on the day the Record is observed, only for votes
   not already listed, after a GUIDE §3 amendment.
+- **2026-12-20** — **A source that asks us to slow down is slowed at
+  once, and a change in a source's behaviour is flagged immediately**
+  (operator: "it sounds like we didn't...slow down. That is not
+  acceptable and we need to be immediately flagging changes in behaivor
+  from sources so we don't overreach on requests for new policy they
+  implement."). NIH's news-release feed answered 429 once on 2026-12-15
+  and on 2026-12-17, when the client retried in place four times in 30
+  seconds as `client.get` then allowed; from 2026-12-18 03:05 UTC it
+  answered 403 to every poll. `AgencyHostWorker` recorded clean cycles
+  throughout, because `agencies._poll_isolated` keeps one source's
+  failure from stopping its host, so the host row read 0 errors and the
+  first signal was the nightly error rate two days later. `nih-news`
+  moves to `unavailable` with a dated `change_note`, re-probe no sooner
+  than 2027-01-04. The rest of the ruling is a GUIDE §4 amendment, drafted
+  for the operator before any code: a 429 is never retried in place and
+  slows the whole host; a new refusal holds its source; and a slow-down,
+  a refusal or a robots.txt change reaches the operator as a notice.
