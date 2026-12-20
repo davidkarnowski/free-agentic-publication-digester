@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-labelledby="episodes-t episodes-d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="episodes-t">Refusal episodes at federal sites, October to December 2026</title>
+  <desc id="episodes-d">Timeline from October 1 to December 20, 2026 of four episodes in which federal sites refused FAPD's identified client. The Senate's roll-call vote menu refused every request from October 23 until FAPD stopped asking on November 8; a fresh check on November 13 was answered normally. Five Department of Homeland Security component sites (CISA, DHS, FEMA, ICE and USCIS) refused every request together for about 28 hours on November 4 and 5. The Department of Justice answered with bursts of refusals on December 3 and 4. NIH asked FAPD to slow down on December 15 and 17 and has refused every request since December 18.</desc>
+  <style>
+    :root { --bg:#ffffff; --fg:#191919; --muted:#666666; --grid:#e7e7e7; --axis:#c2c2c2;
+            --ok:#257de0; --slow:#f2a600; --refused:#dc3c3d; --soft:#eef3f9; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#151a20; --fg:#efefef; --muted:#9c9c9c; --grid:#303030; --axis:#474747;
+              --ok:#338ced; --slow:#d28e05; --refused:#dc3c3d; --soft:#1a2733; }
+    }
+    .bg { fill: var(--bg); }
+    .t { fill: var(--fg); font-size: 15px; font-weight: 650; }
+    .s { fill: var(--muted); font-size: 12px; }
+    .ax { fill: var(--muted); font-size: 11px; }
+    .lab { fill: var(--fg); font-size: 11.5px; }
+    .labb { fill: var(--fg); font-size: 11.5px; font-weight: 650; }
+    .grid { stroke: var(--grid); stroke-width: 1; }
+    .base { stroke: var(--axis); stroke-width: 1; }
+    .lead { stroke: var(--muted); stroke-width: 1; fill: none; }
+    .ok { fill: var(--ok); } .slow { fill: var(--slow); } .ref { fill: var(--refused); }
+    .soft { fill: var(--soft); }
+  </style>
+  <rect class="bg" x="0" y="0" width="760" height="350" rx="12"/>
+<text class="t" x="16" y="32">When federal sites stopped answering FAPD</text><text class="s" x="16" y="52">Each refusal arrived without notice and ended (or has not) without notice. FAPD changed nothing on its side.</text>
+  <line class="grid" x1="210.0" x2="210.0" y1="76" y2="286"/>
+  <text class="ax" x="213.0" y="72">Oct. 1</text>
+  <line class="grid" x1="411.3" x2="411.3" y1="76" y2="286"/>
+  <text class="ax" x="414.3" y="72">Nov. 1</text>
+  <line class="grid" x1="606.1" x2="606.1" y1="76" y2="286"/>
+  <text class="ax" x="609.1" y="72">Dec. 1</text>
+  <rect class="soft" x="210" y="92" width="526" height="26" rx="4"/>
+  <text class="labb" x="16" y="104">U.S. Senate roll-call votes</text>
+  <text class="ax" x="16" y="118">senate.gov</text>
+  <rect class="ref" x="355.9" y="96" width="105.2" height="18" rx="4"/>
+  <text class="lab" x="467.1" y="109" text-anchor="start">refused 16 days; open again Nov. 13</text>
+  <rect class="soft" x="210" y="142" width="526" height="26" rx="4"/>
+  <text class="labb" x="16" y="154">Five DHS component sites</text>
+  <text class="ax" x="16" y="168">CISA, DHS, FEMA, ICE, USCIS</text>
+  <rect class="ref" x="435.5" y="146" width="7.7" height="18" rx="4"/>
+  <text class="lab" x="449.2" y="159" text-anchor="start">all five refused together, about 28 hours</text>
+  <rect class="soft" x="210" y="192" width="526" height="26" rx="4"/>
+  <text class="labb" x="16" y="204">Department of Justice</text>
+  <text class="ax" x="16" y="218">justice.gov</text>
+  <rect class="ref" x="623.3" y="196" width="8.7" height="18" rx="4"/>
+  <text class="lab" x="617.3" y="209" text-anchor="end">bursts of refusals over two days</text>
+  <rect class="soft" x="210" y="242" width="526" height="26" rx="4"/>
+  <text class="labb" x="16" y="254">National Institutes of Health</text>
+  <text class="ax" x="16" y="268">nih.gov</text>
+  <rect class="slow" x="701.7" y="246" width="3.0" height="18" rx="4"/>
+  <rect class="slow" x="710.7" y="246" width="3.0" height="18" rx="4"/>
+  <rect class="ref" x="717.4" y="246" width="16.0" height="18" rx="4"/>
+  <text class="lab" x="695.7" y="259" text-anchor="end">slow down, then refused; still refusing</text>
+  <rect class="slow" x="16" y="301" width="10" height="10" rx="2"/>
+  <text class="ax" x="31" y="310">Asked to slow down (429)</text>
+  <rect class="ref" x="225.8" y="301" width="10" height="10" rx="2"/>
+  <text class="ax" x="240.8" y="310">Refused (403) on every request</text>
+  <text class="s" x="16" y="334">Source: FAPD production fetch log, October 1 to December 20, 2026. Times UTC.</text>
+</svg>

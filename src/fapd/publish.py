@@ -3702,6 +3702,7 @@ _BLOG_DIR = ("docs", "devnotes")
 
 # (source filename in docs/devnotes/, url slug, publication date)
 _BLOG_POSTS = (
+    ("2026-12-20-a-door-closes-quietly.md", "nih-door", "2026-12-20"),
     ("2026-09-29-america-gov.md", "america-gov", "2026-09-29"),
     ("2026-09-28-broadening-the-sources.md", "broadening-the-sources", "2026-09-28"),
     ("2026-09-05-built-to-be-reachable.md", "reachable", "2026-09-05"),

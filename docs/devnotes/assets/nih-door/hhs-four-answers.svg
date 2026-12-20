@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="hhs-t hhs-d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="hhs-t">HHS newsrooms answer an automated reader four different ways</title>
+  <desc id="hhs-d">Within the Department of Health and Human Services, the department's own newsroom has refused FAPD since July 26, 2026 and NIH has refused it since December 18, while the CDC newsroom and FDA press announcements answer normally and two NIH email bulletins still deliver. Across the 56 agency web sources FAPD has measured, 39 are open, 5 are open in part and 12 refuse an identified automated reader.</desc>
+  <style>
+    :root { --bg:#ffffff; --fg:#191919; --muted:#666666; --grid:#e7e7e7; --axis:#c2c2c2;
+            --ok:#257de0; --slow:#f2a600; --refused:#dc3c3d; --soft:#eef3f9; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#151a20; --fg:#efefef; --muted:#9c9c9c; --grid:#303030; --axis:#474747;
+              --ok:#338ced; --slow:#d28e05; --refused:#dc3c3d; --soft:#1a2733; }
+    }
+    .bg { fill: var(--bg); }
+    .t { fill: var(--fg); font-size: 15px; font-weight: 650; }
+    .s { fill: var(--muted); font-size: 12px; }
+    .ax { fill: var(--muted); font-size: 11px; }
+    .lab { fill: var(--fg); font-size: 11.5px; }
+    .labb { fill: var(--fg); font-size: 11.5px; font-weight: 650; }
+    .grid { stroke: var(--grid); stroke-width: 1; }
+    .base { stroke: var(--axis); stroke-width: 1; }
+    .lead { stroke: var(--muted); stroke-width: 1; fill: none; }
+    .ok { fill: var(--ok); } .slow { fill: var(--slow); } .ref { fill: var(--refused); }
+    .soft { fill: var(--soft); }
+  </style>
+  <rect class="bg" x="0" y="0" width="760" height="400" rx="12"/>
+<text class="t" x="16" y="32">One department, four different answers</text><text class="s" x="16" y="52">How Department of Health and Human Services newsrooms answer an honestly identified automated reader, December 20, 2026.</text>
+  <rect class="soft" x="12" y="80" width="736" height="32" rx="6"/>
+  <rect class="ref" x="20" y="88" width="16" height="16" rx="8"/>
+  <text class="labb" x="46" y="94">HHS (the department itself)</text>
+  <text class="ax" x="46" y="107">hhs.gov newsroom</text>
+  <text class="lab" x="736" y="100" text-anchor="end">Refused since our first check, July 26</text>
+  <rect class="soft" x="12" y="120" width="736" height="32" rx="6"/>
+  <rect class="ref" x="20" y="128" width="16" height="16" rx="8"/>
+  <text class="labb" x="46" y="134">National Institutes of Health</text>
+  <text class="ax" x="46" y="147">nih.gov news releases</text>
+  <text class="lab" x="736" y="140" text-anchor="end">Refused since December 18 (open August to mid-December)</text>
+  <rect class="soft" x="12" y="160" width="736" height="32" rx="6"/>
+  <rect class="ok" x="20" y="168" width="16" height="16" rx="8"/>
+  <text class="labb" x="46" y="174">Centers for Disease Control and Prevention</text>
+  <text class="ax" x="46" y="187">cdc.gov newsroom</text>
+  <text class="lab" x="736" y="180" text-anchor="end">Open: answered normally</text>
+  <rect class="soft" x="12" y="200" width="736" height="32" rx="6"/>
+  <rect class="ok" x="20" y="208" width="16" height="16" rx="8"/>
+  <text class="labb" x="46" y="214">Food and Drug Administration</text>
+  <text class="ax" x="46" y="227">fda.gov press announcements</text>
+  <text class="lab" x="736" y="220" text-anchor="end">Open: answered normally</text>
+  <rect class="soft" x="12" y="240" width="736" height="32" rx="6"/>
+  <rect class="ok" x="20" y="248" width="16" height="16" rx="8"/>
+  <text class="labb" x="46" y="254">NIH by email</text>
+  <text class="ax" x="46" y="267">Fogarty center and Women's Health office bulletins</text>
+  <text class="lab" x="736" y="260" text-anchor="end">Still delivering by email (Fogarty, December 17)</text>
+  <text class="labb" x="16" y="302">Across the government: 56 agency web sources FAPD has measured</text>
+  <rect class="ok" x="16.0" y="312" width="505.0" height="20" rx="4"/>
+  <rect class="slow" x="523.0" y="312" width="63.0" height="20" rx="4"/>
+  <rect class="ref" x="588.0" y="312" width="154.0" height="20" rx="4"/>
+  <rect class="ok" x="16" y="343" width="10" height="10" rx="2"/>
+  <text class="lab" x="31" y="352">39 open</text>
+  <rect class="slow" x="109.5" y="343" width="10" height="10" rx="2"/>
+  <text class="lab" x="124.5" y="352">5 open in part</text>
+  <rect class="ref" x="255.5" y="343" width="10" height="10" rx="2"/>
+  <text class="lab" x="270.5" y="352">12 refuse us</text>
+  <text class="s" x="16" y="386">Open in part: feed answers, article pages or bill pages refused or challenged. Source: FAPD source registry, 2026-12-20.</text>
+</svg>

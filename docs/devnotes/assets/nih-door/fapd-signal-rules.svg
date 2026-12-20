@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-labelledby="rules-t rules-d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="rules-t">How FAPD answers a source's signals since December 20, 2026</title>
+  <desc id="rules-d">Flow diagram of FAPD's rules since December 20, 2026. One polite request, about once an hour, gets one of three kinds of answer. Answered normally (200 or 304): read it; a slowed host counts a calm poll, and three in a row halve its wait. Asked to slow down (429, or 503 with Retry-After): never retried; nothing more to that host this cycle; its polling interval doubles, up to a day, and never comes sooner than Retry-After; an alert is sent. Refused (401, 403 or 451): the first refusal sends an alert; a second in a row holds the source to one try a day until the operators decide, and no other path is tried. A robots.txt change and a return to normal are reported too.</desc>
+  <style>
+    :root { --bg:#ffffff; --fg:#191919; --muted:#666666; --grid:#e7e7e7; --axis:#c2c2c2;
+            --ok:#257de0; --slow:#f2a600; --refused:#dc3c3d; --soft:#eef3f9; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#151a20; --fg:#efefef; --muted:#9c9c9c; --grid:#303030; --axis:#474747;
+              --ok:#338ced; --slow:#d28e05; --refused:#dc3c3d; --soft:#1a2733; }
+    }
+    .bg { fill: var(--bg); }
+    .t { fill: var(--fg); font-size: 15px; font-weight: 650; }
+    .s { fill: var(--muted); font-size: 12px; }
+    .ax { fill: var(--muted); font-size: 11px; }
+    .lab { fill: var(--fg); font-size: 11.5px; }
+    .labb { fill: var(--fg); font-size: 11.5px; font-weight: 650; }
+    .grid { stroke: var(--grid); stroke-width: 1; }
+    .base { stroke: var(--axis); stroke-width: 1; }
+    .lead { stroke: var(--muted); stroke-width: 1; fill: none; }
+    .ok { fill: var(--ok); } .slow { fill: var(--slow); } .ref { fill: var(--refused); }
+    .soft { fill: var(--soft); }
+  </style>
+  <rect class="bg" x="0" y="0" width="760" height="430" rx="12"/>
+<text class="t" x="16" y="32">How FAPD now answers a source’s signals</text><text class="s" x="16" y="52">GUIDE §4, amended December 20, 2026, after NIH. Each change is logged and reaches the operators as a notice, once.</text>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+  <rect class="soft" x="16" y="180" width="150" height="60" rx="8"/>
+  <text class="labb" x="28" y="200">One polite request</text>
+  <text class="lab" x="28" y="216">about once an hour</text>
+  <rect class="ok" x="216" y="80" width="8" height="64" rx="3"/>
+  <rect class="soft" x="228" y="80" width="210" height="64" rx="8"/>
+  <text class="labb" x="240" y="100">Answered normally</text>
+  <text class="lab" x="240" y="116">200, or 304 not modified</text>
+  <rect class="soft" x="470" y="80" width="274" height="64" rx="8"/>
+  <text class="lab" x="482" y="100">Read it. A slowed host counts a calm poll;</text>
+  <text class="lab" x="482" y="116">three in a row halve the wait again.</text>
+  <path class="lead" d="M166,210 L214,112" marker-end="url(#ah)"/>
+  <path class="lead" d="M438,112 L468,112" marker-end="url(#ah)"/>
+  <rect class="slow" x="216" y="180" width="8" height="64" rx="3"/>
+  <rect class="soft" x="228" y="180" width="210" height="64" rx="8"/>
+  <text class="labb" x="240" y="200">Asked to slow down</text>
+  <text class="lab" x="240" y="216">429, or 503 with Retry-After</text>
+  <rect class="soft" x="470" y="180" width="274" height="64" rx="8"/>
+  <text class="lab" x="482" y="200">Never retried. Nothing more to that host</text>
+  <text class="lab" x="482" y="216">this cycle; its interval doubles (up to a</text>
+  <text class="lab" x="482" y="232">day), never sooner than Retry-After. Alert.</text>
+  <path class="lead" d="M166,210 L214,212" marker-end="url(#ah)"/>
+  <path class="lead" d="M438,212 L468,212" marker-end="url(#ah)"/>
+  <rect class="ref" x="216" y="280" width="8" height="64" rx="3"/>
+  <rect class="soft" x="228" y="280" width="210" height="64" rx="8"/>
+  <text class="labb" x="240" y="300">Refused</text>
+  <text class="lab" x="240" y="316">401, 403 or 451</text>
+  <rect class="soft" x="470" y="280" width="274" height="64" rx="8"/>
+  <text class="lab" x="482" y="300">First refusal: alert. Second in a row:</text>
+  <text class="lab" x="482" y="316">the source is held, one try a day, until</text>
+  <text class="lab" x="482" y="332">the operators decide. Never another path.</text>
+  <path class="lead" d="M166,210 L214,312" marker-end="url(#ah)"/>
+  <path class="lead" d="M438,312 L468,312" marker-end="url(#ah)"/>
+  <text class="lab" x="16" y="376">Also reported: a robots.txt whose answer or rules change (a warning), and a host or source back to normal.</text>
+  <text class="s" x="16" y="416">The hold lives in the client’s own record, so every process that reaches the host obeys it, the nightly finalizer included.</text>
+</svg>
