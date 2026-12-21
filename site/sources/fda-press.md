@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-18; 0 of 336 request(s) to www.fda.gov returned no content.
+**delivering** — 6 item(s) in the last 14 days; most recent 2026-12-18; 0 of 338 request(s) to www.fda.gov returned no content.
 
-This label has held since 2026-12-12T05:39:35Z (UTC) and was last re-checked 2026-12-20T04:50:31Z (UTC).
+This label has held since 2026-12-12T05:39:35Z (UTC) and was last re-checked 2026-12-21T04:56:53Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,7 +62,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -71,15 +71,15 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Items ingested | 6 in 14 days (0.43 per day) · most recent 2026-12-18 |
 | Content length | 7,654 characters average, 7,484 median (shortest 5,587, longest 9,944) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.fda.gov | 336 request(s) · 336 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fda.gov | 338 request(s) · 338 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-20T05:00:21.858+00:00 UTC.
+last answered request 2026-12-21T05:00:26.898+00:00 UTC.
 
-6 item(s) in the last 14 days; most recent 2026-12-18; 0 of 336 request(s) to www.fda.gov returned no content.
+6 item(s) in the last 14 days; most recent 2026-12-18; 0 of 338 request(s) to www.fda.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fda.gov, all time (since 2026-07-30):** 3,804 request(s) · 3,802 answered · 2 returned no content
+- **Our requests to www.fda.gov, all time (since 2026-07-30):** 3,831 request(s) · 3,829 answered · 2 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fda.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-21 | 0 | 26 | 266 |
 | 2026-11-22 | 0 | 24 | 200 |
 | 2026-11-23 | 2 | 27 | 181 |
 | 2026-11-24 | 0 | 26 | 129 |
@@ -118,7 +117,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-17 | 0 | 25 | 161 |
 | 2026-12-18 | 3 | 27 | 129 |
 | 2026-12-19 | 0 | 26 | 175 |
-| 2026-12-20 | 0 | 1 | 132 |
+| 2026-12-20 | 0 | 27 | 172 |
+| 2026-12-21 | 0 | 1 | 201 |
 
 ## Our ingestion assessment
 

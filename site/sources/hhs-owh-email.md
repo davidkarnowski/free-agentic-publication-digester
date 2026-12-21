@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-08, 12 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-08, 13 days ago (quiet past 7 days).
 
-This label has held since 2026-12-16T05:06:31Z (UTC) and was last re-checked 2026-12-20T04:50:31Z (UTC).
+This label has held since 2026-12-16T05:06:31Z (UTC) and was last re-checked 2026-12-21T04:56:53Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -74,14 +74,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-08 |
-| Content length | 90 characters average, 90 median (shortest 71, longest 110) |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-08 |
+| Content length | 71 characters average, 71 median (shortest 71, longest 71) |
 | Delivery mode | email-teaser — the bulletin carried a short teaser, not the full item |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-08 |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-08 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-08, 12 days ago (quiet past 7 days).
+Most recent item 2026-12-08, 13 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-21 | 0 |
 | 2026-11-22 | 0 |
 | 2026-11-23 | 0 |
 | 2026-11-24 | 0 |
@@ -123,6 +122,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-18 | 0 |
 | 2026-12-19 | 0 |
 | 2026-12-20 | 0 |
+| 2026-12-21 | 0 |
 
 ## Our ingestion assessment
 

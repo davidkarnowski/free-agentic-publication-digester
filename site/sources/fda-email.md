@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 28 item(s) in the last 14 days; most recent 2026-12-18, delivered by email.
+**delivering** — 24 item(s) in the last 14 days; most recent 2026-12-18, delivered by email.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-20T04:50:31Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-21T04:56:53Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -73,14 +73,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 28 in 14 days (2.0 per day) · most recent 2026-12-18 |
-| Content length | 2,086 characters average, 1,761 median (shortest 510, longest 5,735) |
+| Items ingested | 24 in 14 days (1.71 per day) · most recent 2026-12-18 |
+| Content length | 2,117 characters average, 1,959 median (shortest 510, longest 5,735) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 30 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-18 |
+| Mailbox | 26 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-18 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-28 item(s) in the last 14 days; most recent 2026-12-18, delivered by email.
+24 item(s) in the last 14 days; most recent 2026-12-18, delivered by email.
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-21 | 0 |
 | 2026-11-22 | 0 |
 | 2026-11-23 | 7 |
 | 2026-11-24 | 2 |
@@ -122,6 +121,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-18 | 3 |
 | 2026-12-19 | 0 |
 | 2026-12-20 | 0 |
+| 2026-12-21 | 0 |
 
 ## Our ingestion assessment
 

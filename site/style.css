@@ -889,6 +889,10 @@ h2.filter-lead {
 }
 .post blockquote p { margin: 0.5rem 0; }
 .post blockquote em { color: var(--muted); }
+/* Every image in a post opens at full size (operator, 2026-12-20): the
+   image is a link to its own file, no script needed. */
+.post a.img-full { display: inline-block; cursor: zoom-in; }
+.post a.img-full img { display: block; }
 .post blockquote strong { color: var(--accent); }
 .post ul, .post ol { margin: 0 0 1.15rem; padding-left: 1.4rem; }
 .post li { margin: 0.4rem 0; }
