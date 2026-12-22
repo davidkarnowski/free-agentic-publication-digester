@@ -74,7 +74,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nih.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-22 | 0 | 25 | 207 |
 | 2026-11-23 | 0 | 25 | 223 |
 | 2026-11-24 | 1 | 27 | 194 |
 | 2026-11-25 | 0 | 27 | 221 |
@@ -104,6 +103,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-19 | 0 | 25 | 81 |
 | 2026-12-20 | 0 | 11 | 77 |
 | 2026-12-21 | 0 | 0 | — |
+| 2026-12-22 | 0 | 0 | — |
 
 ## Our ingestion assessment
 

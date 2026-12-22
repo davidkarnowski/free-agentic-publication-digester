@@ -6,7 +6,7 @@
 
 # Justice Press Releases
 
-active · ingestion health: delivering · Executive · Tier 1 · RSS feed · Department of Justice
+active · ingestion health: degraded · Executive · Tier 1 · RSS feed · Department of Justice
 
 Official site: https://www.justice.gov/news · All sources: [sources.md](../sources.md)
 
@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 665 item(s) in the last 14 days; most recent 2026-12-19; 6 of 332 request(s) to www.justice.gov returned no content.
+**degraded** — The collector for this source has recorded 3 consecutive failed cycles (threshold 3).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-21T04:56:53Z (UTC).
+This label has held since 2026-12-22T01:37:32Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,25 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · no items ingested
+Last 24 hours: 16 request(s) (14 answered, 2 returned no content) · 14 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 665 in 14 days (47.5 per day) · most recent 2026-12-19 |
-| Content length | 322 characters average, 316 median (shortest 27, longest 1,525) |
+| Items ingested | 606 in 14 days (43.29 per day) · most recent 2026-12-21 |
+| Content length | 321 characters average, 317 median (shortest 27, longest 1,525) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.justice.gov | 332 request(s) · 326 answered · 6 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.8% returned no content |
+| Our requests to www.justice.gov | 323 request(s) · 315 answered · 8 declined (4xx) · 0 server declined (5xx) · 0 no response — 2.5% returned no content |
+| Collector | 3 consecutive cycle(s) ended in an error; last completed cycle 2026-12-21T18:01:31Z |
 
-last answered request 2026-12-21T05:00:24.418+00:00 UTC.
+last answered request 2026-12-21T18:01:25.458+00:00 UTC.
 
-665 item(s) in the last 14 days; most recent 2026-12-19; 6 of 332 request(s) to www.justice.gov returned no content.
+The collector for this source has recorded 3 consecutive failed cycles (threshold 3).
 
 ### All time
 
-- **Our requests to www.justice.gov, all time (since 2026-07-30):** 3,787 request(s) · 3,713 answered · 74 returned no content
+- **Our requests to www.justice.gov, all time (since 2026-07-30):** 3,803 request(s) · 3,727 answered · 76 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +97,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.justice.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-22 | 0 | 24 | 226 |
 | 2026-11-23 | 76 | 25 | 629 |
 | 2026-11-24 | 34 | 29 | 235 |
 | 2026-11-25 | 46 | 26 | 267 |
@@ -125,12 +125,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-18 | 56 | 25 | 432 |
 | 2026-12-19 | 8 | 25 | 282 |
 | 2026-12-20 | 0 | 27 | 328 |
-| 2026-12-21 | 0 | 1 | 376 |
+| 2026-12-21 | 14 | 17 | 380 |
+| 2026-12-22 | 0 | 0 | — |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-This source is measured in feed-only delivery mode, which the registry describes as the feed's own summary, since the source publishes no more than that through this channel. Over the 14-day window we recorded 416 items, about 30 per day, with a mean of 315 characters (median 304, range 35 to 1,054). Daily activity shows 35 items on 2026-11-30, 72 on 2026-12-01, 50 on 2026-12-02, 48 on 2026-12-03, 28 on 2026-12-04, and none on 2026-12-05. The most recent item is dated 2026-12-04. The www.justice.gov host returned no content for 7.3 percent of attempts (24 of 330). The registry notes record a 404 on a stale feed path on 2026-07-26, and challenge interstitial pages returned in place of article content during sustained article fetching on 2026-07-28. Challenge URLs are not followed, and article fetching has not been continued since then. The registry notes also record a 25-item feed depth as a limit on heavy publication days. Compared with the 2026-11-05 assessment (587 items, about 42 per day, mean 323 characters, host failure rate 6.0 percent, last item 2026-11-04), the item count and daily rate are lower, the mean size is slightly lower, the host failure rate is higher, and the last item date has advanced.
+This source is measured in feed-only delivery mode, delivering the feed's own summaries because the publisher provides no further content through this channel. Over the 14-day observation window, we recorded 606 items at an average rate of approximately 43 items per day. Measured character counts average 321, with a median of 317 and a range from 27 to 1,525 characters. Daily activity varies, with notable item counts on business days and lower counts on weekends, alongside occasional hourly request failures. The www.justice.gov host recorded a fetch error rate of 2.5 percent across 323 attempts. Registry notes document a 404 response on a stale feed path during initial probing on 2026-07-26, and Akamai challenge interstitials returned during sustained article crawling on 2026-07-28, which led to adopting the current feed-only posture. The collector currently reports three consecutive failed cycles, resulting in a degraded health status. Compared with the previous assessment on 2026-12-06, total item volume and daily rate have increased, the host error rate has decreased from 7.3 percent, the last item date has advanced to 2026-12-21, and the health status has transitioned to degraded due to consecutive collection errors.
 
-_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-22 by gemini-2.5-flash, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

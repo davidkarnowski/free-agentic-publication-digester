@@ -14,13 +14,13 @@ An automated, citation-bound, opinion-agnostic daily digest of official United S
 
 ## The last 7 days
 
+- [Daily Digest — 2026-12-21](2026-12-21.md) — The executive and regulatory picture includes 14 final rules, 10 proposed rules, 1 presidential proclamation, 93 federal register notices, 168 agency press releases, and 1 agency advisory.
 - [Daily Digest — 2026-12-20](2026-12-20.md) — The digest carries Senate floor proceedings and 10 recorded votes, all taken in the Senate.
 - [Daily Digest — 2026-12-19](2026-12-19.md) — The digest carries 135 Senate Congressional Record items.
 - [Daily Digest — 2026-12-18](2026-12-18.md) — On the floor, the House considered the President's veto message, dated December 16, on H.R. 185, the Epstein Files Transparency Act II, and Senate messages report that the House passed the bill on reconsideration by a two-thirds vote.
 - [Daily Digest — 2026-12-17](2026-12-17.md) — The digest records three roll call votes and carries 15 enrolled measures.
 - [Daily Digest — 2026-12-16](2026-12-16.md) — The House recorded several close votes.
 - [Daily Digest — 2026-12-15](2026-12-15.md) — The House agreed to H. Res. 1697, concurring in Senate amendments to H.R. 2290 with further amendments, by 358 to 6 (Roll No. 356).
-- [Daily Digest — 2026-12-14](2026-12-14.md) — The digest carries one recorded roll-call vote, one bill introduced in the House, and one bill received in the Senate.
 
 ## Earlier days
 

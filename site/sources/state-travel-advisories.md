@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-18; 0 of 332 request(s) to travel.state.gov returned no content.
+**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-21; 0 of 331 request(s) to travel.state.gov returned no content.
 
-This label has held since 2026-12-11T13:17:03Z (UTC) and was last re-checked 2026-12-21T04:56:53Z (UTC).
+This label has held since 2026-12-11T13:17:03Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -63,24 +63,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 28 request(s) (28 answered, 0 returned no content) · no items ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-18 |
-| Content length | 1,877 characters average, 1,777 median (shortest 881, longest 2,973) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-21 |
+| Content length | 2,151 characters average, 2,375 median (shortest 881, longest 2,973) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to travel.state.gov | 332 request(s) · 332 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to travel.state.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-21T05:00:24.386+00:00 UTC.
+last answered request 2026-12-22T05:01:27.947+00:00 UTC.
 
-3 item(s) in the last 14 days; most recent 2026-12-18; 0 of 332 request(s) to travel.state.gov returned no content.
+4 item(s) in the last 14 days; most recent 2026-12-21; 0 of 331 request(s) to travel.state.gov returned no content.
 
 ### All time
 
-- **Our requests to travel.state.gov, all time (since 2026-10-05):** 1,930 request(s) · 1,929 answered · 1 returned no content
+- **Our requests to travel.state.gov, all time (since 2026-10-05):** 1,954 request(s) · 1,953 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to travel.state.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-22 | 0 | 25 | 321 |
 | 2026-11-23 | 2 | 25 | 286 |
 | 2026-11-24 | 2 | 25 | 251 |
 | 2026-11-25 | 0 | 27 | 288 |
@@ -119,7 +118,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-18 | 1 | 25 | 237 |
 | 2026-12-19 | 0 | 25 | 263 |
 | 2026-12-20 | 0 | 28 | 260 |
-| 2026-12-21 | 0 | 1 | 339 |
+| 2026-12-21 | 1 | 24 | 299 |
+| 2026-12-22 | 0 | 1 | 231 |
 
 ## Our ingestion assessment
 

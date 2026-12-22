@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 55 item(s) in the last 14 days; most recent 2026-12-18; 0 of 389 request(s) to www.cisa.gov returned no content.
+**delivering** — 46 item(s) in the last 14 days; most recent 2026-12-18; 0 of 379 request(s) to www.cisa.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-21T04:56:53Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 28 request(s) (28 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 55 in 14 days (3.93 per day) · most recent 2026-12-18 |
-| Content length | 41,322 characters average, 9,835 median (shortest 4,277, longest 1,070,721) |
+| Items ingested | 46 in 14 days (3.29 per day) · most recent 2026-12-18 |
+| Content length | 42,965 characters average, 9,262 median (shortest 4,277, longest 1,070,721) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.cisa.gov | 389 request(s) · 389 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.cisa.gov | 379 request(s) · 379 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-21T05:00:28.060+00:00 UTC.
+last answered request 2026-12-22T05:01:29.581+00:00 UTC.
 
-55 item(s) in the last 14 days; most recent 2026-12-18; 0 of 389 request(s) to www.cisa.gov returned no content.
+46 item(s) in the last 14 days; most recent 2026-12-18; 0 of 379 request(s) to www.cisa.gov returned no content.
 
 ### All time
 
-- **Our requests to www.cisa.gov, all time (since 2026-07-30):** 4,107 request(s) · 4,073 answered · 34 returned no content
+- **Our requests to www.cisa.gov, all time (since 2026-07-30):** 4,132 request(s) · 4,098 answered · 34 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.cisa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-22 | 0 | 25 | 141 |
 | 2026-11-23 | 1 | 26 | 136 |
 | 2026-11-24 | 4 | 30 | 93 |
 | 2026-11-25 | 1 | 28 | 139 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-18 | 1 | 26 | 134 |
 | 2026-12-19 | 0 | 25 | 168 |
 | 2026-12-20 | 0 | 28 | 187 |
-| 2026-12-21 | 0 | 1 | 225 |
+| 2026-12-21 | 0 | 25 | 203 |
+| 2026-12-22 | 0 | 1 | 195 |
 
 ## Our ingestion assessment
 

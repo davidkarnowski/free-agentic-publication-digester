@@ -6,7 +6,7 @@
 
 # Agricultural Marketing Service (email)
 
-planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Agriculture, Agricultural Marketing Service
+planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Agriculture, Agricultural Marketing Service
 
 Official site: https://www.ams.usda.gov/ · All sources: [sources.md](../sources.md)
 
@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-30, 21 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
 
-This label has held since 2026-12-08T05:11:30Z (UTC) and was last re-checked 2026-12-21T04:56:53Z (UTC).
+This label has held since 2026-12-21T16:15:20Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,18 +66,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-11-30 |
-| Mailbox | no message from this sender in the last 14 days |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-21 |
+| Content length | 1,677 characters average, 1,677 median (shortest 1,677, longest 1,677) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-30, 21 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
 
 ### All time
 
@@ -89,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-22 | 0 |
 | 2026-11-23 | 0 |
 | 2026-11-24 | 0 |
 | 2026-11-25 | 0 |
@@ -118,12 +119,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-18 | 0 |
 | 2026-12-19 | 0 |
 | 2026-12-20 | 0 |
-| 2026-12-21 | 0 |
+| 2026-12-21 | 1 |
+| 2026-12-22 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Agricultural Marketing Service bulletins by email from usdaams@public.govdelivery.com through the email adapter. Each message carries the full text and is DKIM verified and archived. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The registry status is planned at tier 3, and the Gate-3 coverage evaluation is pending the first ingested bulletins. The 14-day window holds one item, dated 2026-11-30 and measuring 7,038 characters, a rate of 0.07 per day. The mailbox records one message and one bulletin, with no errors, administrative messages, or refused deliveries, and the collector reports no consecutive errors. The most recent item is 9 days old, so health reads quiet. Since the 2026-12-01 assessment, the item count, item date, measured length, and mailbox counts are unchanged. Health is the only change, moving from delivering to quiet.
+We ingest Agricultural Marketing Service bulletins via email from usdaams@public.govdelivery.com using the email adapter, capturing raw RFC-5322 messages with DKIM verification and archiving. Delivery mode is email-full, meaning bulletins carry the complete item text. Registration on 2026-09-26 initiated ingestion from the subsequent poll without backfilling prior notices. Over the 14-day window, the source delivered one item on 2026-12-21, measuring 1,677 characters, maintaining an average rate of 0.07 items per day. Mailbox statistics record a single bulletin with zero administrative messages, errors, or refused deliveries, and the collector reports zero consecutive errors. The health status reads delivering, reflecting the recent message receipt within the window. Compared with the previous assessment on 2026-12-09, the item date has advanced from 2011-11-30 to 2026-12-21, item length has changed from 7,038 to 1,677 characters, and health has moved from quiet to delivering based on the new arrival.
 
-_Model-written assessment of our own ingestion, generated 2026-12-09 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-22 by gemini-2.5-flash, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
