@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-14, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-14, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-24T21:28:10Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
+This label has held since 2026-12-22T05:12:59Z (UTC) and was last re-checked 2026-12-23T04:53:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -75,7 +75,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-14, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-14, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -87,7 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-23 | 0 |
 | 2026-11-24 | 1 |
 | 2026-11-25 | 0 |
 | 2026-11-26 | 0 |
@@ -117,11 +116,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-20 | 0 |
 | 2026-12-21 | 0 |
 | 2026-12-22 | 0 |
+| 2026-12-23 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest PBGC Updates through email bulletins delivered to the project mailbox from pbgc@subscriptions.pbgc.gov. The bulletins are ingested by the email adapter with full item text and DKIM verification, and the subscription was confirmed on 2026-07-29. In the current 14-day window, one item was recorded on 2026-11-24, resulting in a delivering health status and a rate of 0.07 items per day, with an average length of 1,506 characters. The mailbox has received a total of two bulletins, with the last message delivered on 2026-11-24. No administrative messages, errors, or refused deliveries have been observed. Compared to the 2026-11-04 assessment, which reported one item delivered on 2026-10-26 and a quiet health status, the current assessment reflects a newer item and a change in health status to delivering.
+We ingest PBGC Updates from subscription bulletins sent by pbgc@subscriptions.pbgc.gov to the project mailbox, through the email adapter with raw capture and DKIM verification. Delivery mode is recorded as email-full, meaning each bulletin carries full item text. The subscription was confirmed 2026-07-29, and the registry status reads planned, with a note that activation was to occur on the first parsed bulletin. The one bulletin in the measured window is 4,242 characters and is dated 2026-12-14, nine days before measurement; the window rate is 0.07 per day. Health reads quiet because the item is past the seven-day threshold. The mailbox counts show one message, one bulletin, zero administrative messages, zero errors, and zero refused deliveries, with the last message received 2026-12-14. Registry notes record that the signup URL is not recorded, because an address inferred from the sender did not resolve. Compared with the 2026-11-25 assessment, which recorded one item dated 2026-11-24 averaging 1,506 characters, health moved from delivering to quiet and the most recent date moved to 2026-12-14. That assessment reported two bulletins in total on the mailbox, while the current mailbox counts show one message, and we cannot reconcile the two counts from the measured data.
 
-_Model-written assessment of our own ingestion, generated 2026-11-25 by gemini-2.5-flash, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-23 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

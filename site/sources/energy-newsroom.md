@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 11 item(s) in the last 14 days; most recent 2026-12-19; 2 of 333 request(s) to www.energy.gov returned no content.
+**delivering** — 11 item(s) in the last 14 days; most recent 2026-12-22; 2 of 333 request(s) to www.energy.gov returned no content.
 
-This label has held since 2026-11-07T17:46:27Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
+This label has held since 2026-11-07T17:46:27Z (UTC) and was last re-checked 2026-12-23T04:53:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,24 +67,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 11 in 14 days (0.79 per day) · most recent 2026-12-19 |
-| Content length | 163 characters average, 165 median (shortest 84, longest 211) |
+| Items ingested | 11 in 14 days (0.79 per day) · most recent 2026-12-22 |
+| Content length | 168 characters average, 165 median (shortest 84, longest 259) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.energy.gov | 333 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 2 no response — 0.6% returned no content |
 
-last answered request 2026-12-22T05:01:27.812+00:00 UTC.
+last answered request 2026-12-23T05:00:15.379+00:00 UTC.
 
-11 item(s) in the last 14 days; most recent 2026-12-19; 2 of 333 request(s) to www.energy.gov returned no content.
+11 item(s) in the last 14 days; most recent 2026-12-22; 2 of 333 request(s) to www.energy.gov returned no content.
 
 ### All time
 
-- **Our requests to www.energy.gov, all time (since 2026-09-28):** 2,149 request(s) · 2,147 answered · 2 returned no content
+- **Our requests to www.energy.gov, all time (since 2026-09-28):** 2,174 request(s) · 2,172 answered · 2 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.energy.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-23 | 1 | 25 | 101 |
 | 2026-11-24 | 3 | 26 | 70 |
 | 2026-11-25 | 0 | 26 | 101 |
 | 2026-11-26 | 0 | 25 | 88 |
@@ -123,7 +122,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-19 | 3 | 26 | 94 |
 | 2026-12-20 | 0 | 27 | 92 |
 | 2026-12-21 | 0 | 25 | 84 |
-| 2026-12-22 | 0 | 1 | 91 |
+| 2026-12-22 | 1 | 25 | 846 |
+| 2026-12-23 | 0 | 1 | 341 |
 
 ## Our ingestion assessment
 

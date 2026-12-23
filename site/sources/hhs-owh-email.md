@@ -6,7 +6,7 @@
 
 # HHS Office on Women's Health (email)
 
-planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Health and Human Services, Office on Women's Health
+planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Health and Human Services, Office on Women's Health
 
 Official site: https://womenshealth.gov/ · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-08, 14 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-22, delivered by email.
 
-This label has held since 2026-12-16T05:06:31Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
+This label has held since 2026-12-22T19:31:41Z (UTC) and was last re-checked 2026-12-23T04:53:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,18 +68,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-12-08 |
-| Mailbox | no message from this sender in the last 14 days |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-22 |
+| Content length | 167 characters average, 167 median (shortest 167, longest 167) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-22 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-08, 14 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-22, delivered by email.
 
 ### All time
 
@@ -91,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-23 | 0 |
 | 2026-11-24 | 0 |
 | 2026-11-25 | 0 |
 | 2026-11-26 | 0 |
@@ -120,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-19 | 0 |
 | 2026-12-20 | 0 |
 | 2026-12-21 | 0 |
-| 2026-12-22 | 0 |
+| 2026-12-22 | 1 |
+| 2026-12-23 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest HHS Office on Women's Health bulletins sent by owh@service.govdelivery.com through the email adapter, which captures raw messages and verifies DKIM before parsing. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending first ingested bulletins. The registry notes do not record an incident. Over the 14-day window we recorded three items at 0.21 per day, with the most recent dated 2026-12-08, and no items were recorded in the last 24 hours. Item text averaged 116 characters (median 110, range 71 to 167). Delivery mode is recorded as email-teaser, meaning the bulletin carried a short teaser rather than the full item. The mailbox holds three bulletins and three messages, last received 2026-12-08 at 16:02:07 UTC, with zero errors and zero refused messages. Health reads quiet, as the most recent item is 9 days old. Compared with the 2026-12-03 assessment, which recorded one item dated 2026-12-02 at 207 characters in email-full mode with health reading delivering, the window now holds three items, the average length is 116 characters, the delivery mode reads teaser, and health has changed to quiet.
+We ingest HHS Office on Women's Health bulletins sent by owh@service.govdelivery.com through the email adapter, which captures raw messages and verifies DKIM before parsing. The subscription was registered 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending the first ingested bulletins. Registry notes do not record an incident. Delivery mode is recorded as email-full. The 14-day window holds one bulletin, 167 characters, at a rate of 0.07 per day, dated 2026-12-22 and received at 19:30:31 UTC. The mailbox shows one message, one bulletin, zero errors, and zero refused messages. Health reads delivering. Compared with the 2026-12-17 assessment, which recorded three items at 0.21 per day with the most recent dated 2026-12-08, averaging 116 characters in email-teaser mode, the window count fell from 3 to 1, the rate fell from 0.21 to 0.07 per day, the average length rose from 116 to 167 characters, the delivery mode changed from teaser to full, the most recent date moved to 2026-12-22, and health changed from quiet to delivering. The mailbox bulletin count in the current measurement is one, while the previous assessment reported three, and we cannot reconcile the two counts from the measured data.
 
-_Model-written assessment of our own ingestion, generated 2026-12-17 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-23 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

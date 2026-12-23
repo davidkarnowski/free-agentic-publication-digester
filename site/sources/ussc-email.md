@@ -6,7 +6,7 @@
 
 # Sentencing Commission News (email)
 
-planned · ingestion health: quiet · Judicial · Tier 2 · email bulletin · U.S. Sentencing Commission
+planned · ingestion health: delivering · Judicial · Tier 2 · email bulletin · U.S. Sentencing Commission
 
 Official site: https://www.ussc.gov/topic/news · All sources: [sources.md](../sources.md)
 
@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-14, 8 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-22, delivered by email.
 
-This label has held since 2026-12-10T19:18:48Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
+This label has held since 2026-12-22T21:05:04Z (UTC) and was last re-checked 2026-12-23T04:53:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,20 +69,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-14 |
-| Content length | 504 characters average, 504 median (shortest 276, longest 732) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-22 |
+| Content length | 1,073 characters average, 732 median (shortest 276, longest 2,210) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-14 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-22 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-14, 8 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-22, delivered by email.
 
 ### All time
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-23 | 0 |
 | 2026-11-24 | 0 |
 | 2026-11-25 | 0 |
 | 2026-11-26 | 0 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-19 | 0 |
 | 2026-12-20 | 0 |
 | 2026-12-21 | 0 |
-| 2026-12-22 | 0 |
+| 2026-12-22 | 1 |
+| 2026-12-23 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Sentencing Commission News from subscription bulletins sent by ussc@public.govdelivery.com to the project mailbox, in full-text delivery mode, through the email adapter with raw capture and DKIM verification. The subscription was confirmed 2026-07-29. The registry status reads planned, and the registry notes say activation was to occur on the first parsed bulletin; our measured statistics show bulletins ingested. Over the 14-day window we recorded one bulletin of 732 characters, a rate of 0.07 per day, dated 2026-12-10 and received at 19:06:19 UTC. The mailbox shows one message, one bulletin, zero errors, and zero refused deliveries. Health reads delivering. The signup URL is not recorded, because an address inferred from the sender did not resolve when checked. The registry notes record that the sibling RSS feed ussc-news was reachable but empty at probe. Compared with the 2026-11-28 assessment, which recorded one bulletin of 912 characters dated 2026-11-19 with health reading quiet, the bulletin's date has moved to 2026-12-10, its length is now 732 characters, and health has moved to delivering.
+We ingest Sentencing Commission News from subscription bulletins sent by ussc@public.govdelivery.com to the project mailbox, through the email adapter with raw capture and DKIM verification. Delivery mode is recorded as email-full. The subscription was confirmed 2026-07-29. The registry status reads planned, and the registry notes say activation was to occur on the first parsed bulletin; the measured statistics show bulletins ingested. Bulletins average 1,073 characters (median 732, range 276 to 2,210). The 14-day window holds 3 bulletins at 0.21 per day, with the most recent dated 2026-12-22 and received at 21:02:58 UTC. The mailbox shows three messages, three bulletins, zero administrative messages, zero errors, and zero refused deliveries. Health reads delivering. The signup URL is not recorded, because an address inferred from the sender did not resolve. Registry notes record that the sibling RSS source ussc-news was reachable but empty at probe. Compared with the 2026-12-11 assessment, which recorded one bulletin of 732 characters dated 2026-12-10, the window count rose from 1 to 3, the rate rose from 0.07 to 0.21 per day, the most recent date moved to 2026-12-22, and the mailbox message count rose from 1 to 3.
 
-_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-23 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

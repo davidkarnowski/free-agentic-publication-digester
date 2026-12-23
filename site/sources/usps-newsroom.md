@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-21; 0 of 331 request(s) to about.usps.com returned no content.
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-21; 0 of 330 request(s) to about.usps.com returned no content.
 
-This label has held since 2026-10-30T19:01:08Z (UTC) and was last re-checked 2026-12-22T04:56:37Z (UTC).
+This label has held since 2026-10-30T19:01:08Z (UTC) and was last re-checked 2026-12-23T04:53:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -63,24 +63,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-21 |
-| Content length | 351 characters average, 361 median (shortest 198, longest 511) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-21 |
+| Content length | 434 characters average, 429 median (shortest 361, longest 511) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to about.usps.com | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to about.usps.com | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-22T05:01:28.808+00:00 UTC.
+last answered request 2026-12-23T05:00:17.236+00:00 UTC.
 
-5 item(s) in the last 14 days; most recent 2026-12-21; 0 of 331 request(s) to about.usps.com returned no content.
+3 item(s) in the last 14 days; most recent 2026-12-21; 0 of 330 request(s) to about.usps.com returned no content.
 
 ### All time
 
-- **Our requests to about.usps.com, all time (since 2026-08-01):** 3,771 request(s) · 3,770 answered · 1 returned no content
+- **Our requests to about.usps.com, all time (since 2026-08-01):** 3,795 request(s) · 3,794 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to about.usps.com | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-23 | 0 | 25 | 248 |
 | 2026-11-24 | 1 | 26 | 112 |
 | 2026-11-25 | 0 | 26 | 196 |
 | 2026-11-26 | 0 | 25 | 164 |
@@ -119,7 +118,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-19 | 0 | 25 | 194 |
 | 2026-12-20 | 0 | 27 | 303 |
 | 2026-12-21 | 1 | 26 | 219 |
-| 2026-12-22 | 0 | 1 | 174 |
+| 2026-12-22 | 0 | 24 | 378 |
+| 2026-12-23 | 0 | 1 | 227 |
 
 ## Our ingestion assessment
 
