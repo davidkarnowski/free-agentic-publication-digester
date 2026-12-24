@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-15, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-15, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-15T18:42:06Z (UTC) and was last re-checked 2026-12-23T04:53:51Z (UTC).
+This label has held since 2026-12-23T05:11:51Z (UTC) and was last re-checked 2026-12-24T04:52:23Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -81,7 +81,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-15, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-15, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-24 | 0 |
 | 2026-11-25 | 0 |
 | 2026-11-26 | 0 |
 | 2026-11-27 | 2 |
@@ -123,11 +122,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-21 | 0 |
 | 2026-12-22 | 0 |
 | 2026-12-23 | 0 |
+| 2026-12-24 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest DOT Inspector General bulletins by email into the project mailbox, from news@updates.oig.dot.gov, with the full item text carried in each bulletin. Messages are captured as raw RFC-5322 and DKIM-verified and archived. The subscription was confirmed through the publisher's signup flow and registered on 2026-09-26; bulletins observed before registration were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is recorded as pending the first ingested bulletins. Over the 14-day window we recorded one item, a rate of 0.07 per day, dated 2026-12-15, measuring 1,924 characters. The mailbox shows one message and one bulletin, with no errors and no refused or administrative messages, last received 2026-12-15T18:37:21Z. Health reads delivering, and the registry notes record no delivery incident. Since the previous assessment dated 2026-12-10, the window count has fallen from three items to one, the most recent item date has moved from 2026-12-01 to 2026-12-15, and health has changed from quiet to delivering. The measured length range has narrowed to the single item's 1,924 characters, from the earlier 1,721 to 3,432.
+We ingest DOT Inspector General bulletins by email into the project mailbox, from news@updates.oig.dot.gov, with the full item text carried in each bulletin. Messages are captured as raw RFC-5322, DKIM-verified, and archived. The subscription was confirmed through the publisher's signup flow and registered on 2026-09-26; bulletins received before registration were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending the first ingested bulletins. Over the 14-day window we recorded one item, a rate of 0.07 per day, dated 2026-12-15 and measuring 1,924 characters. The mailbox shows one message and one bulletin, with no errors and no refused or administrative messages, last received 2026-12-15T18:37:21Z. Health is reported as quiet, with the most recent item 9 days old, and the registry notes record no delivery incident. Since the previous assessment, health has moved from delivering to quiet, while the most recent item date (2026-12-15), the window count of one item, and the 1,924-character length are unchanged.
 
-_Model-written assessment of our own ingestion, generated 2026-12-16 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-24 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

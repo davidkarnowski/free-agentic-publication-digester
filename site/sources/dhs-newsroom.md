@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 29 item(s) in the last 14 days; most recent 2026-12-22; 0 of 331 request(s) to www.dhs.gov returned no content.
+**delivering** — 31 item(s) in the last 14 days; most recent 2026-12-23; 0 of 331 request(s) to www.dhs.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-23T04:53:51Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-24T04:52:23Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,24 +67,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 5 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 29 in 14 days (2.07 per day) · most recent 2026-12-22 |
-| Content length | 380 characters average, 384 median (shortest 238, longest 564) |
+| Items ingested | 31 in 14 days (2.21 per day) · most recent 2026-12-23 |
+| Content length | 396 characters average, 389 median (shortest 238, longest 564) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.dhs.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-23T05:00:15.647+00:00 UTC.
+last answered request 2026-12-24T05:00:13.781+00:00 UTC.
 
-29 item(s) in the last 14 days; most recent 2026-12-22; 0 of 331 request(s) to www.dhs.gov returned no content.
+31 item(s) in the last 14 days; most recent 2026-12-23; 0 of 331 request(s) to www.dhs.gov returned no content.
 
 ### All time
 
-- **Our requests to www.dhs.gov, all time (since 2026-08-01):** 3,796 request(s) · 3,762 answered · 34 returned no content
+- **Our requests to www.dhs.gov, all time (since 2026-08-01):** 3,821 request(s) · 3,787 answered · 34 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.dhs.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-24 | 4 | 26 | 277 |
 | 2026-11-25 | 4 | 27 | 337 |
 | 2026-11-26 | 0 | 24 | 329 |
 | 2026-11-27 | 1 | 26 | 460 |
@@ -123,7 +122,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-20 | 0 | 27 | 297 |
 | 2026-12-21 | 2 | 25 | 363 |
 | 2026-12-22 | 1 | 25 | 405 |
-| 2026-12-23 | 0 | 1 | 616 |
+| 2026-12-23 | 5 | 25 | 339 |
+| 2026-12-24 | 0 | 1 | 623 |
 
 ## Our ingestion assessment
 
