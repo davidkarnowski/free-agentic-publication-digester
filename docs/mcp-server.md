@@ -376,5 +376,5 @@ own governance allows an endpoint at all.
   `get_digest` gains `section` (an enum of the digest's blocks, sliced
   verbatim by heading); the instructions and two descriptions say which
   surface answers which question, and the agents page carries a
-  "Which tool answers which question" table. Package 0.3.0. Registry
+  "Which tool answers which question" table. Package 0.3.1. Registry
   re-published as 2.0.0 by the operator after the deploy.

@@ -130,6 +130,16 @@ def test_json_cache_is_used_between_calls(store, manifest):
     assert len(store._cache) == 1  # same file, same key
 
 
+def test_json_cache_keeps_one_copy_of_a_rewritten_file(store, manifest):
+    # A file regenerated all day must not leave its old parsed copies behind:
+    # keyed by mtime, sixteen of them once filled a small memory limit.
+    path = store.root / "index.json"
+    for i in range(1, 6):
+        os.utime(path, ns=(i * 10**9, i * 10**9))
+        call(store, manifest, "get_meta")
+        assert len(store._cache) == 1
+
+
 def test_truncation_is_disclosed(store, manifest):
     out = call(store, manifest, "get_big")  # limit 5000 > max_result_bytes 65536 allows
     s = out.structured

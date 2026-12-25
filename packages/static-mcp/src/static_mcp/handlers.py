@@ -13,7 +13,9 @@ read-only. File access — the security core — is :meth:`Store.resolve`:
 4. require a regular file no larger than ``max_file_bytes``;
 5. read bytes, decode UTF-8 (JSON via ``json.loads``); a failure is a tool
    error naming nothing but the tool;
-6. parsed JSON is cached by ``(path, st_mtime_ns, st_size)`` in a small LRU.
+6. parsed JSON is cached per path in a small LRU, valid while ``(st_mtime_ns,
+   st_size)`` is unchanged; a rewritten file replaces its entry, so a file that
+   is regenerated all day never holds more than one parsed copy.
 
 Truncation is never silent: a paged result that would exceed
 ``max_result_bytes`` shrinks its page and says so; an unpaged result over
@@ -83,7 +85,7 @@ class Store:
     def __init__(self, root: str | Path, limits: Limits, *, cache_size: int = 16) -> None:
         self.root = Path(root).resolve()
         self.limits = limits
-        self._cache: OrderedDict[tuple[str, int, int], Any] = OrderedDict()
+        self._cache: OrderedDict[str, tuple[tuple[int, int], Any]] = OrderedDict()
         self._cache_size = cache_size
         self._lock = threading.Lock()
 
@@ -116,17 +118,21 @@ class Store:
     def read_json(self, rel: str) -> Any:
         path = self.resolve(rel)
         st = path.stat()
-        key = (str(path), st.st_mtime_ns, st.st_size)
+        key, stamp = str(path), (st.st_mtime_ns, st.st_size)
         with self._lock:
-            if key in self._cache:
+            hit = self._cache.get(key)
+            if hit is not None and hit[0] == stamp:
                 self._cache.move_to_end(key)
-                return self._cache[key]
+                return hit[1]
+            # Drop a stale copy before parsing, so old and new never coexist.
+            self._cache.pop(key, None)
+            del hit
         try:
             value = json.loads(path.read_bytes().decode("utf-8", "strict"))
         except (UnicodeDecodeError, ValueError, RecursionError):
             raise NotText(rel)
         with self._lock:
-            self._cache[key] = value
+            self._cache[key] = (stamp, value)
             self._cache.move_to_end(key)
             while len(self._cache) > self._cache_size:
                 self._cache.popitem(last=False)
