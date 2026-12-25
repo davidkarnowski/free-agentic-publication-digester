@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-16, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-16, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T22:51:59Z (UTC) and was last re-checked 2026-12-24T04:52:23Z (UTC).
+This label has held since 2026-12-24T05:11:25Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -79,7 +79,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-16, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-16, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-25 | 0 |
 | 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
@@ -121,11 +120,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-22 | 0 |
 | 2026-12-23 | 0 |
 | 2026-12-24 | 0 |
+| 2026-12-25 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest National Institute of Food and Agriculture bulletins sent by usda.nifa@public.govdelivery.com through the email adapter, in email-full mode, with raw capture and DKIM verification at ingest. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending first ingested bulletins. The registry lists agriculture-email as a related entry. In the 14-day window we recorded one item, dated 2026-12-02, measuring 10,343 characters, at 0.07 per day. The mailbox holds one bulletin and one message, last received 2026-12-02 at 22:42:36 UTC, with zero errors and zero refused messages. Health reads delivering. Compared with the 2026-11-27 assessment, which recorded two items at 0.14 per day, with lengths of 1,512 and 9,228 characters, the most recent dated 2026-11-18 and health reading quiet, the window now holds one item, the rate is 0.07 per day, the most recent date is 2026-12-02, and health has changed to delivering.
+We ingest National Institute of Food and Agriculture bulletins sent by usda.nifa@public.govdelivery.com through the email adapter in email-full mode, with raw capture and DKIM verification at ingest. The subscription was registered on 2026-09-26, ingestion began from the first poll after deploy, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending first ingested bulletins. The registry lists agriculture-email as a related entry. Over the 14-day window we recorded one bulletin, dated 2026-12-16, measuring 9,132 characters, at 0.07 per day. The mailbox holds one bulletin and one message, last received 2026-12-16 at 22:52:50 UTC, with zero errors and zero refused messages. Health reads quiet, because the most recent item is nine days old. Compared with the 2026-12-03 assessment, the single window item is now dated 2026-12-16 at 9,132 characters, where the earlier item was dated 2026-12-02 at 10,343 characters. The rate is unchanged at 0.07 per day, and health has changed from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-25 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

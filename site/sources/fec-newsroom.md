@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-21; 0 of 332 request(s) to www.fec.gov returned no content.
+**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-21; 0 of 330 request(s) to www.fec.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-12-24T04:52:23Z (UTC).
+This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -73,18 +73,18 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-21 |
-| Content length | 213 characters average, 280 median (shortest 82, longest 338) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-21 |
+| Content length | 245 characters average, 280 median (shortest 83, longest 338) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.fec.gov | 332 request(s) · 332 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fec.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-24T05:00:13.784+00:00 UTC.
+last answered request 2026-12-25T05:00:30.759+00:00 UTC.
 
-5 item(s) in the last 14 days; most recent 2026-12-21; 0 of 332 request(s) to www.fec.gov returned no content.
+4 item(s) in the last 14 days; most recent 2026-12-21; 0 of 330 request(s) to www.fec.gov returned no content.
 
 ### All time
 
-- **Our requests to www.fec.gov, all time (since 2026-09-28):** 2,196 request(s) · 2,196 answered · 0 returned no content
+- **Our requests to www.fec.gov, all time (since 2026-09-28):** 2,221 request(s) · 2,221 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fec.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-25 | 0 | 26 | 422 |
 | 2026-11-26 | 0 | 25 | 432 |
 | 2026-11-27 | 1 | 26 | 1242 |
 | 2026-11-28 | 0 | 25 | 1626 |
@@ -123,7 +122,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-21 | 2 | 25 | 269 |
 | 2026-12-22 | 0 | 25 | 254 |
 | 2026-12-23 | 0 | 25 | 77 |
-| 2026-12-24 | 0 | 1 | 71 |
+| 2026-12-24 | 0 | 25 | 158 |
+| 2026-12-25 | 0 | 1 | 103 |
 
 ## Our ingestion assessment
 

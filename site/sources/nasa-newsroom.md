@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 138 item(s) in the last 14 days; most recent 2026-12-23; 0 of 433 request(s) to www.nasa.gov returned no content.
+**delivering** — 77 item(s) in the last 14 days; most recent 2026-12-24; 0 of 370 request(s) to www.nasa.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-24T04:52:23Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,24 +66,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 28 request(s) (28 answered, 0 returned no content) · 5 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 138 in 14 days (9.86 per day) · most recent 2026-12-23 |
-| Content length | 11,257 characters average, 10,848 median (shortest 7,003, longest 51,326) |
+| Items ingested | 77 in 14 days (5.5 per day) · most recent 2026-12-24 |
+| Content length | 11,291 characters average, 10,717 median (shortest 7,003, longest 51,326) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.nasa.gov | 433 request(s) · 433 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.nasa.gov | 370 request(s) · 370 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-24T05:00:13.646+00:00 UTC.
+last answered request 2026-12-25T05:00:30.552+00:00 UTC.
 
-138 item(s) in the last 14 days; most recent 2026-12-23; 0 of 433 request(s) to www.nasa.gov returned no content.
+77 item(s) in the last 14 days; most recent 2026-12-24; 0 of 370 request(s) to www.nasa.gov returned no content.
 
 ### All time
 
-- **Our requests to www.nasa.gov, all time (since 2026-07-30):** 4,341 request(s) · 4,321 answered · 20 returned no content
+- **Our requests to www.nasa.gov, all time (since 2026-07-30):** 4,366 request(s) · 4,346 answered · 20 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nasa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-25 | 7 | 29 | 114 |
 | 2026-11-26 | 2 | 25 | 111 |
 | 2026-11-27 | 4 | 26 | 100 |
 | 2026-11-28 | 1 | 25 | 84 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-21 | 10 | 30 | 99 |
 | 2026-12-22 | 5 | 29 | 117 |
 | 2026-12-23 | 5 | 28 | 112 |
-| 2026-12-24 | 0 | 1 | 133 |
+| 2026-12-24 | 2 | 25 | 113 |
+| 2026-12-25 | 0 | 1 | 143 |
 
 ## Our ingestion assessment
 

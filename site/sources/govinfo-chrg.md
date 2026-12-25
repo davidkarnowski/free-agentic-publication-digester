@@ -68,7 +68,7 @@ Not ingested: the registry status of this source is planned. Ingestion statistic
 
 ### All time
 
-- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 307,753 request(s) · 238,569 answered · 69,184 returned no content
+- **Our requests to api.govinfo.gov, all time (since 2026-07-30):** 309,983 request(s) · 240,432 answered · 69,551 returned no content
 
 This host serves 5 registered sources, so these figures are host-wide.
 
@@ -80,7 +80,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.govinfo.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-25 | 0 | 2993 | 652 |
 | 2026-11-26 | 0 | 2131 | 916 |
 | 2026-11-27 | 0 | 419 | 458 |
 | 2026-11-28 | 0 | 432 | 1079 |
@@ -109,4 +108,5 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-21 | 0 | 350 | 703 |
 | 2026-12-22 | 0 | 2886 | 443 |
 | 2026-12-23 | 0 | 2544 | 1274 |
-| 2026-12-24 | 0 | 5 | 299 |
+| 2026-12-24 | 0 | 2230 | 987 |
+| 2026-12-25 | 0 | 5 | 2569 |

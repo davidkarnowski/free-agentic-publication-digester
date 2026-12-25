@@ -1,0 +1,1 @@
+{"entries": 0, "manifest": "2026-12-25", "normalizer_version": 1, "note": "one line per fetch attempt incl. 304s/refusals/errors; hashes are of content as served to our identified client", "prev_manifest_sha256": "76c6f4d1a96b345e588d8423acff531c5e3a39e8d3bbb7c074b29bc49c96ba34"}

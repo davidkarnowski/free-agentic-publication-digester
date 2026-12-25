@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-16, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-16, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-03T17:22:57Z (UTC) and was last re-checked 2026-12-24T04:52:23Z (UTC).
+This label has held since 2026-12-24T05:11:25Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,14 +68,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-16 |
-| Content length | 1,597 characters average, 1,597 median (shortest 1,183, longest 2,011) |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-16 |
+| Content length | 2,011 characters average, 2,011 median (shortest 2,011, longest 2,011) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-16 |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-16 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-16, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-16, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -87,7 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-25 | 0 |
 | 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
@@ -117,11 +116,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-22 | 0 |
 | 2026-12-23 | 0 |
 | 2026-12-24 | 0 |
+| 2026-12-25 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Medicare bulletins by email from medicare@subscriptions.medicare.gov through the email adapter in full-text delivery mode, capturing each raw message and recording its DKIM result at ingest. The source was activated on 2026-10-01 on observed delivery, and the subscription was made through the publisher's own flow. The registry notes record no delivery incident. The 14-day window holds two bulletins measuring 1,255 and 1,915 characters, averaging 1,585, at a rate of 0.14 per day. The most recent is dated 2026-12-03. The mailbox records two bulletins and two messages, with no errors and no refused messages, and health reads delivering. Since the 2026-12-03 assessment, the window count has risen from one bulletin to two, the rate has doubled from 0.07 to 0.14, and the most recent date has moved from 2026-11-24 to 2026-12-03. Health has moved from quiet to delivering, and the mailbox count has risen from one message to two. The 1,915-character bulletin from 2026-11-24 remains in the window, and the new bulletin measures 1,255 characters.
+We ingest Medicare bulletins by email from medicare@subscriptions.medicare.gov through the email adapter in full-text delivery mode, capturing each raw message and recording its DKIM result at ingest. The source was activated on 2026-10-01 on observed delivery, and the subscription was made through the publisher's own flow. The registry notes record no delivery incident. Over the 14-day window we recorded one bulletin of 2,011 characters, at a rate of 0.07 per day, dated 2026-12-16 and received at 16:54:00 UTC that day. The mailbox reports one message and one bulletin, with no errors and no refused messages. Health reads quiet, because the most recent item is nine days old. Compared with the 2026-12-04 assessment, the window count has fallen from two bulletins to one, the rate has halved from 0.14 to 0.07 per day, and the most recent date has moved from 2026-12-03 to 2026-12-16. Health has moved from delivering to quiet, and the mailbox count has fallen from two messages to one.
 
-_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-25 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
