@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-17, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-17, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-03T16:21:30Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
+This label has held since 2026-12-25T05:07:00Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -80,7 +80,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-17, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-17, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
@@ -122,11 +121,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-23 | 0 |
 | 2026-12-24 | 0 |
 | 2026-12-25 | 0 |
+| 2026-12-26 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest CMS Newsroom bulletins by email from cmslists@subscriptions.cms.hhs.gov through the project mailbox, with raw capture, DKIM verification, and full item text in each message. The registry notes record the subscription as confirmed on 2026-07-29 and as a sibling of the planned cms-newsroom web entry. The HHS departmental subscription was still awaiting email confirmation, and other related lists were confirmed but not yet registered. The 14-day window holds two bulletins measuring 961 and 1,271 characters, averaging 1,116, at a rate of 0.14 per day. The most recent is dated 2026-12-03. The mailbox records two bulletins and two messages, with no errors and no refused deliveries, and health reads delivering. Since the 2026-11-05 assessment, the window count has risen from one item to two, the rate has doubled from 0.07 to 0.14, and the most recent date has moved from 2026-10-29 to 2026-12-03. The earlier 1,375-character item now falls outside the window. Health read delivering at both assessments.
+We ingest CMS Newsroom bulletins by email from cmslists@subscriptions.cms.hhs.gov through the project mailbox, with raw capture, DKIM verification, and full item text in each message. The registry notes record the subscription as confirmed on 2026-07-29 and as a sibling of the planned cms-newsroom web entry. They also record that the HHS departmental subscription was awaiting email confirmation, and that the NIH Office of Research on Women's Health, the Office on Women's Health, and ODPHP lists were confirmed and may be registered after evaluation. The 14-day window holds two bulletins measuring between 1,375 and 1,428 characters, averaging 1,402, at a rate of 0.14 per day. The most recent is dated 2026-12-17, compared with 2026-12-03 previously. The mailbox records two bulletins and two messages, with no errors and no refused deliveries. Health reads quiet, 9 days after the last item, where the previous assessment read delivering. The window count and rate are unchanged, and the bulletin lengths have moved from 961 and 1,271 characters to the current range.
 
-_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-26 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-17, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-17, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-08T22:27:56Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
+This label has held since 2026-12-25T05:07:00Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -80,7 +80,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-17, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-17, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-26 | 0 |
 | 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
@@ -122,11 +121,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-23 | 0 |
 | 2026-12-24 | 0 |
 | 2026-12-25 | 0 |
+| 2026-12-26 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Agricultural Research Service bulletins by email from usda-ars-comms@subscribers.usda.gov through the email adapter. Each message carries full text, is DKIM verified, and is archived. The bulletins contain no web link, so items cite the archived message. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The Gate-3 evaluation of 2026-09-28 rested on one bulletin, which yielded one item on precision agriculture infrastructure, and it claims no coverage relationship to the agency's full output. The 14-day window now holds one item, dated 2026-12-08 and measuring 1,640 characters, a rate of 0.07 per day. The mailbox records one message and one bulletin, with no errors or refused deliveries, and the collector reports no consecutive errors. Health reads delivering. Since the 2026-12-06 assessment, which recorded no items in the window with the most recent dated 2026-10-27 and health reading quiet, the window count has risen from 0 to 1, length statistics are now available, the most recent date has moved to 2026-12-08, and health has moved from quiet to delivering.
+We ingest Agricultural Research Service bulletins by email from usda-ars-comms@subscribers.usda.gov through the email adapter. Each message carries full text, is DKIM verified, and is archived. The bulletins carry no web link, so items cite the archived message. Registration on 2026-09-26 began ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The registry notes state that the bulletin stream is the subscription's own measure of coverage and that no claim is made about the agency's full output. The 14-day window holds two items, measuring 1,144 and 1,378 characters, averaging 1,261, at a rate of 0.14 per day. The most recent is dated 2026-12-17. The mailbox records two bulletins and two messages, with no errors and no refused deliveries, and the collector reports no consecutive errors. Health reads quiet, 9 days after the last item. Since the previous assessment, the window count has risen from one item to two, the rate from 0.07 to 0.14 per day, and the most recent date has moved from 2026-12-08 to 2026-12-17. The 1,640-character item from the previous window is no longer counted, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-09 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-26 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

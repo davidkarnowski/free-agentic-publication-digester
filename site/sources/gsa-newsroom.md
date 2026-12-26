@@ -6,7 +6,7 @@
 
 # GSA News Releases
 
-active · ingestion health: delivering · Executive · Tier 1 · HTML index · Independent agency
+active · ingestion health: quiet · Executive · Tier 1 · HTML index · Independent agency
 
 Official site: https://www.gsa.gov/about-us/newsroom/news-releases · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-18; 0 of 329 request(s) to www.gsa.gov returned no content.
+**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-11-18T16:45:34Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
+This label has held since 2026-11-18T16:45:34Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -76,15 +76,15 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-18 |
 | Content length | 226 characters average, 206 median (shortest 192, longest 300) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.gsa.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.gsa.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-25T05:00:30.701+00:00 UTC.
+last answered request 2026-12-26T05:00:11.529+00:00 UTC.
 
-4 item(s) in the last 14 days; most recent 2026-12-18; 0 of 329 request(s) to www.gsa.gov returned no content.
+Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 2,226 request(s) · 2,211 answered · 15 returned no content
+- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 2,252 request(s) · 2,237 answered · 15 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.gsa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-26 | 0 | 25 | 256 |
 | 2026-11-27 | 0 | 25 | 243 |
 | 2026-11-28 | 0 | 25 | 218 |
 | 2026-11-29 | 0 | 25 | 175 |
@@ -123,7 +122,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-22 | 0 | 26 | 151 |
 | 2026-12-23 | 0 | 24 | 152 |
 | 2026-12-24 | 0 | 26 | 179 |
-| 2026-12-25 | 0 | 1 | 133 |
+| 2026-12-25 | 0 | 26 | 206 |
+| 2026-12-26 | 0 | 1 | 188 |
 
 ## Our ingestion assessment
 

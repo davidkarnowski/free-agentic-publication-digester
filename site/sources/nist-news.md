@@ -6,7 +6,7 @@
 
 # NIST News
 
-active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of Commerce
+active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of Commerce
 
 Official site: https://www.nist.gov/news-events/news · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-18; 0 of 333 request(s) to www.nist.gov returned no content.
+**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-12-17T20:57:31Z (UTC) and was last re-checked 2026-12-25T04:46:29Z (UTC).
+This label has held since 2026-12-17T20:57:31Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,7 +68,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -77,15 +77,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-18 |
 | Content length | 10,300 characters average, 10,300 median (shortest 8,441, longest 12,160) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.nist.gov | 333 request(s) · 333 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.nist.gov | 334 request(s) · 334 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-25T05:00:32.661+00:00 UTC.
+last answered request 2026-12-26T05:00:13.876+00:00 UTC.
 
-2 item(s) in the last 14 days; most recent 2026-12-18; 0 of 333 request(s) to www.nist.gov returned no content.
+Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.nist.gov, all time (since 2026-07-30):** 3,900 request(s) · 3,894 answered · 6 returned no content
+- **Our requests to www.nist.gov, all time (since 2026-07-30):** 3,926 request(s) · 3,920 answered · 6 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nist.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-26 | 0 | 25 | 127 |
 | 2026-11-27 | 0 | 25 | 125 |
 | 2026-11-28 | 0 | 25 | 125 |
 | 2026-11-29 | 0 | 25 | 114 |
@@ -124,7 +123,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-22 | 0 | 26 | 122 |
 | 2026-12-23 | 0 | 25 | 123 |
 | 2026-12-24 | 0 | 25 | 112 |
-| 2026-12-25 | 0 | 1 | 339 |
+| 2026-12-25 | 0 | 26 | 137 |
+| 2026-12-26 | 0 | 1 | 193 |
 
 ## Our ingestion assessment
 
