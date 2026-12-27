@@ -57,7 +57,7 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 **delivering** — 36 item(s) in the last 14 days; most recent 2026-12-22; 0 of 330 request(s) to www.gao.gov returned no content.
 
-This label has held since 2026-10-27T04:09:39Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-10-27T04:09:39Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,7 +67,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -78,13 +78,13 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.gao.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-26T05:00:11.573+00:00 UTC.
+last answered request 2026-12-27T05:00:15.878+00:00 UTC.
 
 36 item(s) in the last 14 days; most recent 2026-12-22; 0 of 330 request(s) to www.gao.gov returned no content.
 
 ### All time
 
-- **Our requests to www.gao.gov, all time (since 2026-07-30):** 3,876 request(s) · 3,876 answered · 0 returned no content
+- **Our requests to www.gao.gov, all time (since 2026-07-30):** 3,901 request(s) · 3,901 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.gao.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-27 | 0 | 25 | 165 |
 | 2026-11-28 | 0 | 25 | 120 |
 | 2026-11-29 | 0 | 25 | 118 |
 | 2026-11-30 | 4 | 25 | 121 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-23 | 0 | 25 | 168 |
 | 2026-12-24 | 0 | 24 | 183 |
 | 2026-12-25 | 0 | 26 | 188 |
-| 2026-12-26 | 0 | 1 | 203 |
+| 2026-12-26 | 0 | 25 | 188 |
+| 2026-12-27 | 0 | 1 | 263 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest GAO Reports & Testimonies in feed-only mode through the RSS feed, following a 2026-07-28 posture decision recorded in the registry. The 16 bootstrap items ingested before the switch were fetched in full, and later items carry feed summaries only. We honor the Crawl-delay of 420 seconds in the site's robots.txt. Over the 14-day window we measured 29 items at 2.07 per day, the most recent dated 2026-11-23, with descriptions averaging 3,829 characters (median 3,799, range 1,591 to 8,184). All 328 requests to www.gao.gov were answered, with no client or server errors and no non-responses. The 24-hour window ending at our last cycle recorded no items from 25 requests. Since the previous assessment on 2026-10-28, the window count rose from 15 to 29, the rate rose from 1.07 to 2.07 per day, the most recent item date moved from 2026-10-27 to 2026-11-23, and the average description length rose from 3,695 to 3,829 characters.
+We ingest GAO Reports & Testimonies in feed-only mode through the RSS feed, following a 2026-07-28 posture decision recorded in the registry. Feed descriptions are used as the content, and article pages are not fetched; the registry records both modes per item, with 16 bootstrap items fetched in full before the switch. We honor the Crawl-delay of 420 seconds in the site's robots.txt. Over the 14-day window we measured 36 items at 2.57 per day, the most recent dated 2026-12-22, with descriptions averaging 3,729 characters (median 3,791, range 814 to 4,829). Daily activity recorded 2 items on 2026-12-21 and 5 on 2026-12-22, with none on the following days. All 330 requests to www.gao.gov were answered, with no client errors, server errors, or non-responses. Compared with the previous assessment of 2026-11-27, which recorded 29 items at 2.07 per day with the most recent dated 2026-11-23, the window count rose from 29 to 36, the rate rose to 2.57 per day, the most recent date advanced to 2026-12-22, and the average description length fell from 3,829 to 3,729 characters. Health reads delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-11-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

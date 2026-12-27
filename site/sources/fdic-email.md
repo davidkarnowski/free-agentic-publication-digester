@@ -52,9 +52,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-18T15:32:03Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,7 +77,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-27 | 3 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
@@ -119,11 +118,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 |
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest FDIC Press Releases through the email adapter from subscriptions@subscriptions.fdic.gov, confirmed on 2026-07-29. Bulletins arrive as full-text messages to the project mailbox, and each is DKIM-verified with the key archived. Over the 14-day window we recorded 6 items at 0.43 per day, sized from 534 to 2,169 characters (median 1,339, average 1,376), with the most recent delivered on 2026-12-18. The mailbox shows 6 bulletins and 6 messages, with no administrative messages, errors, or refused deliveries. The registry notes record that same-URL copies from this channel and from fdic-news merge as corroboration, and that the bulletin stream is the subscription's own measure of coverage. Compared with the previous assessment of 2026-11-26, which recorded 9 items at 0.64 per day with the most recent dated 2026-11-25 and an average of 1,703 characters, the item count has fallen from 9 to 6, the rate from 0.64 to 0.43 per day, and the most recent date has advanced to 2026-12-18. The average has fallen to 1,376 characters. Health reads delivering in both assessments.
+We ingest FDIC Press Releases through the email adapter from subscriptions@subscriptions.fdic.gov. The subscription was confirmed on 2026-07-29 and the registry status is active. Bulletins arrive as full-text messages, each DKIM-verified with the key archived. In the current 14-day window we recorded one item, a rate of 0.07 per day, dated 2026-12-18 and 944 characters long. The mailbox shows one bulletin and one message, with no administrative messages, errors, or refusals. Health reads quiet, with the most recent item 9 days old. The registry notes that the bulletin stream is the subscription's own measure of coverage and that same-URL copies from this channel and fdic-news merge as corroboration. Compared with the previous assessment of 2026-12-19, which recorded six items at 0.43 per day, an average of 1,376 characters, and health reading delivering, the window count has fallen from six to one, the rate from 0.43 to 0.07 per day, and the average length from 1,376 to 944 characters. The most recent date is unchanged at 2026-12-18, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

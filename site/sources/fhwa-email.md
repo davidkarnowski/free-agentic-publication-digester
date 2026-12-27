@@ -58,7 +58,7 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 **no data** — No bulletin recorded from this source in the last 180 days.
 
-This label has held since 2026-09-27T00:51:29Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-09-27T00:51:29Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -93,6 +93,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-We receive Federal Highway Administration bulletins through the email adapter from usdotfhwa@info.dot.gov. The subscription was registered on 2026-09-26 through the publisher's signup flow, before any bulletin had been observed, so the first bulletin will be attributed on arrival. The registry status is planned, and the source activates on the first parsed bulletin. The 14-day window contains zero items, and the mailbox records zero messages, with no last item date and no character statistics. The health measure reads no-data, with no bulletin recorded in the last 180 days, and the collector reports no consecutive errors. The registry lists transportation-email and transportation-newsroom as related entries that can publish the same news. The previous assessment recorded the same counts, so nothing has changed.
+We receive Federal Highway Administration bulletins from usdotfhwa@info.dot.gov through the email adapter. The subscription was registered on 2026-09-26 through the publisher's signup flow, and no bulletin had been observed as of registration. The registry status is planned, and the source activates on the first parsed bulletin. The 14-day window contains zero items, and the mailbox records zero messages. No last item date or character statistics exist. Health reads no-data, with no bulletin recorded in the last 180 days, and the collector reports no consecutive errors. The registry lists transportation-email and transportation-newsroom as related entries that can publish the same news. The previous assessment of 2026-11-27 recorded the same counts, so nothing has changed.
 
-_Model-written assessment of our own ingestion, generated 2026-11-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

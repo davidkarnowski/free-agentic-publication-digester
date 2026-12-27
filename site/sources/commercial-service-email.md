@@ -53,7 +53,7 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 **no data** — No bulletin recorded from this source in the last 180 days.
 
-This label has held since 2026-09-27T00:51:29Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-09-27T00:51:29Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -88,6 +88,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-We receive U.S. Commercial Service bulletins through the email adapter from u.s.commercialservice@public.govdelivery.com, with the subscription confirmed on 2026-07-29. The registry status is planned, and no signup URL was recorded because the inferred address did not resolve. The mailbox shows zero messages, zero bulletins, zero errors, and zero refusals. The health measure reads no-data, with no bulletin recorded in the last 180 days, and the collector reports no consecutive errors. The registry notes partial coverage only from commerce-newsroom, which returned HTTP 403 to our identified client, and records that a departmental Commerce subscription has not yet been identified. The previous assessment recorded the same counts, so nothing has changed.
+We have received no bulletins from the U.S. Commercial Service sender u.s.commercialservice@public.govdelivery.com since the subscription was confirmed on 2026-07-29. The 14-day window contains zero items, the mailbox shows zero messages, bulletins, errors, and refusals, and the collector reports no consecutive errors. Health reads no-data, with no bulletin recorded in the last 180 days. The registry status remains planned. Our request to commerce-newsroom returned HTTP 403 to our identified client, so that channel has partial coverage only, and no departmental Commerce subscription has been identified. No signup URL is recorded, because the address inferred from the sender did not resolve. Compared with the previous assessment of 2026-11-27, the counts are unchanged.
 
-_Model-written assessment of our own ingestion, generated 2026-11-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

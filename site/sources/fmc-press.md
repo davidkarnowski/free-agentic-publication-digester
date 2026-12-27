@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-18T18:23:24Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,7 +62,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -71,15 +71,15 @@ Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · no items in
 | Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-18 |
 | Content length | 1,636 characters average, 1,636 median (shortest 1,636, longest 1,636) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.fmc.gov | 334 request(s) · 334 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fmc.gov | 333 request(s) · 333 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-26T05:00:12.887+00:00 UTC.
+last answered request 2026-12-27T05:00:16.741+00:00 UTC.
 
-Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.fmc.gov, all time (since 2026-10-05):** 2,076 request(s) · 2,076 answered · 0 returned no content
+- **Our requests to www.fmc.gov, all time (since 2026-10-05):** 2,101 request(s) · 2,101 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fmc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-27 | 0 | 26 | 85 |
 | 2026-11-28 | 0 | 25 | 69 |
 | 2026-11-29 | 0 | 24 | 65 |
 | 2026-11-30 | 0 | 25 | 68 |
@@ -118,12 +117,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-23 | 0 | 24 | 84 |
 | 2026-12-24 | 0 | 25 | 100 |
 | 2026-12-25 | 0 | 27 | 85 |
-| 2026-12-26 | 0 | 1 | 98 |
+| 2026-12-26 | 0 | 25 | 78 |
+| 2026-12-27 | 0 | 1 | 166 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest FMC Press Releases from the press-release category RSS feed in full mode, fetching each new release's page for its full text, because feed descriptions are excerpts of about 680 characters. The source was activated on 2026-10-05, when the first poll fetched the ten listed releases from January to July 2026 once and sorted them to backfill. Over the 14-day window we recorded 2 items at 0.14 per day, measuring 1,636 and 1,837 characters (average 1,736), with the most recent dated 2026-12-18. Of 333 requests to www.fmc.gov, none returned no content. Health reads delivering. Compared with the previous assessment of 2026-12-11, which recorded 1 item dated 2026-12-10 measuring 1,837 characters at 0.07 per day, the item count has risen from 1 to 2 and the most recent date has advanced from 2026-12-10 to 2026-12-18. Health is unchanged at delivering. The registry notes record no delivery incident.
+We ingest FMC Press Releases from the press-release category RSS feed in full mode, fetching each new release's page for its full text, because feed descriptions are excerpts of about 680 characters. The source was activated on 2026-10-05, when the first poll fetched the ten listed releases from January to July 2026 once and sorted them to backfill. Over the 14-day window we recorded 1 item at 0.07 per day, measuring 1,636 characters and dated 2026-12-18. Of 333 requests to www.fmc.gov, all were answered and none returned no content. Daily activity for 2026-12-21 through 2026-12-27 recorded no items. Compared with the previous assessment of 2026-12-19, which recorded 2 items at 0.14 per day with an average of 1,736 characters, the window count fell from 2 to 1 and the rate from 0.14 to 0.07 per day, the most recent date is unchanged at 2026-12-18, and the request count is unchanged at 333. Health moved from delivering to quiet, with the most recent item 9 days old. The registry notes record no delivery incident.
 
-_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

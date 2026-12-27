@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-10-01T17:01:29Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -76,7 +76,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -88,7 +88,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-27 | 1 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
@@ -118,11 +117,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 |
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Consumer Product Safety Commission bulletins sent by uscpsc@info.cpsc.gov through the email adapter, which keeps raw RFC-5322 captures and verifies DKIM at ingest. Delivery mode is email-full, so each message carries the full item text. The registry status is planned. The subscription was confirmed on 2026-07-29, and the registry notes record that no bulletin was observed as of the evening poll that day. In the 14-day window we recorded three items, a rate of 0.21 per day, with lengths from 282 to 327 characters (median 327, average 312). The most recent item is dated 2026-11-27. The mailbox holds three bulletins and three messages, with zero errors, zero refused messages, and zero administrative messages. The collector reports no consecutive errors, and health reads delivering. Compared with the 2026-11-02 assessment, which recorded four bulletins ending 2026-10-30 at 268 to 270 characters, the window now holds three items, the most recent date has moved to 2026-11-27, and the measured lengths are longer.
+We ingest CPSC Recalls and News bulletins from uscpsc@info.cpsc.gov through the email adapter. Delivery mode is email-full, so each message carries the full item text. The subscription was confirmed on 2026-07-29 and the registry status is planned. In the 14-day window we recorded two items at 0.14 per day, both 333 characters long, with the most recent dated 2026-12-18. The mailbox holds two bulletins and two messages, with zero errors, zero refused messages, and zero administrative messages. The collector reports no consecutive errors. Health reads quiet, with the most recent item 9 days old. Compared with the previous assessment of 2026-12-03, which recorded three items at 0.21 per day, an average of 312 characters, a most recent date of 2026-11-27, and health reading delivering, the window count has fallen from three to two, the rate from 0.21 to 0.14 per day, the average length has risen to 333 characters, the most recent date has advanced to 2026-12-18, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

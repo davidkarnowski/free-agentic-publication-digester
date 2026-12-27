@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-11-30T16:32:46Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -81,7 +81,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 1 |
@@ -123,11 +122,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 |
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Bureau of Transportation Statistics bulletins from btsnews@info.dot.gov through the email adapter. Full text is carried in each message, which is captured, DKIM verified, and archived at ingest. Registration on 2026-09-26 started ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is still pending first ingested bulletins. Over the 14-day window we ingested 3 items at 0.21 per day, most recently dated 2026-11-30, with an average of 1,831 characters, a median of 1,122, and a range of 854 to 3,518. The mailbox counters show 4 bulletins and 4 messages over the same window, with no errors, refused messages, or administrative messages. The measured data does not explain the difference between 3 items and 4 bulletins. Health reads delivering. Since the previous assessment on 2026-11-29, which recorded 2 items at 0.14 per day, most recently dated 2026-11-20, with an average of 2,186 characters and health reading quiet, the item count has risen from 2 to 3, the most recent item date has moved to 2026-11-30, the average has moved to 1,831 characters, the mailbox message count has risen from 2 to 4, and health has moved to delivering. The length range of 854 to 3,518 is unchanged.
+We ingest Bureau of Transportation Statistics bulletins from btsnews@info.dot.gov through the email adapter. Full text is carried in each message, which is DKIM-verified and archived at ingest. Ingestion began with the first poll after registration on 2026-09-26, and earlier bulletins were not backfilled. In the current 14-day window we recorded four items at 0.29 per day, most recently dated 2026-12-18. Lengths range from 1,084 to 9,665 characters, with a median of 3,952 and an average of 4,663. The mailbox shows four bulletins and four messages, with no errors, refused messages, or administrative messages. Health reads quiet, with the most recent item 9 days old. The registry lists transportation-email and transportation-newsroom as related entries and records the Gate-3 coverage evaluation as pending. Compared with the previous assessment of 2026-12-01, which recorded three items at 0.21 per day, a most recent date of 2026-11-30, an average of 1,831 characters, and health reading delivering, the count has risen from three to four and now matches the mailbox bulletin count, the most recent date has advanced to 2026-12-18, the length range has widened from 854 to 3,518 characters to 1,084 to 9,665, and health has moved to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

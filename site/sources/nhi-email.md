@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-10-03 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-18T15:32:03Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -85,7 +85,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -97,7 +97,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
@@ -127,11 +126,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 |
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-National Highway Institute bulletins are ingested by the email adapter into the project mailbox from nhi@info.dot.gov, delivering full item text, with DKIM recorded per message at ingest. The subscription was activated on 2026-10-01 on observed delivery, and the registry describes it as a training-catalog channel rather than a press-release stream. Over the 14-day window we recorded 1 bulletin at 0.07 per day, dated 2026-12-18 and measuring 1,314 characters. The mailbox shows 1 bulletin and 1 message, last received 2026-12-18T15:29:52Z, with no errors, administrative messages, or refused deliveries. The registry notes record no delivery incident. Compared with the previous assessment of 2026-11-25, which recorded one item dated 2026-11-16 at 1,019 characters with health reading quiet, the most recent item has advanced from 2026-11-16 to 2026-12-18, the length has risen from 1,019 to 1,314 characters, and health has moved from quiet to delivering.
+National Highway Institute bulletins are ingested by the email adapter into the project mailbox from nhi@info.dot.gov. The observed bulletin carried full item text, and DKIM is recorded per message at ingest. The subscription was activated on 2026-10-01 on observed delivery, and the registry describes it as a training-catalog channel rather than a press-release stream. Over the 14-day window we recorded one bulletin, dated 2026-12-18, measuring 1,314 characters, for a rate of 0.07 per day. The mailbox shows one bulletin and one message, last received 2026-12-18T15:29:52Z, with no errors, administrative messages, or refused deliveries. The daily activity from 2026-12-21 through 2026-12-27 shows zero items and zero requests on each day. The registry notes record no delivery incident. Compared with the previous assessment of 2026-12-19, the item count, last item date, and character length are unchanged. Health has moved from delivering to quiet, with 9 days elapsed since the last item.
 
-_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -61,7 +61,7 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 **delivering** — 28 item(s) in the last 14 days; most recent 2026-12-25, delivered by email.
 
-This label has held since 2026-09-27T00:51:29Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-09-27T00:51:29Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,7 +71,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 2 item(s) ingested
+Last 24 hours: no items ingested
 
 ### Last 14 days
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-27 | 2 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
@@ -126,11 +125,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 2 |
 | 2026-12-25 | 2 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We receive FAA Updates through the email adapter from usafaa@info.dot.gov, with the subscription confirmed on 2026-07-29 and the entry activated on 2026-09-28. Bulletins arrive with full item text, and each is DKIM-verified and archived. The registry records a coverage evaluation of 81 items from 2026-08-05 to 2026-09-28, mostly Orders, Notices, Advisory Circular update notifications, and event notices. The topic selection made at signup was not recorded, so we make no claim about coverage of the agency's full output. Over the 14-day window we measured 45 items at 3.21 per day, the most recent dated 2026-11-26. Item text averages 246 characters, with a median of 171 and a range of 58 to 904. The mailbox recorded 47 bulletins with no errors and no refusals. Daily counts for 2026-11-22 through 2026-11-26 were 4, 8, 8, 4, and 1. The registry notes that faa-newsroom returned HTTP 403 to our identified client and describes this source as the only working channel for the FAA; from outside we cannot tell whether that response reflects load, maintenance, or a limit the publisher sets. Since the previous assessment, the window count rose from 20 to 45, the rate from 1.43 to 3.21 per day, and the mailbox count from 24 to 47 bulletins, and the most recent item date moved from 2026-10-27 to 2026-11-26.
+We receive FAA Updates through the email adapter from usafaa@info.dot.gov. The subscription was confirmed on 2026-07-29, and the entry was activated on 2026-09-28. Bulletins arrive with full item text, and each is DKIM-verified and archived. The registry records a coverage evaluation of 81 items from 2026-08-05 to 2026-09-28, mostly Orders, Notices, Advisory Circular update notifications, and event notices. The topic selection made at signup was not recorded, so we make no claim about coverage of the agency's full output. Over the 14-day window we measured 28 items at 2.0 per day, the most recent dated 2026-12-25. Item text ranged from 97 to 730 characters, with a median of 178 and an average of 274. The mailbox recorded 37 bulletins, with no errors and no refusals. The registry notes that faa-newsroom, a sibling source, returned HTTP 403 to our identified client; from outside we cannot tell whether that response reflects load, maintenance, or a limit the publisher sets. Compared with the previous assessment of 2026-11-27, which recorded 45 items at 3.21 per day with the most recent dated 2026-11-26, the window count fell from 45 to 28, the rate fell to 2.0 per day, the most recent date advanced to 2026-12-25, and the average length rose from 246 to 274 characters. The mailbox count moved from 47 to 37 bulletins. Health reads delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-11-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

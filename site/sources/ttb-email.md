@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-02T14:59:49Z (UTC) and was last re-checked 2026-12-26T04:41:51Z (UTC).
+This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -79,7 +79,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-18, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-27 | 0 |
 | 2026-11-28 | 0 |
 | 2026-11-29 | 0 |
 | 2026-11-30 | 0 |
@@ -121,11 +120,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 |
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
+| 2026-12-27 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Alcohol and Tobacco Tax and Trade Bureau bulletins sent by usttb@public.govdelivery.com through the email adapter, with full item text in each message and raw capture and archiving at ingest. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. The registry lists treasury-email and treasury-newsroom as related entries that can publish the same news. In the 14-day window we recorded two items, a rate of 0.14 per day, with lengths from 170 to 201 characters (median 186, average 186). The most recent item is dated 2026-12-02. The mailbox holds two bulletins and two messages, with zero errors and zero refused messages. Health reads delivering. Compared with the 2026-11-29 assessment, which recorded one item dated 2026-11-20 at 170 characters with health reading quiet, the window now holds two items, the most recent date has moved to 2026-12-02, the average length is 186 characters, and health has changed to delivering.
+We ingest Alcohol and Tobacco Tax and Trade Bureau bulletins from usttb@public.govdelivery.com through the email adapter. Each message carries full item text, and raw capture and archiving occur at ingest. The subscription was registered on 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, and the Gate-3 coverage evaluation is pending. Related entries that can publish the same news are treasury-email and treasury-newsroom. In the current 14-day window we recorded one item at 0.07 per day, 174 characters long, dated 2026-12-18. The mailbox shows one bulletin and one message, with zero errors and zero refused messages. Health reads quiet, with the most recent item 9 days old. Compared with the previous assessment of 2026-12-03, which recorded two items at 0.14 per day, an average of 186 characters, a most recent date of 2026-12-02, and health reading delivering, the item count has fallen from two to one, the rate to 0.07 per day, the average length to 174 characters, the most recent date has advanced to 2026-12-18, and health has moved to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
