@@ -385,10 +385,11 @@ deploy/dev/scripts/dev-up.sh                  # local prod-image render at local
   in-place ladder for 429.
 - **A failing host is asked once a poll, and never reads clean** (GUIDE §4
   rule 5, amended 2026-12-27). A feed that cannot be read (5xx, no answer,
-  unreadable robots.txt, a body that is not a feed) sets
+  404, unreadable robots.txt, a body that is not a feed) sets
   `source_access.failures_in_row`; while it is set, `AgencyClient` makes
   one attempt per request to that host, and a host whose every source is
-  failing records `ok=False`, which doubles its wait up to 8x. The first
+  failing records `ok=False` and waits twice its interval, never the 8x of
+  a refusal (`SOURCE_FAILING_MAX_BACKOFF`), so its return is seen soon. The first
   failure keeps the full retry ladder on purpose: most are a blip. A
   budget refusal is ours and is never counted. Do not restore in-place
   retries for a host that is already failing.
@@ -1051,6 +1052,7 @@ live in `.claude/agents/fapd-*.md` (tracked).
   stats and nothing above it looked, because the 2026-12-20 work covered
   only slow-downs and refusals. GUIDE §4 gains rule 5. Measured first, over
   30 days and 34,581 agency polls: 9 polls failed outright on a server
-  error or no answer, so a notice on the second in a row is rare, and 14 of
+  error or no answer, so a notice on the first failure is affordable, and 14 of
   24 retried polls succeeded in place, so the first failure keeps its
-  retries. Fewer requests to a struggling server, none sooner.
+  retries. The operator chose the notice on the first failure over the
+  second, and a two-hour ceiling on the wait over eight, before the merge.

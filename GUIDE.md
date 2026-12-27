@@ -1487,17 +1487,21 @@ discipline:
      (amended 2026-12-27, operator).** NOAA's news feed failed four polls
      that day with 504s and 500s. Each poll retried five times, every
      hour, and the host's state read clean; only the log said otherwise.
-     A server error, no answer, an unreadable robots.txt or a body that
-     is not a feed now counts as a failed poll.
+     A failed poll is now any feed or index answer we cannot read that is
+     neither a refusal (rule 3) nor a request to slow down (rule 1): a
+     server error, no answer, any other error such as a 404, a body that
+     is not a feed, or a robots.txt that cannot be read or disallows the
+     feed. Our own request budget stopping us is not one.
      - *Asked less:* the first failure keeps the ordinary in-place retries,
        because most are a blip (in the 30 days before, 14 of 24 retried
        polls then succeeded). While a source on the host stays failing,
        every request to that host is made once, with no in-place retry,
-       and a host whose every source is failing is also polled less often,
-       by the collector's doubling wait, up to eight times the interval.
+       and a host whose every source is failing is polled at twice its
+       normal interval. The wait stops there, short of a refusal's, so
+       that a feed that returns is read again within about two hours.
      - *Reported:* the first failed poll is recorded as a change in the
-       source's behaviour, and the second in a row is an operator notice,
-       as a warning; so is the return. A host whose every source is
+       source's behaviour and is an operator notice, as a warning, once
+       per outage; so is the return. A host whose every source is
        failing never reads clean in the collector's state, and one failing
        source among several is named there without marking the others.
      - A normal answer clears the record at once. Nothing is held: a

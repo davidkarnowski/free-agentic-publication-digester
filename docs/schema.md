@@ -435,8 +435,7 @@ the same record, the finalizer and probes included.
 - `source_events` — append-only: `ts_utc`, `kind` (`slowdown`, `refused`,
   `held`, `failing`, `robots_changed`, `recovered`), `host`, `source_id`, `status`,
   `detail`. The nightly operations report opens with the window's rows;
-  each kind but an escalated slow-down is also an operator notice (a
-  `failing` source on its second failed poll in a row).
+  each kind but an escalated slow-down is also an operator notice.
 
 It stays a **separate database file**, and this document does not redesign
 it:

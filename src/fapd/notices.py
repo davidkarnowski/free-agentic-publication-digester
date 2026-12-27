@@ -242,14 +242,14 @@ def source_held(source_id, host, status, refusals):
          "Refusals in a row": refusals})
 
 
-def source_failing(source_id, host, what, failures, since):
-    """A source's feed or index could not be read several polls in a row
-    (GUIDE §4, amended 2026-12-27): the publisher's trouble, not a refusal."""
+def source_failing(source_id, host, what, since):
+    """A source's feed or index could not be read (GUIDE §4, amended
+    2026-12-27): the publisher's trouble, not a refusal. Once per outage."""
     return _event(
-        "source.failing", _today(), f"{source_id}: {failures} failed polls in a row",
-        "The source's feed or index cannot be read. FAPD now asks once per poll instead"
-        " of retrying, and waits longer between polls, until it answers. Items published"
-        " meanwhile are collected when it does, if the feed still lists them.",
+        "source.failing", _today(), f"{source_id}: feed cannot be read ({what})",
+        "FAPD now asks once per poll instead of retrying, and polls no less often than"
+        " every two hours, until it answers. Items published meanwhile are collected when"
+        " it does, if the feed still lists them. The return is a notice too.",
         {"Source": source_id, "Host": host, "Last answer": what, "Failing since": since})
 
 

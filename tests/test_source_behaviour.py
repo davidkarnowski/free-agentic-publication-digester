@@ -411,10 +411,11 @@ def test_a_failing_host_is_asked_once_a_poll_after_its_first_failure(tmp_path):
         assert session.calls.count(FEED) == config.MAX_ATTEMPTS + n
 
 
-def test_a_failure_is_an_event_then_a_notice_then_a_recovery(tmp_path, _notices):
+def test_a_failure_is_reported_at_once_and_only_once_per_outage(tmp_path, _notices):
     client = agency(tmp_path, Routes({}))
     client.record_source_answer("noaa-news", "www.noaa.gov", 504)
-    assert events(client) == ["failing"] and notices_written(_notices) == []
+    assert events(client) == ["failing"]
+    assert notices_written(_notices) == ["source.failing"]
     for _ in range(3):
         client.record_source_answer("noaa-news", "www.noaa.gov", None)
     assert events(client) == ["failing"]
@@ -425,11 +426,28 @@ def test_a_failure_is_an_event_then_a_notice_then_a_recovery(tmp_path, _notices)
     assert not client.host_failing("www.noaa.gov")
 
 
-def test_one_failed_poll_is_recorded_without_a_notice(tmp_path, _notices):
-    client = agency(tmp_path, Routes({}))
-    client.record_source_answer("noaa-news", "www.noaa.gov", 504)
-    client.record_source_answer("noaa-news", "www.noaa.gov", 304)
-    assert events(client) == ["failing", "recovered"] and notices_written(_notices) == []
+def test_a_failing_host_waits_less_than_a_refusing_one(tmp_path):
+    failing, _ = host_worker(tmp_path, Routes({ROBOTS: ALLOW, FEED: Resp(504)}))
+    stats = failing.run_cycle()
+    assert [failing.error_multiplier(n, stats) for n in (0, 1, 2, 3, 9)] == [1, 2, 2, 2, 2]
+    (tmp_path / "r").mkdir()
+    refusing, _ = host_worker(tmp_path / "r", Routes({ROBOTS: ALLOW, FEED: Resp(403)}))
+    stats = refusing.run_cycle()
+    assert [refusing.error_multiplier(n, stats) for n in (1, 2, 3, 9)] == [2, 4, 8, 8]
+    assert failing.error_multiplier(3, None) == 8       # a cycle that raised
+
+
+def test_the_loop_uses_the_shorter_wait_for_a_failing_host(tmp_path, monkeypatch):
+    import threading
+
+    worker, _ = host_worker(tmp_path, Routes({ROBOTS: ALLOW, FEED: Resp(504)}))
+    worker.sup.pause_event = threading.Event()
+    monkeypatch.setattr(worker, "startup_spread_s", lambda: 0)
+    monkeypatch.setattr(worker, "wait_seconds", lambda conn, minutes, now=None: minutes * 60)
+    waits = []
+    stop = types.SimpleNamespace(is_set=lambda: len(waits) >= 4, wait=waits.append)
+    worker.loop(stop)
+    assert waits == [2 * 60 * 60] * 4
 
 
 def test_a_failing_source_leaves_its_siblings_clean_but_is_named(tmp_path):

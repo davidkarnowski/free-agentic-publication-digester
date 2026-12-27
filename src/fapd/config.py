@@ -184,9 +184,13 @@ SOURCE_HOLD_AFTER_REFUSALS = 2
 SOURCE_HOLD_RECHECK_HOURS = 24
 # A source whose feed or index cannot be read (a server error, no answer, an
 # unreadable body) this many polls in a row is reported to the operator
-# (GUIDE §4, amended 2026-12-27). Two, from the log: in the 30 days before,
-# 9 of 34,581 agency polls failed this way, so two in a row is news.
-SOURCE_FAILING_NOTICE_AFTER = 2
+# (GUIDE §4, amended 2026-12-27). The first one (operator): in the 30 days
+# before, 9 of 34,581 agency polls failed this way, so each is news.
+SOURCE_FAILING_NOTICE_AFTER = 1
+# The longest wait for a failing host, as a multiple of its interval. Shorter
+# than the 8x of a refusal, so a feed that comes back is read again within
+# about two hours (operator, 2026-12-27); each poll is one request meanwhile.
+SOURCE_FAILING_MAX_BACKOFF = 2
 # A failing record older than this no longer limits requests to its host: the
 # source was retired, or nothing has polled it since.
 SOURCE_FAILING_STALE_HOURS = 48

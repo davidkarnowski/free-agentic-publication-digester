@@ -383,6 +383,11 @@ class Worker:
         """Current interval; subclasses apply budget backpressure here."""
         return self.base_interval_min
 
+    def error_multiplier(self, streak, stats):
+        """How much an error streak widens the wait. `stats` is what the
+        cycle just returned (None when it raised)."""
+        return 2 ** min(streak, 3)
+
     def startup_spread_s(self):
         """Seconds to spread this worker's first cycle over (see loop)."""
         return config.COLLECTOR_STARTUP_SPREAD_S
@@ -455,7 +460,7 @@ class Worker:
             # health signal (collector_state only records what a cycle
             # wrote). Nothing below may raise past this point.
             try:
-                self.run_cycle()
+                stats = self.run_cycle()
                 conn = self.sup.conn_factory()
                 try:
                     errors = conn.execute(
@@ -467,7 +472,8 @@ class Worker:
                     # streak does not compound it.
                     slowed = pace["factor"] > 1
                     minutes = self.interval_min(conn) * pace["factor"] * (
-                        2 ** min(streak, 3) if self.backoff_on_errors and not slowed else 1)
+                        self.error_multiplier(streak, stats)
+                        if self.backoff_on_errors and not slowed else 1)
                     seconds = max(self.wait_seconds(conn, minutes),
                                   _seconds_until(pace["not_before"]))
                 finally:
@@ -545,6 +551,15 @@ class AgencyHostWorker(Worker):
             return self.base_interval_min * 2
         return self.base_interval_min
 
+    def error_multiplier(self, streak, stats):
+        """A host that is only failing is polled again within
+        SOURCE_FAILING_MAX_BACKOFF intervals, so its return is noticed soon;
+        a refusal keeps the longer wait (GUIDE §4 rule 5, 2026-12-27)."""
+        full = super().error_multiplier(streak, stats)
+        if isinstance(stats, dict) and stats.get("failing") and not stats.get("refusals"):
+            return min(full, config.SOURCE_FAILING_MAX_BACKOFF)
+        return full
+
     def cycle(self, conn, cycle_id):
         from . import agencies, provenance
 
@@ -565,9 +580,8 @@ class AgencyHostWorker(Worker):
         # source on the host. It fails when the host asked us to slow down,
         # or when every source on it is refused, held or failing (NIH: one
         # source, refused on every poll; NOAA, 2026-12-27: one source,
-        # answering 504). A failed row also widens the worker's wait, up to
-        # 8x, so a struggling server is asked less often, not more. One
-        # refused or failing source among several does not
+        # answering 504). A failed row also widens the worker's wait (see
+        # error_multiplier). One refused or failing source among several does not
         # mark its siblings degraded; it is reported on its own, through
         # its notice, the access record and the nightly report.
         refused = [f"{r['id']} refused (HTTP {r['refused']})"

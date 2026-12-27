@@ -35,8 +35,8 @@ sent to the operator as a notice, once per change.
 
 A source whose feed cannot be read (a server error, no answer, a body that
 is not a feed) is recorded the same way (amended 2026-12-27): its host is
-asked once per request instead of five times until it answers, and two
-failed polls in a row are a notice.
+asked once per request instead of five times until it answers, and the
+first failed poll is a notice.
 
 `ProbeClient` is AgencyClient under the 'probe' fetch-log label, so
 source statistics can tell probe traffic from real collection; its spend
@@ -780,9 +780,9 @@ class HttpClient:
                 self._record_event("failing", host=host, source_id=source_id,
                                    status=status, detail=f"feed or index not readable: {what}")
             if failures == config.SOURCE_FAILING_NOTICE_AFTER:
-                logger.warning("%s: %d failed polls in a row (%s) — one try a poll and"
-                               " longer waits until it answers", source_id, failures, what)
-                notices.source_failing(source_id, host, what, failures, failing_since)
+                logger.warning("%s: feed or index not readable (%s) — one try a request"
+                               " and a longer wait until it answers", source_id, what)
+                notices.source_failing(source_id, host, what, failing_since)
             return
         if refusals == 1:
             self._record_event("refused", host=host, source_id=source_id, status=status,
