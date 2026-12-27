@@ -1483,8 +1483,29 @@ discipline:
      operations report opens with the window's behaviour changes, ahead
      of its error-rate tables.
 
+  5. **A source that cannot be read is recorded, reported and asked less
+     (amended 2026-12-27, operator).** NOAA's news feed failed four polls
+     that day with 504s and 500s. Each poll retried five times, every
+     hour, and the host's state read clean; only the log said otherwise.
+     A server error, no answer, an unreadable robots.txt or a body that
+     is not a feed now counts as a failed poll.
+     - *Asked less:* the first failure keeps the ordinary in-place retries,
+       because most are a blip (in the 30 days before, 14 of 24 retried
+       polls then succeeded). While a source on the host stays failing,
+       every request to that host is made once, with no in-place retry,
+       and a host whose every source is failing is also polled less often,
+       by the collector's doubling wait, up to eight times the interval.
+     - *Reported:* the first failed poll is recorded as a change in the
+       source's behaviour, and the second in a row is an operator notice,
+       as a warning; so is the return. A host whose every source is
+       failing never reads clean in the collector's state, and one failing
+       source among several is named there without marking the others.
+     - A normal answer clears the record at once. Nothing is held: a
+       failing server has not refused us.
+
   **What this amendment does not do.** It raises no budget, ceiling or
-  pace. It does not change the backoff for other 5xx answers, the
+  pace. It does not change the backoff for other 5xx answers (rule 5,
+  a week later, does, and only to ask less), the
   govinfo set-aside, crawl-delay, or the rule that a refusal is honored,
   never evaded and never retried into submission. A robots.txt that
   answers 4xx still allows what it allowed under RFC 9309; what is new

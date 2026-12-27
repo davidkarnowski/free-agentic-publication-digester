@@ -337,7 +337,16 @@ def _source_behaviour(fdb, start, end):
                 " WHERE held_since IS NOT NULL ORDER BY source_id")]
     except sqlite3.OperationalError:  # a fetch log from before 2026-12-20
         events, slowed, held = [], [], []
-    return {"source_events": events, "hosts_slowed": slowed, "sources_held": held}
+    try:
+        failing = [
+            {"source_id": sid, "host": h, "last_status": st, "failures": n, "since": since}
+            for sid, h, st, n, since in fdb.execute(
+                "SELECT source_id, host, last_status, failures_in_row, failing_since"
+                " FROM source_access WHERE failures_in_row > 0 ORDER BY source_id")]
+    except sqlite3.OperationalError:  # a fetch log from before 2026-12-27
+        failing = []
+    return {"source_events": events, "hosts_slowed": slowed, "sources_held": held,
+            "sources_failing": failing}
 
 
 def render_source_behaviour(metrics):
@@ -345,17 +354,18 @@ def render_source_behaviour(metrics):
     events = metrics.get("source_events") or []
     slowed = metrics.get("hosts_slowed") or []
     held = metrics.get("sources_held") or []
+    failing = metrics.get("sources_failing") or []
     L = ["## Source behaviour changes (work window)", ""]
     if not events:
-        L += ["None — no host asked us to slow down, no source refused us, and no",
-              "robots.txt changed."]
+        L += ["None — no host asked us to slow down, no source refused us or failed,",
+              "and no robots.txt changed."]
     else:
         L += ["| time (UTC) | change | host | source | HTTP | detail |",
               "|---|---|---|---|---|---|"]
         L += [f"| {e['ts_utc'][:16]} | {e['kind']} | {e['host'] or '—'} |"
               f" {e['source_id'] or '—'} | {e['status'] or '—'} |"
               f" {(e['detail'] or '').replace('|', '/')} |" for e in events]
-    if slowed or held:
+    if slowed or held or failing:
         L += ["", "Still standing at the end of the window:"]
         L += [f"- {h['host']}: slowed to {h['factor']}x its polling interval since"
               f" {h['since'] or '?'}; nothing before {h['not_before'] or '—'}."
@@ -363,6 +373,9 @@ def render_source_behaviour(metrics):
         L += [f"- {h['source_id']} ({h['host'] or '?'}): held since {h['held_since']},"
               f" last answer HTTP {h['last_status'] or '—'}; tried once a day until the"
               " operator rules." for h in held]
+        L += [f"- {f['source_id']} ({f['host'] or '?'}): {f['failures']} failed poll(s) in a"
+              f" row since {f['since'] or '?'}, last answer HTTP {f['last_status'] or '—'};"
+              " asked once a poll until it answers." for f in failing]
     return L + [""]
 
 

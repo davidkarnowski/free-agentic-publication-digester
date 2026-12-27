@@ -213,7 +213,8 @@ def test_a_404_or_a_network_failure_is_not_a_refusal(tmp_path, _notices):
     for status in (404, None, 500):
         client.record_source_answer("s", "h", status)
     assert client.source_due("s") == (True, None)
-    assert notices_written(_notices) == []
+    # Not a refusal and not a hold; since 2026-12-27 it is reported as failing.
+    assert notices_written(_notices) == ["source.failing"]
 
 
 # -- robots.txt changes are reported -----------------------------------------
@@ -384,3 +385,125 @@ def test_the_health_script_window_does_not_count_the_whole_day(tmp_path):
         assert mod.main(["--hours", "6"]) == 1
     finally:
         config.FETCH_LOG_DB = original
+
+
+# -- a source that cannot be read (GUIDE §4, amended 2026-12-27) ---------------
+# NOAA's feed answered 504 and 500 on 2026-12-27: five tries a poll, every
+# hour, beside a host row that read 0 errors.
+
+
+@pytest.mark.parametrize("bad", [Resp(504), Resp(404), Resp(200, body=b"<html>oops</html>")])
+def test_a_source_that_cannot_be_read_never_reads_clean(tmp_path, bad):
+    worker, path = host_worker(tmp_path, Routes({ROBOTS: ALLOW, FEED: bad}))
+    for n in (1, 2):
+        stats = worker.run_cycle()
+        assert "test-news failing" in stats["degraded"]
+        assert host_row(path)["consecutive_errors"] == n
+
+
+def test_a_failing_host_is_asked_once_a_poll_after_its_first_failure(tmp_path):
+    session = Routes({ROBOTS: ALLOW, FEED: Resp(504)})
+    worker, _ = host_worker(tmp_path, session)
+    worker.run_cycle()
+    assert session.calls.count(FEED) == config.MAX_ATTEMPTS   # a blip still gets its retries
+    for n in (1, 2, 3):
+        worker.run_cycle()
+        assert session.calls.count(FEED) == config.MAX_ATTEMPTS + n
+
+
+def test_a_failure_is_an_event_then_a_notice_then_a_recovery(tmp_path, _notices):
+    client = agency(tmp_path, Routes({}))
+    client.record_source_answer("noaa-news", "www.noaa.gov", 504)
+    assert events(client) == ["failing"] and notices_written(_notices) == []
+    for _ in range(3):
+        client.record_source_answer("noaa-news", "www.noaa.gov", None)
+    assert events(client) == ["failing"]
+    assert notices_written(_notices) == ["source.failing"]      # once, not per poll
+    client.record_source_answer("noaa-news", "www.noaa.gov", 200)
+    assert events(client) == ["failing", "recovered"]
+    assert notices_written(_notices) == ["source.failing", "source.recovered"]
+    assert not client.host_failing("www.noaa.gov")
+
+
+def test_one_failed_poll_is_recorded_without_a_notice(tmp_path, _notices):
+    client = agency(tmp_path, Routes({}))
+    client.record_source_answer("noaa-news", "www.noaa.gov", 504)
+    client.record_source_answer("noaa-news", "www.noaa.gov", 304)
+    assert events(client) == ["failing", "recovered"] and notices_written(_notices) == []
+
+
+def test_a_failing_source_leaves_its_siblings_clean_but_is_named(tmp_path):
+    other = {"id": "test-other", "type": "rss", "status": "active",
+             "urls": {"feed": "https://news.example.gov/other.xml"}}
+    worker, path = host_worker(tmp_path, Routes({
+        ROBOTS: ALLOW, FEED: Resp(500),
+        "https://news.example.gov/other.xml": Resp(200, body=RSS)}))
+    worker.entries = [ENTRY, other]
+    stats = worker.run_cycle()
+    assert stats["failing"] == ["test-news failing (HTTP 500)"] and "degraded" not in stats
+    assert host_row(path)["consecutive_errors"] == 0
+
+
+def test_an_unreadable_robots_txt_is_a_failed_poll(tmp_path):
+    session = Routes({ROBOTS: Resp(503), FEED: Resp(200, body=RSS)})
+    worker, path = host_worker(tmp_path, session)
+    for _ in range(2):
+        worker.run_cycle()
+    assert session.calls.count(FEED) == 0
+    assert session.calls.count(ROBOTS) == config.MAX_ATTEMPTS + 1
+    assert host_row(path)["consecutive_errors"] == 2
+
+
+def test_our_own_budget_is_not_the_publisher_failing(tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "MAX_AGENCY_REQUESTS_PER_DAY", 0)
+    worker, path = host_worker(tmp_path, Routes({ROBOTS: ALLOW, FEED: Resp(200, body=RSS)}))
+    stats = worker.run_cycle()
+    assert "failing" not in stats and host_row(path)["consecutive_errors"] == 0
+
+
+def test_a_stale_failure_no_longer_limits_the_host(tmp_path):
+    client = agency(tmp_path, Routes({}))
+    client.record_source_answer("noaa-news", "www.noaa.gov", 504)
+    assert client.host_failing("www.noaa.gov")
+    client._db.execute("UPDATE source_access SET last_try_at = '2026-01-01T00:00:00Z'")
+    assert not client.host_failing("www.noaa.gov")
+
+
+def test_a_fetch_log_from_before_the_change_gains_the_columns(tmp_path):
+    import sqlite3
+
+    path = tmp_path / "fetch_log.db"
+    with contextlib.closing(sqlite3.connect(path)) as con:
+        con.execute("CREATE TABLE source_access (source_id TEXT PRIMARY KEY, host TEXT,"
+                    " last_status INTEGER, last_ok_at TEXT, last_try_at TEXT,"
+                    " refusals_in_row INTEGER NOT NULL DEFAULT 0, held_since TEXT)")
+        con.execute("INSERT INTO source_access (source_id, host, refusals_in_row, held_since)"
+                    " VALUES ('nih-news', 'www.nih.gov', 3, '2026-12-18T04:05:00Z')")
+        con.commit()
+    client = agency(tmp_path, Routes({}))
+    assert client.source_due("nih-news")[1] == "2026-12-18T04:05:00Z"   # the hold survives
+    client.record_source_answer("noaa-news", "www.noaa.gov", 504)
+    assert client.host_failing("www.noaa.gov")
+
+
+def test_the_report_and_the_health_script_name_a_failing_source(tmp_path, capsys):
+    import importlib.util
+    import sqlite3
+
+    client = agency(tmp_path, Routes({}))
+    client.record_source_answer("noaa-news", "www.noaa.gov", 504)
+    with contextlib.closing(sqlite3.connect(tmp_path / "fetch_log.db")) as con:
+        m = insight._source_behaviour(con, "2000-01-01", "2100-01-01")
+    text = "\n".join(insight.render_source_behaviour(m))
+    assert "| failing | www.noaa.gov |" in text and "noaa-news (www.noaa.gov): 1 failed" in text
+    spec = importlib.util.spec_from_file_location(
+        "source_behaviour", config.PROJECT_ROOT / "scripts" / "source_behaviour.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    original = config.FETCH_LOG_DB
+    config.FETCH_LOG_DB = tmp_path / "fetch_log.db"
+    try:
+        assert mod.main([]) == 1
+    finally:
+        config.FETCH_LOG_DB = original
+    assert "sources failing now: 1" in capsys.readouterr().out

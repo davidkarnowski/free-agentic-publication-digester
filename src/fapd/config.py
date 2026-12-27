@@ -182,6 +182,14 @@ SLOWDOWN_CLEAN_POLLS = 3
 REFUSAL_STATUSES = (401, 403, 451)
 SOURCE_HOLD_AFTER_REFUSALS = 2
 SOURCE_HOLD_RECHECK_HOURS = 24
+# A source whose feed or index cannot be read (a server error, no answer, an
+# unreadable body) this many polls in a row is reported to the operator
+# (GUIDE §4, amended 2026-12-27). Two, from the log: in the 30 days before,
+# 9 of 34,581 agency polls failed this way, so two in a row is news.
+SOURCE_FAILING_NOTICE_AFTER = 2
+# A failing record older than this no longer limits requests to its host: the
+# source was retired, or nothing has polled it since.
+SOURCE_FAILING_STALE_HOURS = 48
 # Reserved for the end-of-day finalizer. Collectors stop at this fraction of
 # the daily budget; only the finalizer may spend the remainder. On
 # 2026-07-30 the collectors spent all 2,000 govinfo requests on backlog and

@@ -427,11 +427,16 @@ the same record, the finalizer and probes included.
 - `source_access` — `source_id` PK, `host`, `last_status` (what the feed
   or index URL last answered; NULL = no answer), `last_ok_at`,
   `last_try_at`, `refusals_in_row` (401/403/451 only), `held_since` (set
-  after two refusals in a row: one try a day until a normal answer).
+  after two refusals in a row: one try a day until a normal answer),
+  `failures_in_row` and `failing_since` (2026-12-27: polls in a row that
+  could not be read for any reason but a refusal; while set, the host's
+  requests are made once, not retried in place; both added in place to an
+  older file by `HttpClient._migrate`).
 - `source_events` — append-only: `ts_utc`, `kind` (`slowdown`, `refused`,
-  `held`, `robots_changed`, `recovered`), `host`, `source_id`, `status`,
+  `held`, `failing`, `robots_changed`, `recovered`), `host`, `source_id`, `status`,
   `detail`. The nightly operations report opens with the window's rows;
-  each kind but an escalated slow-down is also an operator notice.
+  each kind but an escalated slow-down is also an operator notice (a
+  `failing` source on its second failed poll in a row).
 
 It stays a **separate database file**, and this document does not redesign
 it:

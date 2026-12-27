@@ -56,6 +56,7 @@ EVENTS = {
     "source.slowdown": "alert",
     "source.refused": "alert",
     "source.held": "alert",
+    "source.failing": "warn",
     "source.robots_changed": "warn",
     "source.recovered": "ok",
 }
@@ -241,6 +242,17 @@ def source_held(source_id, host, status, refusals):
          "Refusals in a row": refusals})
 
 
+def source_failing(source_id, host, what, failures, since):
+    """A source's feed or index could not be read several polls in a row
+    (GUIDE §4, amended 2026-12-27): the publisher's trouble, not a refusal."""
+    return _event(
+        "source.failing", _today(), f"{source_id}: {failures} failed polls in a row",
+        "The source's feed or index cannot be read. FAPD now asks once per poll instead"
+        " of retrying, and waits longer between polls, until it answers. Items published"
+        " meanwhile are collected when it does, if the feed still lists them.",
+        {"Source": source_id, "Host": host, "Last answer": what, "Failing since": since})
+
+
 def source_robots_changed(host, was, now):
     """A host's robots.txt answer or directives changed."""
     return _event(
@@ -251,7 +263,7 @@ def source_robots_changed(host, was, now):
 
 
 def source_recovered(subject_name, what):
-    """A slowed host or a refusing/held source is back to normal."""
+    """A slowed host, or a refusing, held or failing source, is back to normal."""
     return _event(
         "source.recovered", _today(), f"{subject_name}: back to normal",
         what, {"Host or source": subject_name})

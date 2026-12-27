@@ -23,7 +23,13 @@ from urllib.parse import parse_qs, urljoin, urlsplit, urlunsplit
 import requests
 
 from . import config, provenance
-from .client import HttpClient, RobotsDisallowedError, SlowDownError
+from .client import (
+    BudgetExceededError,
+    HttpClient,
+    RateLimitFloorError,
+    RobotsDisallowedError,
+    SlowDownError,
+)
 from .probe import parse_feed
 from .sync import publication_date, utc_now_iso
 
@@ -1573,11 +1579,12 @@ def _source_due(client, source_id):
     return check(source_id) if check else (True, None)
 
 
-def _record_answer(client, source_id, url, status):
-    """Tell the client's access record what the feed or index answered."""
+def _record_answer(client, source_id, url, status, problem=None):
+    """Tell the client's access record what the feed or index answered, and
+    `problem` when the poll failed for a reason the status does not show."""
     record = getattr(client, "record_source_answer", None)
     if record:
-        record(source_id, urlsplit(url).netloc, status)
+        record(source_id, urlsplit(url).netloc, status, problem)
 
 
 def poll_source(client, wayback, conn, entry):
@@ -1620,13 +1627,20 @@ def poll_source(client, wayback, conn, entry):
     except (RobotsDisallowedError, requests.RequestException) as exc:
         stats["feed_status"] = f"error:{type(exc).__name__}"
         stats["errors"] += 1
-        if not isinstance(exc, RobotsDisallowedError):
+        if isinstance(exc, RobotsDisallowedError):
+            status, problem = None, "robots.txt could not be read, or disallows the feed"
+        else:
             status = getattr(getattr(exc, "response", None), "status_code", None)
-            if status in config.REFUSAL_STATUSES:
-                stats["refused"] = status
-            _record_answer(client, entry["id"], feed_url, status)
+            problem = None
+        if status in config.REFUSAL_STATUSES:
+            stats["refused"] = status
+        else:
+            # Until 2026-12-27 this went no further than the log: NOAA's
+            # feed failed four polls with 504s and 500s beside a host row
+            # that read 0 errors.
+            stats["failing"] = problem or (f"HTTP {status}" if status else "no answer")
+        _record_answer(client, entry["id"], feed_url, status, problem)
         return stats
-    _record_answer(client, entry["id"], feed_url, resp.status_code)
 
     # The feed's validators (ETag, Last-Modified) are what make the next
     # poll a cheap 304 — so they are stored only once this response has
@@ -1638,6 +1652,7 @@ def poll_source(client, wayback, conn, entry):
     # response is simply fetched in full next time; items already stored
     # are skipped by _already_ingested, so nothing is taken twice.
     if resp.status_code == 304:
+        _record_answer(client, entry["id"], feed_url, resp.status_code)
         _record_poll(conn, entry, resp)
         stats["feed_status"] = "not-modified"
         return stats
@@ -1647,7 +1662,10 @@ def poll_source(client, wayback, conn, entry):
         _record_poll(conn, entry, None)  # polled, but no validators to trust
         stats["feed_status"] = "unparsable"
         stats["errors"] += 1
+        stats["failing"] = "the answer is not a readable feed"
+        _record_answer(client, entry["id"], feed_url, resp.status_code, stats["failing"])
         return stats
+    _record_answer(client, entry["id"], feed_url, resp.status_code)
     stats["feed_status"] = f"{fmt}:{len(items)}"
     pending, seen = [], set()
     for item in items:
@@ -1769,8 +1787,12 @@ def _poll_isolated(client, wayback, conn, entry):
         except Exception as rb_exc:  # noqa: BLE001 — isolation must not raise
             logger.warning("%s: rollback after crash failed: %r", entry["id"], rb_exc)
         logger.warning("%s: poll crashed: %r", entry["id"], exc)
-        return {"id": entry["id"], "feed_status": "crash", "new_items": 0,
-                "articles_fetched": 0, "wayback_submitted": 0, "errors": 1}
+        out = {"id": entry["id"], "feed_status": "crash", "new_items": 0,
+               "articles_fetched": 0, "wayback_submitted": 0, "errors": 1}
+        # Our own budget refusing us is not the publisher failing.
+        if not isinstance(exc, (BudgetExceededError, RateLimitFloorError)):
+            out["failing"] = f"our poll crashed ({type(exc).__name__})"
+        return out
 
 
 def run(client, wayback, conn, entries):

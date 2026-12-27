@@ -231,9 +231,15 @@ for two days in December 2026.
 
 ```sh
 deploy/vps/scripts/box.sh 'sudo docker exec fapd-backend uv run python scripts/source_behaviour.py'
-#   exit 0 and four zero counts on a normal day; exit 1 when anything is
-#   slowed, held or refusing (the lines name the host or source)
+#   exit 0 and five zero counts on a normal day; exit 1 when anything is
+#   slowed, held or refusing, or a source failed a poll in the window
+#   (the lines name the host or source)
 ```
+
+A **failing** source (2026-12-27) is one whose feed could not be read: a
+server error, no answer, or a body that is not a feed. That is the
+publisher's trouble, not a refusal. The collector already asks it less, so
+report it and leave it; a source failing for days may have moved its feed.
 
 Anything other than zeros is a finding to report first, with the host or
 source named. The response to a slow-down or a hold is never another path,

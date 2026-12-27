@@ -552,28 +552,37 @@ class AgencyHostWorker(Worker):
             results = [agencies._poll_isolated(client, wayback, conn, e)
                        for e in self.entries]
             slowed = [r for r in results if r.get("slowed")]
-            # A poll that reached the host and was not asked to slow down is
-            # a clean poll; three in a row halve a slowed host's interval.
-            asked = [r for r in results if r.get("feed_status") not in ("held", "slowed")]
+            # A poll that reached the host, was not asked to slow down and
+            # got a readable answer is a clean poll; three in a row halve a
+            # slowed host's interval. A server error is not a clean answer.
+            asked = [r for r in results if r.get("feed_status") not in ("held", "slowed")
+                     and not r.get("failing")]
             if asked and not slowed and hasattr(client, "record_clean_poll"):
                 client.record_clean_poll(self.pace_host)
         stats = {"new_items": sum(r["new_items"] for r in results),
                  "journaled": journal_new(conn, "agency", cycle_id)}
         # The host's row is what the public source pages read, for every
         # source on the host. It fails when the host asked us to slow down,
-        # or when every source on it is refused or held (NIH: one source,
-        # refused on every poll). One refused source among several does not
+        # or when every source on it is refused, held or failing (NIH: one
+        # source, refused on every poll; NOAA, 2026-12-27: one source,
+        # answering 504). A failed row also widens the worker's wait, up to
+        # 8x, so a struggling server is asked less often, not more. One
+        # refused or failing source among several does not
         # mark its siblings degraded; it is reported on its own, through
         # its notice, the access record and the nightly report.
         refused = [f"{r['id']} refused (HTTP {r['refused']})"
                    for r in results if r.get("refused")]
         held = [f"{r['id']} held after refusals" for r in results if r.get("held")]
+        failing = [f"{r['id']} failing ({r['failing']})"
+                   for r in results if r.get("failing")]
         if refused or held:
             stats["refusals"] = refused + held
+        if failing:
+            stats["failing"] = failing
         if slowed:
             stats["degraded"] = f"{slowed[0]['slowed']} asked us to slow down"
-        elif results and len(refused) + len(held) == len(results):
-            stats["degraded"] = "; ".join(refused + held)
+        elif results and len(refused) + len(held) + len(failing) == len(results):
+            stats["degraded"] = "; ".join(refused + held + failing)
         if stats["new_items"]:
             provenance.export_manifest(conn)
         return stats

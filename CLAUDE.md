@@ -383,6 +383,15 @@ deploy/dev/scripts/dev-up.sh                  # local prod-image render at local
   retries, then 403 on every poll, and a host row that read 0 errors. Do
   not make `SlowDownError` a `requests` exception, and do not restore the
   in-place ladder for 429.
+- **A failing host is asked once a poll, and never reads clean** (GUIDE §4
+  rule 5, amended 2026-12-27). A feed that cannot be read (5xx, no answer,
+  unreadable robots.txt, a body that is not a feed) sets
+  `source_access.failures_in_row`; while it is set, `AgencyClient` makes
+  one attempt per request to that host, and a host whose every source is
+  failing records `ok=False`, which doubles its wait up to 8x. The first
+  failure keeps the full retry ladder on purpose: most are a blip. A
+  budget refusal is ours and is never counted. Do not restore in-place
+  retries for a host that is already failing.
 - **`IMAP_FILE_TO` is set on the production host and nowhere else.**
   Filing moves handled mail out of INBOX, and the poll reads INBOX only,
   so a second host filing mail (a laptop run, the dev stack) would hide
@@ -1034,3 +1043,14 @@ live in `.claude/agents/fapd-*.md` (tracked).
   for the operator before any code: a 429 is never retried in place and
   slows the whole host; a new refusal holds its source; and a slow-down,
   a refusal or a robots.txt change reaches the operator as a notice.
+- **2026-12-27** — **A source that cannot be read is seen, and asked less**
+  (operator: "Ensure we have visibility and are reacting appropriately to
+  servers having issues. Polite poling and requests, always."). NOAA's feed
+  failed four polls that morning with 504s and 500s, five tries each, while
+  the host's row read 0 errors: `poll_source` returned the error in its
+  stats and nothing above it looked, because the 2026-12-20 work covered
+  only slow-downs and refusals. GUIDE §4 gains rule 5. Measured first, over
+  30 days and 34,581 agency polls: 9 polls failed outright on a server
+  error or no answer, so a notice on the second in a row is rare, and 14 of
+  24 retried polls succeeded in place, so the first failure keeps its
+  retries. Fewer requests to a struggling server, none sooner.

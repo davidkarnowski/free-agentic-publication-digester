@@ -1,5 +1,6 @@
-"""What sources told us lately: requests to slow down, refusals, holds and
-robots.txt changes (GUIDE §4, amended 2026-12-20). Read-only.
+"""What sources told us lately: requests to slow down, refusals, holds,
+failing feeds and robots.txt changes (GUIDE §4, amended 2026-12-20 and
+2026-12-27). Read-only.
 
     uv run python scripts/source_behaviour.py            # last 48 hours
     uv run python scripts/source_behaviour.py --hours 24
@@ -8,8 +9,8 @@ Reads the fetch log the client writes (`config.FETCH_LOG_DB`). Expected
 output on a normal day: no events, nothing slowed, nothing held, and no
 refusal counts. Anything else is a finding to report first; the response is
 never another path, client or identity (the operator rules on a held
-source). Exit status 1 when anything is slowed, held or refusing, so a
-health check can act on it.
+source). Exit status 1 when anything is slowed, held or refusing, or a
+source failed a poll in the window, so a health check can act on it.
 """
 
 import argparse
@@ -41,6 +42,13 @@ def main(argv=None):
         except sqlite3.OperationalError:
             print("this fetch log predates the 2026-12-20 record; nothing to read")
             events, slowed, held = [], [], []
+        try:
+            failing = con.execute(
+                "SELECT source_id, host, last_status, failures_in_row, failing_since"
+                " FROM source_access WHERE failures_in_row > 0 ORDER BY source_id").fetchall()
+        except sqlite3.OperationalError:
+            print("this fetch log predates the 2026-12-27 record of failing sources")
+            failing = []
         refusals = {}
         for url, status in con.execute(
                 "SELECT url, status FROM fetch_log WHERE status IN (429, 401, 403, 451)"
@@ -64,11 +72,16 @@ def main(argv=None):
     print(f"sources held now: {len(held)}")
     for sid, host, status, hs in held:
         print(f"  {sid} ({host}): held since {hs}, last answer {status}")
+    print(f"sources failing now: {len(failing)}")
+    for sid, host, status, n, began in failing:
+        print(f"  {sid} ({host}): {n} failed poll(s) in a row since {began},"
+              f" last answer {status or 'none'}")
     print(f"429/401/403/451 answers, last {args.hours} h (robots.txt excluded): "
           f"{sum(refusals.values())}")
     for (host, status), n in sorted(refusals.items()):
         print(f"  {host} {status}: {n}")
-    return 1 if (slowed or held or refusals) else 0
+    failed = failing or any(kind == "failing" for _, kind, *_ in events)
+    return 1 if (slowed or held or refusals or failed) else 0
 
 
 if __name__ == "__main__":

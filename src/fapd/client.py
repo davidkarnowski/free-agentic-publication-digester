@@ -33,6 +33,11 @@ A source whose feed refuses us twice in a row is held to one try a day
 (`source_access`), and every change is written to `source_events` and
 sent to the operator as a notice, once per change.
 
+A source whose feed cannot be read (a server error, no answer, a body that
+is not a feed) is recorded the same way (amended 2026-12-27): its host is
+asked once per request instead of five times until it answers, and two
+failed polls in a row are a notice.
+
 `ProbeClient` is AgencyClient under the 'probe' fetch-log label, so
 source statistics can tell probe traffic from real collection; its spend
 is still agency-class spend (same budget, counted across both labels).
@@ -131,12 +136,14 @@ CREATE TABLE IF NOT EXISTS source_access (
     last_ok_at      TEXT,
     last_try_at     TEXT,
     refusals_in_row INTEGER NOT NULL DEFAULT 0,
-    held_since      TEXT                        -- set: polled at most once a day
+    held_since      TEXT,                       -- set: polled at most once a day
+    failures_in_row INTEGER NOT NULL DEFAULT 0, -- unreadable polls in a row, refusals aside
+    failing_since   TEXT                        -- set while failures_in_row > 0
 );
 CREATE TABLE IF NOT EXISTS source_events (
     id        INTEGER PRIMARY KEY,
     ts_utc    TEXT NOT NULL,
-    kind      TEXT NOT NULL,  -- slowdown | refused | held | robots_changed | recovered
+    kind      TEXT NOT NULL,  -- slowdown | refused | held | failing | robots_changed | recovered
     host      TEXT,
     source_id TEXT,
     status    INTEGER,
@@ -254,6 +261,19 @@ class HttpClient:
         if "client" not in cols:
             self._db.execute("ALTER TABLE fetch_log ADD COLUMN client TEXT")
             self._db.commit()
+        # 2026-12-27: failing sources. Every host worker builds a client in
+        # the same minute after a deploy, so another one may add the column
+        # between the check and the ALTER; that is the outcome we wanted.
+        cols = {r[1] for r in self._db.execute("PRAGMA table_info(source_access)")}
+        for name, decl in (("failures_in_row", "INTEGER NOT NULL DEFAULT 0"),
+                           ("failing_since", "TEXT")):
+            if name not in cols:
+                try:
+                    self._db.execute(f"ALTER TABLE source_access ADD COLUMN {name} {decl}")
+                    self._db.commit()
+                except sqlite3.OperationalError as exc:
+                    if "duplicate column" not in str(exc):
+                        raise
 
     # -- subclass hooks ------------------------------------------------------
 
@@ -339,11 +359,13 @@ class HttpClient:
     # -- public API ----------------------------------------------------------
 
     def get(self, url, params=None, headers=None, min_interval=None,
-            defer_retry=False, attempt_no=1):
+            defer_retry=False, attempt_no=1, max_attempts=None):
         """GET an absolute URL. Returns a 2xx/304 Response or raises.
 
         By default a 429/5xx or a connection failure is retried in place,
         up to `config.MAX_ATTEMPTS` tries, waiting what the server asks.
+        `max_attempts` lowers that for one request (a host already failing
+        is asked once a poll, GUIDE §4); it never raises it.
 
         With `defer_retry=True` the request is made exactly once and a
         "not ready" answer raises `RetryLaterError` instead of sleeping.
@@ -364,12 +386,13 @@ class HttpClient:
         if headers:
             req_headers.update(headers)
 
-        tries = (attempt_no,) if defer_retry else range(1, config.MAX_ATTEMPTS + 1)
+        last = min(max_attempts or config.MAX_ATTEMPTS, config.MAX_ATTEMPTS)
+        tries = (attempt_no,) if defer_retry else range(1, last + 1)
         for attempt in tries:
             self._check_daily_budget()
             self._check_hourly_ceiling()
             self._pace(min_interval)
-            logger.debug("GET %s (attempt %d/%d)", shown_url, attempt, config.MAX_ATTEMPTS)
+            logger.debug("GET %s (attempt %d/%d)", shown_url, attempt, last)
             started = self._monotonic()
             try:
                 resp = self._session.get(
@@ -387,7 +410,7 @@ class HttpClient:
                     raise RetryLaterError(
                         f"GET {shown_url} did not connect: {detail}",
                         self._backoff(attempt)) from None
-                if attempt == config.MAX_ATTEMPTS:
+                if attempt == last:
                     logger.error("GET %s failed after %d attempts: %s",
                                  shown_url, attempt, detail)
                     raise
@@ -420,7 +443,7 @@ class HttpClient:
                     raise RetryLaterError(
                         f"HTTP {resp.status_code} from {shown_url}",
                         delay, status=resp.status_code)
-                if attempt == config.MAX_ATTEMPTS:
+                if attempt == last:
                     logger.error("GET %s: HTTP %d, out of attempts", shown_url, resp.status_code)
                     self._raise_for_status(resp)
                 if delay > config.MAX_RETRY_WAIT_SECONDS:
@@ -437,7 +460,7 @@ class HttpClient:
                 logger.warning(
                     "GET %s: HTTP %d — waiting %.0fs (%s) before retry %d/%d",
                     shown_url, resp.status_code, delay, source,
-                    attempt + 1, config.MAX_ATTEMPTS,
+                    attempt + 1, last,
                 )
                 self._sleep(delay)
                 continue
@@ -680,24 +703,39 @@ class HttpClient:
                or _utc_stamp(dt.datetime.now(dt.UTC) - recheck) >= last)
         return due, row[0]
 
-    def record_source_answer(self, source_id, host, status):
+    def host_failing(self, host):
+        """Whether a source on this host failed its latest poll (GUIDE §4,
+        amended 2026-12-27). Such a host is asked once per request, not
+        retried in place: it is already struggling."""
+        since = _utc_stamp(dt.datetime.now(dt.UTC)
+                           - dt.timedelta(hours=config.SOURCE_FAILING_STALE_HOURS))
+        return self._db.execute(
+            "SELECT 1 FROM source_access WHERE host = ? AND failures_in_row > 0"
+            " AND last_try_at >= ? LIMIT 1", (host.lower(), since)).fetchone() is not None
+
+    def record_source_answer(self, source_id, host, status, problem=None):
         """What a source's feed or index URL answered (None: no answer).
         Two refusals in a row hold the source; a normal answer releases it.
-        Each change is an event and a notice, once."""
+        `problem` names a poll that failed for a reason the status does not
+        show (a body that is not a feed, a robots.txt that could not be
+        read). Each change is an event and a notice, once."""
         host = (host or "").lower()
         now = _utc_stamp()
         row = self._db.execute(
-            "SELECT refusals_in_row, held_since FROM source_access WHERE source_id = ?",
-            (source_id,)).fetchone()
+            "SELECT refusals_in_row, held_since, failures_in_row, failing_since"
+            " FROM source_access WHERE source_id = ?", (source_id,)).fetchone()
         refusals, held = (int(row[0] or 0), row[1]) if row else (0, None)
-        ok = status is not None and (200 <= status < 300 or status == 304)
+        failures, failing_since = (int(row[2] or 0), row[3]) if row else (0, None)
+        ok = (not problem and status is not None
+              and (200 <= status < 300 or status == 304))
         if ok:
             self._db.execute(
                 "INSERT INTO source_access (source_id, host, last_status, last_ok_at,"
                 " last_try_at, refusals_in_row, held_since) VALUES (?, ?, ?, ?, ?, 0, NULL)"
                 " ON CONFLICT (source_id) DO UPDATE SET host = excluded.host,"
                 " last_status = excluded.last_status, last_ok_at = excluded.last_ok_at,"
-                " last_try_at = excluded.last_try_at, refusals_in_row = 0, held_since = NULL",
+                " last_try_at = excluded.last_try_at, refusals_in_row = 0, held_since = NULL,"
+                " failures_in_row = 0, failing_since = NULL",
                 (source_id, host, status, now, now))
             self._db.commit()
             if refusals or held:
@@ -706,21 +744,45 @@ class HttpClient:
                 notices.source_recovered(
                     source_id, "The source answered normally again after refusing us."
                     + (" Its hold is lifted." if held else ""))
+            elif failures:
+                self._record_event(
+                    "recovered", host=host, source_id=source_id, status=status,
+                    detail=f"readable again after {failures} failed poll(s) since"
+                           f" {failing_since}")
+                # Told of the return only if told of the failure.
+                if failures >= config.SOURCE_FAILING_NOTICE_AFTER:
+                    notices.source_recovered(
+                        source_id, f"The source is readable again after {failures} failed"
+                        f" polls in a row, since {failing_since}.")
             return
         if status in config.REFUSAL_STATUSES:
             refusals += 1
             newly_held = refusals >= config.SOURCE_HOLD_AFTER_REFUSALS and not held
             if newly_held:
                 held = now
+        else:
+            failures += 1
+            failing_since = failing_since or now
         self._db.execute(
             "INSERT INTO source_access (source_id, host, last_status, last_try_at,"
-            " refusals_in_row, held_since) VALUES (?, ?, ?, ?, ?, ?)"
+            " refusals_in_row, held_since, failures_in_row, failing_since)"
+            " VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
             " ON CONFLICT (source_id) DO UPDATE SET host = excluded.host,"
             " last_status = excluded.last_status, last_try_at = excluded.last_try_at,"
-            " refusals_in_row = excluded.refusals_in_row, held_since = excluded.held_since",
-            (source_id, host, status, now, refusals, held))
+            " refusals_in_row = excluded.refusals_in_row, held_since = excluded.held_since,"
+            " failures_in_row = excluded.failures_in_row,"
+            " failing_since = excluded.failing_since",
+            (source_id, host, status, now, refusals, held, failures, failing_since))
         self._db.commit()
         if status not in config.REFUSAL_STATUSES:
+            what = problem or (f"HTTP {status}" if status else "no answer")
+            if failures == 1:
+                self._record_event("failing", host=host, source_id=source_id,
+                                   status=status, detail=f"feed or index not readable: {what}")
+            if failures == config.SOURCE_FAILING_NOTICE_AFTER:
+                logger.warning("%s: %d failed polls in a row (%s) — one try a poll and"
+                               " longer waits until it answers", source_id, failures, what)
+                notices.source_failing(source_id, host, what, failures, failing_since)
             return
         if refusals == 1:
             self._record_event("refused", host=host, source_id=source_id, status=status,
@@ -865,7 +927,13 @@ class AgencyClient(HttpClient):
             logger.info("%s robots.txt sets crawl-delay %.0fs — honoring it"
                         " (one request per %.0fs to this host)",
                         host, crawl_delay, crawl_delay)
-        return super().get(url, params, headers=headers, min_interval=crawl_delay)
+        return super().get(url, params, headers=headers, min_interval=crawl_delay,
+                           max_attempts=self._attempts_for(host))
+
+    def _attempts_for(self, host):
+        """One try for a host that is already failing, else the default
+        (GUIDE §4, amended 2026-12-27)."""
+        return 1 if self.host_failing(host) else None
 
     def _robots_verdict(self, url):
         """(allowed, crawl_delay). Fail-open on 4xx per RFC 9309; fail-closed
@@ -948,7 +1016,8 @@ class AgencyClient(HttpClient):
         verdict itself is 'no robots.txt here'."""
         robots_url = f"https://{host}/robots.txt"
         try:
-            resp = HttpClient.get(self, robots_url)  # paced, budgeted, logged
+            resp = HttpClient.get(self, robots_url,  # paced, budgeted, logged
+                                  max_attempts=self._attempts_for(host))
         except requests.HTTPError as exc:
             status = getattr(exc.response, "status_code", None)
             if status is not None and 400 <= status < 500:
