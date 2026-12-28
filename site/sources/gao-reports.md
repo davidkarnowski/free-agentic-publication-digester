@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 36 item(s) in the last 14 days; most recent 2026-12-22; 0 of 330 request(s) to www.gao.gov returned no content.
+**delivering** — 34 item(s) in the last 14 days; most recent 2026-12-22; 0 of 329 request(s) to www.gao.gov returned no content.
 
-This label has held since 2026-10-27T04:09:39Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-10-27T04:09:39Z (UTC) and was last re-checked 2026-12-28T04:46:58Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,24 +67,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 36 in 14 days (2.57 per day) · most recent 2026-12-22 |
-| Content length | 3,729 characters average, 3,791 median (shortest 814, longest 4,829) |
+| Items ingested | 34 in 14 days (2.43 per day) · most recent 2026-12-22 |
+| Content length | 3,725 characters average, 3,791 median (shortest 814, longest 4,829) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.gao.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.gao.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-27T05:00:15.878+00:00 UTC.
+last answered request 2026-12-28T05:00:19.846+00:00 UTC.
 
-36 item(s) in the last 14 days; most recent 2026-12-22; 0 of 330 request(s) to www.gao.gov returned no content.
+34 item(s) in the last 14 days; most recent 2026-12-22; 0 of 329 request(s) to www.gao.gov returned no content.
 
 ### All time
 
-- **Our requests to www.gao.gov, all time (since 2026-07-30):** 3,901 request(s) · 3,901 answered · 0 returned no content
+- **Our requests to www.gao.gov, all time (since 2026-07-30):** 3,925 request(s) · 3,925 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.gao.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-28 | 0 | 25 | 120 |
 | 2026-11-29 | 0 | 25 | 118 |
 | 2026-11-30 | 4 | 25 | 121 |
 | 2026-12-01 | 2 | 26 | 146 |
@@ -123,7 +122,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 | 24 | 183 |
 | 2026-12-25 | 0 | 26 | 188 |
 | 2026-12-26 | 0 | 25 | 188 |
-| 2026-12-27 | 0 | 1 | 263 |
+| 2026-12-27 | 0 | 24 | 196 |
+| 2026-12-28 | 0 | 1 | 183 |
 
 ## Our ingestion assessment
 
