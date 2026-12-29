@@ -6,7 +6,7 @@
 
 # SEC Press Releases
 
-active · ingestion health: delivering · Executive · Tier 1 · RSS feed · Independent agency
+active · ingestion health: quiet · Executive · Tier 1 · RSS feed · Independent agency
 
 Official site: https://www.sec.gov/newsroom/press-releases · All sources: [sources.md](../sources.md)
 
@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-21; 0 of 334 request(s) to www.sec.gov returned no content.
+**quiet** — Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-08-27T22:46:31Z (UTC) and was last re-checked 2026-12-28T04:46:58Z (UTC).
+This label has held since 2026-08-27T22:46:31Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,18 +72,18 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-21 |
-| Content length | 6,210 characters average, 6,298 median (shortest 4,974, longest 7,061) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-21 |
+| Content length | 6,519 characters average, 6,622 median (shortest 5,769, longest 7,061) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.sec.gov | 334 request(s) · 334 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.sec.gov | 333 request(s) · 333 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-28T05:00:19.795+00:00 UTC.
+last answered request 2026-12-29T05:00:17.825+00:00 UTC.
 
-5 item(s) in the last 14 days; most recent 2026-12-21; 0 of 334 request(s) to www.sec.gov returned no content.
+Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.sec.gov, all time (since 2026-07-30):** 4,020 request(s) · 4,016 answered · 4 returned no content
+- **Our requests to www.sec.gov, all time (since 2026-07-30):** 4,045 request(s) · 4,041 answered · 4 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.sec.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-29 | 0 | 25 | 102 |
 | 2026-11-30 | 0 | 25 | 124 |
 | 2026-12-01 | 1 | 27 | 136 |
 | 2026-12-02 | 1 | 26 | 145 |
@@ -122,12 +121,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 | 26 | 133 |
 | 2026-12-26 | 0 | 25 | 137 |
 | 2026-12-27 | 0 | 25 | 163 |
-| 2026-12-28 | 0 | 1 | 26 |
+| 2026-12-28 | 0 | 25 | 141 |
+| 2026-12-29 | 0 | 1 | 206 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the SEC Press Releases RSS feed (registered 2026-07-26, status active, tier 1). Feed descriptions are teasers averaging about 251 characters, and we fetch full article text from each item's own page in full delivery mode. Over the 14-day window we recorded 4 items, a rate of 0.29 per day, with the most recent dated 2026-11-25. Extracted article text averaged 6,310 characters (median 6,668; range 4,319 to 7,584). All 334 requests to www.sec.gov returned content, an error rate of 0.0%, and the collector shows no consecutive errors. The registry notes record only the 2026-07-26 probe, which verified the feed end to end, and no incidents are recorded. Compared with the previous assessment dated 2026-10-29, the 14-day item count is unchanged at 4, the most recent item date moved from 2026-10-23 to 2026-11-25, average extracted length rose from 5,441 to 6,310 characters, and the error rate remained at 0.0%. Health is recorded as delivering.
+We ingest SEC Press Releases through its RSS feed in full delivery mode, fetching article text from each item's own page. Feed descriptions are teasers averaging about 251 characters, and extracted article text in the current window averages 6,519 characters (median 6,622, range 5,769 to 7,061). Over the 14-day window we recorded 4 items, a rate of 0.29 per day, with the most recent dated 2026-12-21, 8 days before measurement. Health reads quiet. Of 333 requests to www.sec.gov, all returned content, an error rate of 0.0%, and the collector shows no consecutive errors. The registry notes record only the 2026-07-26 probe, which verified the feed end to end, and no incidents. Compared with the previous assessment of 2026-11-28, the item count is unchanged at 4, the most recent item date moved from 2026-11-25 to 2026-12-21, average extracted length rose from 6,310 to 6,519 characters, the error rate stayed at 0.0%, and health changed from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-28 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

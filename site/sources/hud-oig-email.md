@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-19, 39 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-19, 40 days ago (quiet past 7 days).
 
-This label has held since 2026-11-27T05:10:42Z (UTC) and was last re-checked 2026-12-28T04:46:58Z (UTC).
+This label has held since 2026-11-27T05:10:42Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -74,7 +74,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-19, 39 days ago (quiet past 7 days).
+Most recent item 2026-11-19, 40 days ago (quiet past 7 days).
 
 ### All time
 
@@ -88,6 +88,6 @@ No requests and no items were recorded in the last 30 days, so there is nothing 
 
 **Model-written ingestion assessment**
 
-We ingest HUD Inspector General bulletins sent by hudoig@info.hudoig.gov to the project mailbox, in full-text delivery mode, through the email adapter with raw capture and DKIM verification. The subscription was confirmed 2026-07-29; the registry status is planned and the tier is 3. Over the 14-day window we recorded two bulletins, a rate of 0.14 per day, with an average of 1,858 characters (range 1,836 to 1,881) and the most recent dated 2026-11-19. The mailbox counters show two messages, two bulletins, zero errors, and zero refused deliveries. Health is recorded as quiet, with the most recent item 9 days old. The registry notes record that the signup page returned HTTP 403 to our identified client, and that this response is recorded as observed. They describe this stream as Inspector General oversight material, and describe it as partial coverage of the department, since the newsroom returned HTTP 403 to our client and a HUD-NEWS-L signup did not complete. Compared with the previous assessment dated 2026-11-18, which recorded one bulletin dated 2026-11-17 at 1,836 characters with health delivering, the window count rose from one to two, the most recent item date moved to 2026-11-19, and health is now recorded as quiet.
+We ingest HUD Inspector General bulletins sent by the HUD OIG subscription sender to the project mailbox, in full-text delivery mode, through the email adapter with raw capture and DKIM verification. The subscription was confirmed on 2026-07-29, and the registry status reads planned at tier 3. Over the 14-day window we recorded no items. The mailbox shows zero messages, zero bulletins, zero errors, and zero refused deliveries. The most recent item is dated 2026-11-19, 40 days before measurement, and health reads quiet. The registry notes record that the signup page returned HTTP 403 to our identified client, which is recorded as observed. They describe this stream as Inspector General oversight material and as partial coverage of the department, since the department newsroom returned HTTP 403 to our client and a HUD-NEWS-L signup did not complete. Compared with the previous assessment of 2026-11-28, which recorded two bulletins at 0.14 per day with an average of 1,858 characters, the window count fell from two to zero, the rate fell from 0.14 to 0.0 per day, the most recent date is unchanged at 2026-11-19, the mailbox count fell from two messages to zero, and health reads quiet in both assessments.
 
-_Model-written assessment of our own ingestion, generated 2026-11-28 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

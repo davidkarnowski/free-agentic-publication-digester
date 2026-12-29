@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 10 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-18, 11 days ago (quiet past 7 days).
 
-This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-28T04:46:58Z (UTC).
+This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,15 +71,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-18 |
 | Content length | 1,636 characters average, 1,636 median (shortest 1,636, longest 1,636) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.fmc.gov | 333 request(s) · 333 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.fmc.gov | 332 request(s) · 332 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-28T05:00:20.504+00:00 UTC.
+last answered request 2026-12-29T05:00:18.966+00:00 UTC.
 
-Most recent item 2026-12-18, 10 days ago (quiet past 7 days).
+Most recent item 2026-12-18, 11 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.fmc.gov, all time (since 2026-10-05):** 2,126 request(s) · 2,126 answered · 0 returned no content
+- **Our requests to www.fmc.gov, all time (since 2026-10-05):** 2,151 request(s) · 2,151 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -89,7 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.fmc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-29 | 0 | 24 | 65 |
 | 2026-11-30 | 0 | 25 | 68 |
 | 2026-12-01 | 0 | 26 | 200 |
 | 2026-12-02 | 0 | 24 | 86 |
@@ -118,7 +117,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 | 27 | 85 |
 | 2026-12-26 | 0 | 25 | 78 |
 | 2026-12-27 | 0 | 25 | 87 |
-| 2026-12-28 | 0 | 1 | 95 |
+| 2026-12-28 | 0 | 25 | 81 |
+| 2026-12-29 | 0 | 1 | 100 |
 
 ## Our ingestion assessment
 
