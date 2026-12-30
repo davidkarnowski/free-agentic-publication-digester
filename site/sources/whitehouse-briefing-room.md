@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 33 item(s) in the last 14 days; most recent 2026-12-28; 0 of 1317 request(s) to www.whitehouse.gov returned no content.
+**delivering** — 30 item(s) in the last 14 days; most recent 2026-12-29; 0 of 1317 request(s) to www.whitehouse.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
+This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,24 +67,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 100 request(s) (100 answered, 0 returned no content) · 6 item(s) ingested
+Last 24 hours: 100 request(s) (100 answered, 0 returned no content) · 2 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 33 in 14 days (2.36 per day) · most recent 2026-12-28 |
-| Content length | 119 characters average, 121 median (shortest 60, longest 171) |
+| Items ingested | 30 in 14 days (2.14 per day) · most recent 2026-12-29 |
+| Content length | 116 characters average, 120 median (shortest 60, longest 161) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to www.whitehouse.gov | 1,317 request(s) · 1,317 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-29T05:00:21.487+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2026-12-30T05:00:15.871+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-33 item(s) in the last 14 days; most recent 2026-12-28; 0 of 1317 request(s) to www.whitehouse.gov returned no content.
+30 item(s) in the last 14 days; most recent 2026-12-29; 0 of 1317 request(s) to www.whitehouse.gov returned no content.
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 12,025 request(s) · 12,008 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 12,125 request(s) · 12,108 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-30 | 3 | 102 | 80 |
 | 2026-12-01 | 3 | 100 | 93 |
 | 2026-12-02 | 5 | 96 | 83 |
 | 2026-12-03 | 4 | 105 | 77 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-26 | 0 | 100 | 73 |
 | 2026-12-27 | 0 | 96 | 76 |
 | 2026-12-28 | 6 | 100 | 65 |
-| 2026-12-29 | 0 | 4 | 106 |
+| 2026-12-29 | 2 | 100 | 78 |
+| 2026-12-30 | 0 | 4 | 113 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the White House briefing room through an HTML index of the /news/ listing, since /briefing-room/ redirects there, in feed-only mode with one listing request per poll and no article pages fetched. The listing carries releases, briefings and statements, and fact sheets. Items under /presidential-actions/ are excluded by an index_exclude_path setting because the presidential-action feeds already ingest them. Over the 14-day window we recorded 29 items, at 2.07 per day, most recently dated 2026-11-25, with a median of 122 characters and an average of 121. Entries we cannot date are dropped rather than dated by observation, and the listing shows its first page only. All 1,322 requests to www.whitehouse.gov were answered, and the host is shared with four registered sources. Since the previous assessment on 2026-10-30, which recorded 30 items with the most recent dated 2026-10-29 and one no-content request, the count has fallen from 30 to 29, the most recent date has moved to 2026-11-25, and no requests returned no content.
+We ingest the White House briefing room through an HTML index of the /news/ listing, since /briefing-room/ redirects there. We run in feed-only mode with one listing request per poll and no article pages. The listing carries releases, briefings and statements, and fact sheets. Items under /presidential-actions/ are excluded by an index_exclude_path setting because the presidential-action feeds already ingest them. Entries we cannot date are dropped rather than dated by observation, and only the first page of the listing is read. In the current 14-day window we recorded 30 items, a rate of 2.14 per day, with the most recent dated 2026-12-29. Item text averages 116 characters (median 120, range 60 to 161). Of 1,317 requests to www.whitehouse.gov, all were answered with no requests returning no content, and the host is shared with four registered sources. Health reads delivering. Compared with the previous assessment of 2026-11-29, the item count rose from 29 to 30, the most recent date moved from 2026-11-25 to 2026-12-29, average length fell from 121 to 116 characters, and requests moved from 1,322 to 1,317, all answered.
 
-_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

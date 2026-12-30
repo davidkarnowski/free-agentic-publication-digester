@@ -6,7 +6,7 @@
 
 # OCC News Releases
 
-active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Department of the Treasury
+active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Department of the Treasury
 
 Official site: https://www.occ.gov/news-issuances/news-releases/ · All sources: [sources.md](../sources.md)
 
@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-17, 12 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-29; 0 of 667 request(s) to www.occ.gov returned no content.
 
-This label has held since 2026-12-25T05:07:00Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
+This label has held since 2026-12-29T21:12:33Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,24 +62,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 50 request(s) (50 answered, 0 returned no content) · no items ingested
+Last 24 hours: 53 request(s) (53 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-17 |
-| Content length | 4,942 characters average, 4,942 median (shortest 4,941, longest 4,944) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-29 |
+| Content length | 4,932 characters average, 4,941 median (shortest 4,911, longest 4,944) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.occ.gov | 664 request(s) · 664 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.occ.gov | 667 request(s) · 667 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-29T05:00:19.411+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
+last answered request 2026-12-30T05:00:13.696+00:00 UTC; this host serves 2 registered sources, so these figures are host-wide.
 
-Most recent item 2026-12-17, 12 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-29; 0 of 667 request(s) to www.occ.gov returned no content.
 
 ### All time
 
-- **Our requests to www.occ.gov, all time (since 2026-10-05):** 4,338 request(s) · 4,337 answered · 1 returned no content
+- **Our requests to www.occ.gov, all time (since 2026-10-05):** 4,391 request(s) · 4,390 answered · 1 returned no content
 
 This host serves 2 registered sources, so these figures are host-wide.
 
@@ -91,7 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.occ.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-30 | 0 | 52 | 207 |
 | 2026-12-01 | 3 | 56 | 209 |
 | 2026-12-02 | 1 | 51 | 205 |
 | 2026-12-03 | 0 | 50 | 212 |
@@ -120,12 +119,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-26 | 0 | 50 | 202 |
 | 2026-12-27 | 0 | 51 | 201 |
 | 2026-12-28 | 0 | 50 | 208 |
-| 2026-12-29 | 0 | 2 | 209 |
+| 2026-12-29 | 1 | 53 | 205 |
+| 2026-12-30 | 0 | 2 | 230 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest OCC News Releases from the occ_news RSS feed in full mode, fetching each new release's own page for its text. The feed carries no GUIDs, so item identity is the release link, and its dates are in RFC 822 form without a weekday. Descriptions are teasers of about 250 characters. The registry notes state that the listing page carries no per-entry date, so the feed was activated on 2026-10-05 as the channel. Over the 14-day window we recorded 4 items at 0.29 per day, compared with 9 items at 0.64 per day in the previous assessment. The most recent item is dated 2026-12-17, compared with 2026-12-04 previously. Article text averaged 5,435 characters (median 5,416, range 4,941 to 5,966), compared with 4,903 characters previously. Of 667 requests to www.occ.gov, all returned content, an error rate of 0.0 percent. The measured record lists the host as shared with 2 sources, compared with 1 previously. Health reads quiet, 9 days after the last item, and the collector reports no consecutive errors.
+We ingest OCC News Releases from the occ_news RSS feed in full mode, fetching each new release's own page for its text. The feed carries no GUIDs, so item identity is the release link. Its dates are in RFC 822 form without a weekday, and descriptions are teasers of about 250 characters. The registry notes record that the listing page states no per-entry date, so the feed was activated on 2026-10-05 as the channel. In the current 14-day window we recorded 3 items, a rate of 0.21 per day, with the most recent dated 2026-12-29. Health reads delivering. Article text averages 4,932 characters (median 4,941, range 4,911 to 4,944). Of 667 requests to www.occ.gov, all returned content, an error rate of 0.0 percent, and the host is shared with 2 sources. The collector shows no consecutive errors. Compared with the previous assessment of 2026-12-26, the item count fell from 4 to 3, the most recent date moved from 2026-12-17 to 2026-12-29, average article length fell from 5,435 to 4,932 characters, and health changed from quiet to delivering. Requests stayed at 667, all answered.
 
-_Model-written assessment of our own ingestion, generated 2026-12-26 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

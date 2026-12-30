@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-21, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-17T17:20:14Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
+This label has held since 2026-12-29T05:16:15Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -85,7 +85,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-21, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -97,7 +97,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
 | 2026-12-03 | 0 |
@@ -127,11 +126,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-27 | 0 |
 | 2026-12-28 | 0 |
 | 2026-12-29 | 0 |
+| 2026-12-30 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Children's Bureau News From CB bulletins through the email adapter from newsfromcb@communications.childwelfare.gov. The measured delivery mode is email-full, with the full item text in each message, and DKIM is recorded per message at ingest. The source was activated on 2026-10-01 on operator approval, after delivery was observed over the late-September changeover. In the 14-day window we measured two items, both dated 2026-12-17, measuring 324 to 383 characters with a median of 354, at a rate of 0.14 per day. The mailbox shows two bulletins and two messages, with no errors, no administrative messages, and no refused messages, last received 2026-12-17T20:21:35Z. Health reads delivering. The registry notes do not record an incident, and they note that a separate Child Welfare Information Gateway digest was reviewed and left unregistered. The previous assessment, dated 2026-12-03, recorded one bulletin dated 2026-11-24 measuring 346 characters, with health reading quiet. Since then the window count has risen from one to two, the most recent date has moved to 2026-12-17, and health has moved from quiet to delivering.
+We ingest Children's Bureau News From CB bulletins by email from newsfromcb@communications.childwelfare.gov through the email adapter. Each message carries full item text, and DKIM is recorded per message at ingest. The source was activated on 2026-10-01 on operator approval, after delivery was observed over the late-September changeover. A separate Child Welfare Information Gateway digest, My Child Welfare Librarian, was reviewed and left unregistered. In the 14-day window we measured three items, the most recent dated 2026-12-21, measuring 171 to 383 characters with a median of 324 and an average of 293, at a rate of 0.21 per day. The mailbox shows three bulletins and three messages, with no errors, administrative messages, or refused messages, last received 2026-12-21T15:46:37Z. Health reads quiet, nine days after the last item. The registry notes record no incident. Since the 2026-12-18 assessment, the window count has risen from two to three, the rate from 0.14 to 0.21 per day, the most recent date has moved from 2026-12-17 to 2026-12-21, the median has moved from 354 to 324 characters, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-18 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

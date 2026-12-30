@@ -6,7 +6,7 @@
 
 # Federal Reserve Press Releases
 
-active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Independent agency
+active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Independent agency
 
 Official site: https://www.federalreserve.gov/newsevents/pressreleases.htm · All sources: [sources.md](../sources.md)
 
@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
+**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-29; 4 of 335 request(s) to www.federalreserve.gov returned no content.
 
-This label has held since 2026-10-28T18:35:23Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
+This label has held since 2026-12-29T19:43:09Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,24 +68,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-21 |
-| Content length | 9,566 characters average, 9,418 median (shortest 9,143, longest 10,287) |
+| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-29 |
+| Content length | 9,752 characters average, 9,559 median (shortest 9,143, longest 10,495) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.federalreserve.gov | 333 request(s) · 329 answered · 4 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.2% returned no content |
+| Our requests to www.federalreserve.gov | 335 request(s) · 331 answered · 4 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.2% returned no content |
 
-last answered request 2026-12-29T05:00:18.358+00:00 UTC.
+last answered request 2026-12-30T05:00:12.660+00:00 UTC.
 
-Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
+5 item(s) in the last 14 days; most recent 2026-12-29; 4 of 335 request(s) to www.federalreserve.gov returned no content.
 
 ### All time
 
-- **Our requests to www.federalreserve.gov, all time (since 2026-07-30):** 4,030 request(s) · 3,986 answered · 44 returned no content
+- **Our requests to www.federalreserve.gov, all time (since 2026-07-30):** 4,057 request(s) · 4,013 answered · 44 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -95,7 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.federalreserve.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-30 | 0 | 25 | 81 |
 | 2026-12-01 | 1 | 26 | 101 |
 | 2026-12-02 | 0 | 25 | 67 |
 | 2026-12-03 | 0 | 25 | 74 |
@@ -124,12 +123,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-26 | 0 | 25 | 63 |
 | 2026-12-27 | 0 | 25 | 67 |
 | 2026-12-28 | 0 | 25 | 53 |
-| 2026-12-29 | 0 | 1 | 57 |
+| 2026-12-29 | 1 | 27 | 69 |
+| 2026-12-30 | 0 | 1 | 71 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Federal Reserve Press Releases through its RSS feed in full delivery mode, fetching article text from each linked page. Feed items carry a title and a teaser averaging about 109 characters, and extracted article text in the current window averages 9,566 characters (median 9,418, range 9,143 to 10,287). Over the 14-day window we recorded 4 items, a rate of 0.29 per day, with the most recent dated 2026-12-21, 8 days before measurement. Health reads quiet. Of 333 requests to www.federalreserve.gov, 329 returned content and 4 returned no content, recorded as client errors, an error rate of 1.2%. The seven-day daily view shows one such failure, on 2026-12-27. The collector shows no consecutive errors. The registry notes record the 2026-07-26 probe and the 2026-07-29 registration of the email sibling federal-reserve-email, with the web status unchanged. Compared with the previous assessment of 2026-11-28, the item count fell from 7 to 4, the most recent item date moved from 2026-11-25 to 2026-12-21, average extracted length moved from 9,728 to 9,566 characters, the error rate fell from 1.5% to 1.2%, and health changed from delivering to quiet.
+We ingest Federal Reserve Press Releases through its RSS feed in full delivery mode, fetching article text from each linked page. Feed items carry a title and a teaser of about 109 characters, as recorded in the 2026-07-26 probe. In the current 14-day window we recorded 5 items, a rate of 0.36 per day, with the most recent dated 2026-12-29. Health reads delivering. Extracted article text averages 9,752 characters (median 9,559, range 9,143 to 10,495). Of 335 requests to www.federalreserve.gov, 331 returned content and 4 returned no content, recorded as client errors, an error rate of 1.2 percent. The seven-day daily view shows one such failure, on 2026-12-27. The collector shows no consecutive errors. The registry notes record the 2026-07-26 probe and the 2026-07-29 registration of the email sibling federal-reserve-email, with the web status unchanged. Compared with the previous assessment of 2026-12-29, the item count rose from 4 to 5, the most recent date moved from 2026-12-21 to 2026-12-29, average extracted length rose from 9,566 to 9,752 characters, the error rate stayed at 1.2 percent, and health changed from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

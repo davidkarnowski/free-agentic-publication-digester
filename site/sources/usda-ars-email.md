@@ -6,7 +6,7 @@
 
 # Agricultural Research Service (email)
 
-active · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Agriculture, Agricultural Research Service
+active · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Agriculture, Agricultural Research Service
 
 Official site: https://www.ars.usda.gov/ · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-17, 12 days ago (quiet past 7 days).
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-29, delivered by email.
 
-This label has held since 2026-12-25T05:07:00Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
+This label has held since 2026-12-29T15:32:59Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,20 +67,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-17 |
-| Content length | 1,144 characters average, 1,144 median (shortest 1,144, longest 1,144) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-29 |
+| Content length | 1,326 characters average, 1,326 median (shortest 1,144, longest 1,508) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-17 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-29 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-17, 12 days ago (quiet past 7 days).
+2 item(s) in the last 14 days; most recent 2026-12-29, delivered by email.
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-30 | 0 |
 | 2026-12-01 | 0 |
 | 2026-12-02 | 0 |
 | 2026-12-03 | 0 |
@@ -121,12 +120,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
 | 2026-12-28 | 0 |
-| 2026-12-29 | 0 |
+| 2026-12-29 | 1 |
+| 2026-12-30 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Agricultural Research Service bulletins by email from usda-ars-comms@subscribers.usda.gov through the email adapter. Each message carries full text, is DKIM verified, and is archived. The bulletins carry no web link, so items cite the archived message. Registration on 2026-09-26 began ingestion from the first poll after deploy, and earlier bulletins were not backfilled. The registry notes state that the bulletin stream is the subscription's own measure of coverage and that no claim is made about the agency's full output. The 14-day window holds two items, measuring 1,144 and 1,378 characters, averaging 1,261, at a rate of 0.14 per day. The most recent is dated 2026-12-17. The mailbox records two bulletins and two messages, with no errors and no refused deliveries, and the collector reports no consecutive errors. Health reads quiet, 9 days after the last item. Since the previous assessment, the window count has risen from one item to two, the rate from 0.07 to 0.14 per day, and the most recent date has moved from 2026-12-08 to 2026-12-17. The 1,640-character item from the previous window is no longer counted, and health has moved from delivering to quiet.
+We ingest Agricultural Research Service bulletins by email from usda-ars-comms@subscribers.usda.gov through the email adapter. Messages carry full item text, are DKIM verified, and are archived raw. The bulletins carry no web link, so items cite the archived message. Ingestion began with the first poll after registration on 2026-09-26, and earlier bulletins were not backfilled. In the 14-day window we measured two items, measuring 1,144 to 1,508 characters with an average of 1,326, at a rate of 0.14 per day. The most recent is dated 2026-12-29. The mailbox records two bulletins and two messages, with no errors and no refused deliveries, and the collector reports no consecutive errors. Health reads delivering, one day after the last item. Since the 2026-12-26 assessment, the window count and daily rate are unchanged, the most recent date has moved from 2026-12-17 to 2026-12-29, the average length has risen from 1,261 to 1,326 characters, and health has moved from quiet to delivering. The registry notes record no incident and state that the bulletin stream is the subscription's own measure of coverage, with no claim about the agency's full output.
 
-_Model-written assessment of our own ingestion, generated 2026-12-26 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

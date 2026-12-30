@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-21, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-01T21:49:04Z (UTC) and was last re-checked 2026-12-29T04:56:52Z (UTC).
+This label has held since 2026-12-29T05:16:15Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -73,14 +73,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-21 |
-| Content length | 861 characters average, 467 median (shortest 205, longest 2,209) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-21 |
+| Content length | 794 characters average, 382 median (shortest 205, longest 2,209) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 4 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-21, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-21, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-30 | 0 |
 | 2026-12-01 | 2 |
 | 2026-12-02 | 0 |
 | 2026-12-03 | 0 |
@@ -122,11 +121,12 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-27 | 0 |
 | 2026-12-28 | 0 |
 | 2026-12-29 | 0 |
+| 2026-12-30 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-USCIS Updates reach us from uscis@messages.dhs.gov through the email adapter, delivered in full-text mode with DKIM recorded at ingest. The subscription was confirmed 2026-07-29, and the registry status is active at tier 2. A 2026-07-30 coverage evaluation of the 2026-07-29 bulletins found one update, delivered as full text with its canonical uscis.gov URL. The registry notes say this subscription's scope overlaps the uscis.gov newsroom page, so that comparison remains part of coverage accounting. Over the 14-day window we ingested three bulletins, a rate of 0.21 per day, with measured lengths from 154 to 519 characters, a median of 492, and an average of 388. Two of the bulletins arrived on 2026-12-01, and the hourly record for that day marks the 16:00 hour as high. The mailbox shows three messages and three bulletins, with no administrative messages, errors, or refused messages; the last arrived 2026-12-01T21:42:42Z. Compared with the 2026-11-28 assessment, which recorded one bulletin of 519 characters dated 2026-11-19 with health reading quiet, the window count rose from one to three, the most recent date moved to 2026-12-01, the shortest measured bulletin is now 154 characters, and health moved from quiet to delivering.
+We ingest USCIS Updates through the email adapter from uscis@messages.dhs.gov, in full-text mode with DKIM recorded at ingest. The subscription was confirmed 2026-07-29, and the registry status is active at tier 2. The registry notes that this subscription's scope overlaps the uscis.gov newsroom page, so that comparison remains part of coverage accounting. Over the 14-day window we measured 4 items at 0.29 per day, with lengths from 205 to 2,209 characters, a median of 382, and an average of 794. The mailbox recorded 3 bulletins and 3 messages, with no errors, refused messages, or administrative messages. The measured data does not record why the item count exceeds the bulletin count. The most recent item is dated 2026-12-21, nine days before this snapshot, and health reads quiet. Since the previous assessment dated 2026-12-02, the window count has risen from 3 to 4, the most recent date has moved from 2026-12-01 to 2026-12-21, the median has fallen from 492 to 382 characters, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
