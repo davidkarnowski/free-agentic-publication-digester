@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-11-14 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-20, 10 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-20, 11 days ago (quiet past 7 days).
 
-This label has held since 2026-12-28T05:05:48Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
+This label has held since 2026-12-28T05:05:48Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,24 +72,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 27 in 14 days (1.93 per day) · most recent 2026-12-20 |
-| Content length | 2,640 characters average, 2,056 median (shortest 133, longest 14,546) |
+| Items ingested | 24 in 14 days (1.71 per day) · most recent 2026-12-20 |
+| Content length | 2,709 characters average, 2,046 median (shortest 133, longest 14,546) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.senate.gov | 354 request(s) · 351 answered · 3 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.8% returned no content |
+| Our requests to www.senate.gov | 352 request(s) · 349 answered · 3 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.9% returned no content |
 
-last answered request 2026-12-30T05:00:14.686+00:00 UTC.
+last answered request 2026-12-31T05:01:04.700+00:00 UTC.
 
-Most recent item 2026-12-20, 10 days ago (quiet past 7 days).
+Most recent item 2026-12-20, 11 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.senate.gov, all time (since 2026-08-01):** 3,964 request(s) · 3,544 answered · 420 returned no content
+- **Our requests to www.senate.gov, all time (since 2026-08-01):** 3,990 request(s) · 3,570 answered · 420 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.senate.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-01 | 2 | 27 | 159 |
 | 2026-12-02 | 5 | 29 | 161 |
 | 2026-12-03 | 6 | 31 | 189 |
 | 2026-12-04 | 0 | 26 | 196 |
@@ -128,7 +127,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-27 | 0 | 24 | 192 |
 | 2026-12-28 | 0 | 25 | 271 |
 | 2026-12-29 | 0 | 25 | 220 |
-| 2026-12-30 | 0 | 1 | 276 |
+| 2026-12-30 | 0 | 26 | 177 |
+| 2026-12-31 | 0 | 1 | 123 |
 
 ## Our ingestion assessment
 

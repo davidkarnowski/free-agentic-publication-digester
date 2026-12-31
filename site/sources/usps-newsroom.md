@@ -6,7 +6,7 @@
 
 # USPS Newsroom
 
-active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Independent establishment
+active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Independent establishment
 
 Official site: https://about.usps.com/newsroom/national-releases/ · All sources: [sources.md](../sources.md)
 
@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-23; 0 of 330 request(s) to about.usps.com returned no content.
+**quiet** — Most recent item 2026-12-23, 8 days ago (quiet past 7 days).
 
-This label has held since 2026-10-30T19:01:08Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
+This label has held since 2026-10-30T19:01:08Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -63,7 +63,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -74,13 +74,13 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to about.usps.com | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-30T05:00:13.420+00:00 UTC.
+last answered request 2026-12-31T05:01:04.100+00:00 UTC.
 
-3 item(s) in the last 14 days; most recent 2026-12-23; 0 of 330 request(s) to about.usps.com returned no content.
+Most recent item 2026-12-23, 8 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to about.usps.com, all time (since 2026-08-01):** 3,972 request(s) · 3,971 answered · 1 returned no content
+- **Our requests to about.usps.com, all time (since 2026-08-01):** 3,997 request(s) · 3,996 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -90,7 +90,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to about.usps.com | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-01 | 1 | 26 | 198 |
 | 2026-12-02 | 0 | 24 | 224 |
 | 2026-12-03 | 0 | 25 | 241 |
 | 2026-12-04 | 0 | 25 | 186 |
@@ -119,12 +118,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-27 | 0 | 25 | 208 |
 | 2026-12-28 | 0 | 25 | 209 |
 | 2026-12-29 | 0 | 26 | 209 |
-| 2026-12-30 | 0 | 1 | 169 |
+| 2026-12-30 | 0 | 25 | 209 |
+| 2026-12-31 | 0 | 1 | 200 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest USPS Newsroom from its RSS feed (latestnews.rss) in feed-only mode, keeping each item's title and lede-paragraph description and not fetching article pages. The feed carries no GUIDs, so item identity is derived by resolving each link to its canonical article URL. Feed links route through a JavaScript redirect interstitial that carries no article text, so full article text has not been extracted, and the extractability of the article pages is recorded as unknown. Descriptions in the current 14-day window ran from 154 to 527 characters, with a median of 296 and an average of 318 across four items. We measured four items at 0.29 per day, the most recent dated 2026-11-24, with health reading delivering. Hourly polling of about.usps.com ran at roughly one request per hour across 328 requests, none recorded as failed and none returning no content. In the last seven days of daily records, the only item falls on 2026-11-24. Compared with the previous assessment, the item count in the window fell from five to four, the most recent item date moved from 2026-10-30 to 2026-11-24, the average description length fell from 336 to 318 characters, and the rate fell from 0.36 to 0.29 items per day.
+We ingest USPS Newsroom from its RSS feed in feed-only mode, keeping each item's title and lede description and not fetching article pages. The feed carries no GUIDs, so each item's identity is derived by resolving its link to a canonical article URL. Feed links route through a JavaScript redirect interstitial. In the captured probe, the sample article bytes contained only that interstitial, with no article text. The article pages themselves have not been fetched, so their extractability is recorded as unknown, and the registry lists the content evaluation as pending. Over the 14-day window we measured 3 items at 0.21 per day, the most recent dated 2026-12-23, and health reads quiet with 8 days since the last item. Stored item text averages 246 characters, with a median of 152 and a range of 76 to 511. Of 330 requests to about.usps.com, all were answered and none returned no content. The registry notes record the probes and the feed-only posture, with no delivery incident. Compared with the 2026-11-30 assessment, which recorded 4 items at 0.29 per day with the most recent dated 2026-11-24, the window count fell from 4 to 3, the rate fell to 0.21 per day, the most recent date advanced to 2026-12-23, and the average text length fell from 318 to 246 characters. Health moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-11-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-31 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

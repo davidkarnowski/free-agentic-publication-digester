@@ -6,7 +6,7 @@
 
 # Library of Congress (email)
 
-active · ingestion health: quiet · Legislative · Tier 3 · email bulletin · Library of Congress
+active · ingestion health: delivering · Legislative · Tier 3 · email bulletin · Library of Congress
 
 Official site: https://www.loc.gov/ · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-21, 9 days ago (quiet past 7 days).
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
-This label has held since 2026-12-29T05:16:15Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
+This label has held since 2026-12-30T14:47:09Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,20 +67,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-21 |
-| Content length | 1,048 characters average, 939 median (shortest 791, longest 1,522) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-30 |
+| Content length | 947 characters average, 947 median (shortest 791, longest 1,103) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 4 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-30 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-21, 9 days ago (quiet past 7 days).
+2 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
 ### All time
 
@@ -92,7 +92,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-12-01 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 1 |
@@ -121,12 +120,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-27 | 0 |
 | 2026-12-28 | 0 |
 | 2026-12-29 | 0 |
-| 2026-12-30 | 0 |
+| 2026-12-30 | 1 |
+| 2026-12-31 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Library of Congress bulletins by email from loc@service.govdelivery.com through the email adapter, with full item text in each message. Each message is DKIM verified and archived, and the signing domain is service.govdelivery.com, the delivery platform's domain. Our inbox rule labels and ingests this mail; the same message delivered to the junk folder would be refused. In the 14-day window we measured four items at 0.29 per day, the most recent dated 2026-12-21, with lengths from 791 to 1,522 characters, a median of 939, and an average of 1,048. The mailbox records four bulletins and four messages, with no errors, administrative messages, or refusals, and the collector reports no consecutive errors. Health reads quiet, nine days after the last item. Compared with the 2026-12-08 assessment, which counted five items at 0.36 per day with the most recent dated 2026-12-04, the window count has fallen from five to four, the rate from 0.36 to 0.29 per day, the most recent date has moved to 2026-12-21, and the average length has moved from 1,103 to 1,048 characters. The registry notes record no incident. This stream measures only what this subscription delivers, and we make no claim about coverage of the agency's full output.
+We ingest Library of Congress bulletins by email from loc@service.govdelivery.com through the email adapter, with full item text in each message. Each message is DKIM verified and archived; the signing domain is service.govdelivery.com. The subscription was registered 2026-09-26, and earlier bulletins were not backfilled. In the 14-day window we measured two items at 0.14 per day, the most recent dated 2026-12-30, with lengths from 791 to 1,103 characters, a median of 947, and an average of 947. The mailbox records two bulletins and two messages, with no errors, administrative messages, or refusals, and the collector reports no consecutive errors. Health reads delivering, one day after the last item. Compared with the previous assessment, which counted four items at 0.29 per day with the most recent dated 2026-12-21, the window count fell from four to two, the rate from 0.29 to 0.14 per day, the most recent date moved to 2026-12-30, the average length from 1,048 to 947 characters, and health from quiet to delivering. The registry notes record no incident. This stream measures only what this subscription delivers, and we make no claim about coverage of the agency's full output.
 
-_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-31 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

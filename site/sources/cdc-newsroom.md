@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-22, 8 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-22, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-12-11T20:51:30Z (UTC) and was last re-checked 2026-12-30T04:49:43Z (UTC).
+This label has held since 2026-12-30T05:08:00Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,7 +71,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -80,15 +80,15 @@ Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items in
 | Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-22 |
 | Content length | 186 characters average, 186 median (shortest 170, longest 202) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.cdc.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.cdc.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-30T05:00:14.173+00:00 UTC.
+last answered request 2026-12-31T05:01:04.133+00:00 UTC.
 
-Most recent item 2026-12-22, 8 days ago (quiet past 7 days).
+Most recent item 2026-12-22, 9 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.cdc.gov, all time (since 2026-09-28):** 2,349 request(s) · 2,343 answered · 6 returned no content
+- **Our requests to www.cdc.gov, all time (since 2026-09-28):** 2,374 request(s) · 2,368 answered · 6 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.cdc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-01 | 0 | 25 | 217 |
 | 2026-12-02 | 0 | 25 | 267 |
 | 2026-12-03 | 0 | 25 | 354 |
 | 2026-12-04 | 0 | 26 | 279 |
@@ -127,12 +126,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-27 | 0 | 25 | 240 |
 | 2026-12-28 | 0 | 25 | 202 |
 | 2026-12-29 | 0 | 26 | 271 |
-| 2026-12-30 | 0 | 1 | 764 |
+| 2026-12-30 | 0 | 25 | 306 |
+| 2026-12-31 | 0 | 1 | 155 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the CDC Newsroom through the html-index adapter in feed-only mode, activated 2026-09-28. The adapter reads the first page of the media index on each poll, keeps only entries whose dates the parser can read, and does not fetch article pages. Entries it cannot date are dropped rather than given an observation date. The registry notes record that the publisher's RSS path returned an HTML feed-directory page rather than a feed. The 14-day window holds one item, dated 2026-12-11, measuring 203 characters, at a rate of 0.07 per day. Our daily view shows no items on the other days from 2026-12-06 through 2026-12-12. Of 333 requests to www.cdc.gov, 330 returned content and 3 returned no content, an error rate of 0.9 percent. We cannot determine from our side whether those were caused by load, maintenance, or a limit set by the publisher. Health reads delivering. Since the previous assessment, the window's item has changed from the one dated 2026-11-17 at 160 characters to the one dated 2026-12-11 at 203 characters, health has moved from quiet to delivering, and the request count has risen from 329 to 333, with three requests returning no content where none did before.
+We ingest the CDC Newsroom through the html-index adapter in feed-only mode, activated 2026-09-28. The adapter reads the first page of the media index on each poll, keeps only entries whose dates the parser can read, and does not fetch article pages. Entries it cannot date are dropped rather than given an observation date. The registry notes record that the publisher's RSS path returned an HTML feed-directory page rather than a feed, so the index is read as HTML. Over the 14-day window we measured 2 items at 0.14 per day, the most recent dated 2026-12-22, and health reads quiet with 9 days since the last item. Stored item text averages 186 characters, ranging from 170 to 202. Of 331 requests to www.cdc.gov, all were answered and none returned no content. The prior assessment recorded 3 requests with no content; we cannot determine from our side whether those were caused by load, maintenance, or a limit set by the publisher. Compared with the 2026-12-12 assessment, which recorded one item dated 2026-12-11 at 203 characters and 0.07 per day, the window count rose from 1 to 2, the rate rose to 0.14 per day, the most recent date advanced to 2026-12-22, and the request count fell from 333 to 331. Health moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-12 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-31 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
