@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 17 item(s) in the last 14 days; most recent 2026-12-30; 0 of 329 request(s) to www.ice.gov returned no content.
+**delivering** — 14 item(s) in the last 14 days; most recent 2026-12-31; 0 of 330 request(s) to www.ice.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
+This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 2 item(s) ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 17 in 14 days (1.21 per day) · most recent 2026-12-30 |
-| Content length | 361 characters average, 324 median (shortest 254, longest 693) |
+| Items ingested | 14 in 14 days (1.0 per day) · most recent 2026-12-31 |
+| Content length | 340 characters average, 322 median (shortest 254, longest 481) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.ice.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.ice.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-31T05:01:04.432+00:00 UTC.
+last answered request 2027-01-01T05:00:19.608+00:00 UTC.
 
-17 item(s) in the last 14 days; most recent 2026-12-30; 0 of 329 request(s) to www.ice.gov returned no content.
+14 item(s) in the last 14 days; most recent 2026-12-31; 0 of 330 request(s) to www.ice.gov returned no content.
 
 ### All time
 
-- **Our requests to www.ice.gov, all time (since 2026-09-28):** 2,372 request(s) · 2,339 answered · 33 returned no content
+- **Our requests to www.ice.gov, all time (since 2026-09-28):** 2,397 request(s) · 2,364 answered · 33 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.ice.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-02 | 6 | 25 | 245 |
 | 2026-12-03 | 3 | 25 | 213 |
 | 2026-12-04 | 3 | 25 | 232 |
 | 2026-12-05 | 0 | 25 | 210 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-28 | 2 | 24 | 191 |
 | 2026-12-29 | 0 | 26 | 219 |
 | 2026-12-30 | 2 | 25 | 179 |
-| 2026-12-31 | 0 | 1 | 191 |
+| 2026-12-31 | 1 | 25 | 171 |
+| 2027-01-01 | 0 | 1 | 108 |
 
 ## Our ingestion assessment
 

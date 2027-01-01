@@ -6,7 +6,7 @@
 
 # USTR Press Releases
 
-active · ingestion health: quiet · Executive · Tier 2 · HTML index · Executive Office of the President
+active · ingestion health: delivering · Executive · Tier 2 · HTML index · Executive Office of the President
 
 Official site: https://ustr.gov/about-us/policy-offices/press-office/press-releases · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-23, 8 days ago (quiet past 7 days).
+**delivering** — 4 item(s) in the last 14 days; most recent 2026-12-31; 0 of 331 request(s) to ustr.gov returned no content.
 
-This label has held since 2026-09-28T18:49:43Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
+This label has held since 2026-12-31T23:58:43Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -67,24 +67,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-23 |
-| Content length | 101 characters average, 102 median (shortest 96, longest 104) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-31 |
+| Content length | 113 characters average, 103 median (shortest 96, longest 151) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
 | Our requests to ustr.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-31T05:01:03.904+00:00 UTC.
+last answered request 2027-01-01T05:00:18.923+00:00 UTC.
 
-Most recent item 2026-12-23, 8 days ago (quiet past 7 days).
+4 item(s) in the last 14 days; most recent 2026-12-31; 0 of 331 request(s) to ustr.gov returned no content.
 
 ### All time
 
-- **Our requests to ustr.gov, all time (since 2026-09-28):** 2,365 request(s) · 2,364 answered · 1 returned no content
+- **Our requests to ustr.gov, all time (since 2026-09-28):** 2,390 request(s) · 2,389 answered · 1 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,7 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to ustr.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-02 | 2 | 25 | 55 |
 | 2026-12-03 | 0 | 25 | 57 |
 | 2026-12-04 | 0 | 25 | 57 |
 | 2026-12-05 | 0 | 25 | 49 |
@@ -123,12 +122,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-28 | 0 | 25 | 43 |
 | 2026-12-29 | 0 | 26 | 60 |
 | 2026-12-30 | 0 | 25 | 58 |
-| 2026-12-31 | 0 | 1 | 38 |
+| 2026-12-31 | 1 | 25 | 47 |
+| 2027-01-01 | 0 | 1 | 55 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the USTR press-release index through an HTML index adapter, with one listing fetch per poll and no article pages fetched in feed-only mode. The items are press releases carrying USTR's own dates, and no machine-readable feed is advertised. The adapter was activated on 2026-09-28. In the current 14-day window we recorded 3 items, a rate of 0.21 per day, with the most recent dated 2026-12-23. Health reads delivering. Item text averages 101 characters (median 102, range 96 to 104). Of 330 requests to ustr.gov, all were answered, with none returning no content. Entries the parser cannot date are dropped rather than given an observation date, and the listing shows its first page only. Compared with the previous assessment of 2026-11-29, which recorded 6 items with the most recent dated 2026-11-25, the item count fell from 6 to 3, the most recent date moved to 2026-12-23, average length fell from 142 to 101 characters, and requests rose from 328 to 330, all answered.
+We ingest the USTR press-release index through the html-index adapter, activated on 2026-09-28. Each poll makes one listing fetch, and no article pages are fetched. The stored text is the listing's own summary, in feed-only mode. Entries the parser cannot date are dropped rather than given an observation date. The adapter reads only the listing's first page, so more new entries between two hourly polls than that page holds would not be seen. In the current 14-day window we recorded four items, a rate of 0.29 per day, with the most recent dated 2026-12-31. Health reads delivering. Item text averages 113 characters, with a median of 103 and a range of 96 to 151. Of 331 requests to ustr.gov, all were answered, with none returning no content. Compared with the previous assessment dated 2026-12-30, which recorded three items with the most recent dated 2026-12-23 and an average of 101 characters, the item count has risen from three to four, the most recent date has advanced to 2026-12-31, and the average has risen to 113 characters. Requests moved from 330 to 331, all answered.
 
-_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2027-01-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

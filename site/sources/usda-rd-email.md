@@ -6,7 +6,7 @@
 
 # USDA Rural Development (email)
 
-planned · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Agriculture, Rural Development
+planned · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Agriculture, Rural Development
 
 Official site: https://www.rd.usda.gov/ · All sources: [sources.md](../sources.md)
 
@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-25, 36 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-31, delivered by email.
 
-This label has held since 2026-12-03T05:12:30Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
+This label has held since 2026-12-31T17:56:52Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -70,18 +70,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-11-25 |
-| Mailbox | no message from this sender in the last 14 days |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-31 |
+| Content length | 1,084 characters average, 1,084 median (shortest 1,084, longest 1,084) |
+| Delivery mode | email-full — the bulletin carried the full item text |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-31 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-11-25, 36 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-31, delivered by email.
 
 ### All time
 
@@ -89,12 +91,45 @@ Bulletins from this source are delivered to the project mailbox, so there are no
 
 ### Last 30 days, day by day
 
-No requests and no items were recorded in the last 30 days, so there is nothing to chart.
+Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publication day the digests use; the stored request stamps remain UTC.
+
+| Day | Items ingested |
+|---|---|
+| 2026-12-03 | 0 |
+| 2026-12-04 | 0 |
+| 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
+| 2026-12-07 | 0 |
+| 2026-12-08 | 0 |
+| 2026-12-09 | 0 |
+| 2026-12-10 | 0 |
+| 2026-12-11 | 0 |
+| 2026-12-12 | 0 |
+| 2026-12-13 | 0 |
+| 2026-12-14 | 0 |
+| 2026-12-15 | 0 |
+| 2026-12-16 | 0 |
+| 2026-12-17 | 0 |
+| 2026-12-18 | 0 |
+| 2026-12-19 | 0 |
+| 2026-12-20 | 0 |
+| 2026-12-21 | 0 |
+| 2026-12-22 | 0 |
+| 2026-12-23 | 0 |
+| 2026-12-24 | 0 |
+| 2026-12-25 | 0 |
+| 2026-12-26 | 0 |
+| 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 0 |
+| 2026-12-30 | 0 |
+| 2026-12-31 | 1 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest USDA Rural Development bulletins by email from three configured sender addresses, through the project mailbox, with full item text, DKIM verification, and raw capture. Registration was 2026-09-26, and earlier bulletins were not backfilled. The registry status is planned, the Gate-3 coverage evaluation is pending first ingested bulletins, and agriculture-email is listed as a related entry. The 14-day window holds one item measuring 2,561 characters, at a rate of 0.07 per day, dated 2026-11-25. Health reads quiet, nine days after that item. The daily activity for 2026-11-28 through 2026-12-04 records no items. The mailbox counters show two bulletins and two messages in the window, with no errors and no refused deliveries, while the measured window counts one item; this assessment does not reconcile the two counts. Since the 2026-11-14 assessment, the window count has fallen from two items to one, the rate has halved from 0.14 to 0.07, the most recent date has moved from 2026-11-13 to 2026-11-25, and health has moved from delivering to quiet. The two earlier items, measuring 2,182 and 8,537 characters, are no longer in the window.
+We ingest USDA Rural Development bulletins by email to the project mailbox through the email adapter, with raw RFC-5322 capture and DKIM verify-and-archive, from three configured sender addresses. Bulletins arrive with full item text. The source is registered as planned, was registered on 2026-09-26, and has no backfill of earlier bulletins; the Gate-3 coverage evaluation is pending. In the 14-day window we measured one item, 1,084 characters, at 0.07 per day, dated 2026-12-31 and received at 17:42:51 UTC. Health reads delivering. The daily activity for 2026-12-26 through 2027-01-01 records no items on other days. The mailbox shows one bulletin and one message, with no errors and no refused deliveries, so the mailbox and measured counts agree in this window. The registry notes record no delivery incident. Since the 2026-12-04 assessment, the window item has changed from one dated 2026-11-25 at 2,561 characters to one dated 2026-12-31 at 1,084 characters, the count and rate are unchanged at one item and 0.07 per day, health has moved from quiet to delivering, and the earlier item is no longer in the window.
 
-_Model-written assessment of our own ingestion, generated 2026-12-04 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2027-01-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

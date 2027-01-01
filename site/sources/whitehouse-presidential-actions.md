@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-07 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 8 item(s) in the last 14 days; most recent 2026-12-30; 0 of 1322 request(s) to www.whitehouse.gov returned no content.
+**delivering** — 11 item(s) in the last 14 days; most recent 2026-12-31; 0 of 1325 request(s) to www.whitehouse.gov returned no content.
 
-This label has held since 2026-08-06T23:57:19Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
+This label has held since 2026-08-06T23:57:19Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,24 +69,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 105 request(s) (105 answered, 0 returned no content) · 4 item(s) ingested
+Last 24 hours: 103 request(s) (103 answered, 0 returned no content) · 3 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 8 in 14 days (0.57 per day) · most recent 2026-12-30 |
-| Content length | 14,202 characters average, 15,348 median (shortest 5,676, longest 19,380) |
+| Items ingested | 11 in 14 days (0.79 per day) · most recent 2026-12-31 |
+| Content length | 14,749 characters average, 16,057 median (shortest 5,676, longest 21,142) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.whitehouse.gov | 1,322 request(s) · 1,322 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.whitehouse.gov | 1,325 request(s) · 1,325 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-31T05:01:06.233+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
+last answered request 2027-01-01T05:00:21.156+00:00 UTC; this host serves 4 registered sources, so these figures are host-wide.
 
-8 item(s) in the last 14 days; most recent 2026-12-30; 0 of 1322 request(s) to www.whitehouse.gov returned no content.
+11 item(s) in the last 14 days; most recent 2026-12-31; 0 of 1325 request(s) to www.whitehouse.gov returned no content.
 
 ### All time
 
-- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 12,230 request(s) · 12,213 answered · 17 returned no content
+- **Our requests to www.whitehouse.gov, all time (since 2026-08-06):** 12,333 request(s) · 12,316 answered · 17 returned no content
 
 This host serves 4 registered sources, so these figures are host-wide.
 
@@ -98,7 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.whitehouse.gov (host-wide) | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-02 | 0 | 96 | 83 |
 | 2026-12-03 | 1 | 105 | 77 |
 | 2026-12-04 | 2 | 103 | 77 |
 | 2026-12-05 | 0 | 100 | 66 |
@@ -127,7 +126,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-28 | 0 | 100 | 65 |
 | 2026-12-29 | 0 | 100 | 78 |
 | 2026-12-30 | 4 | 105 | 75 |
-| 2026-12-31 | 0 | 4 | 45 |
+| 2026-12-31 | 3 | 103 | 67 |
+| 2027-01-01 | 0 | 4 | 59 |
 
 ## Our ingestion assessment
 

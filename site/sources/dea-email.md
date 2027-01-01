@@ -6,7 +6,7 @@
 
 # DEA Updates (email)
 
-active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Justice (DEA)
+active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Justice (DEA)
 
 Official site: https://www.dea.gov/press-releases · All sources: [sources.md](../sources.md)
 
@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-23, 8 days ago (quiet past 7 days).
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-31, delivered by email.
 
-This label has held since 2026-12-10T14:33:32Z (UTC) and was last re-checked 2026-12-31T04:53:37Z (UTC).
+This label has held since 2026-12-31T21:22:14Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,20 +71,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-23 |
-| Content length | 910 characters average, 910 median (shortest 723, longest 1,097) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-31 |
+| Content length | 1,083 characters average, 1,097 median (shortest 723, longest 1,428) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-23 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-31 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-23, 8 days ago (quiet past 7 days).
+3 item(s) in the last 14 days; most recent 2026-12-31, delivered by email.
 
 ### All time
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-12-02 | 1 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
@@ -125,12 +124,13 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-28 | 0 |
 | 2026-12-29 | 0 |
 | 2026-12-30 | 0 |
-| 2026-12-31 | 0 |
+| 2026-12-31 | 1 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest DEA Updates from subscription bulletins sent by dea@public.govdelivery.com to the project mailbox, in full-text delivery mode, through the email adapter with raw capture and DKIM verification. The subscription was confirmed on 2026-07-29. Over the 14-day window we recorded six bulletins at 0.43 per day, the most recent dated 2026-12-10, with three arriving that day. Lengths range from 1,065 to 5,283 characters, with a median of 1,430 and an average of 2,195. The mailbox shows six messages and six bulletins, with no errors, refused deliveries, or administrative messages; the last was received 2026-12-10 at 19:06:23 UTC. Health reads delivering. The registry notes record that the sibling endpoint dea-press returns HTTP 403 to our identified client, and that the Diversion Control Division list is subscribed but awaiting email confirmation. Compared with the 2026-12-01 assessment, which recorded two items at 0.14 per day, the most recent dated 2026-11-30, and an average of 1,068 characters, the count has risen to six, the most recent date has moved to 2026-12-10, and the average has risen to 2,195 characters.
+We ingest DEA Updates from subscription bulletins sent by dea@public.govdelivery.com to the project mailbox, through the email adapter with raw capture and DKIM verification. Bulletins arrive in full-text delivery mode, so each message carries the item text. The subscription was confirmed on 2026-07-29. The registry notes record that the sibling endpoint dea-press returned HTTP 403 to our identified client, so this subscription is the first working input for the agency. The registry notes also record the Diversion Control Division list as subscribed and awaiting email confirmation. In the current 14-day window we recorded three bulletins, a rate of 0.21 per day, with the most recent dated 2026-12-31. Health reads delivering. Bulletin text averages 1,083 characters, with a median of 1,097 and a range of 723 to 1,428. The mailbox shows three messages and three bulletins, with no errors, refused deliveries, or administrative messages. Compared with the previous assessment dated 2026-12-11, which recorded six bulletins at 0.43 per day with the most recent dated 2026-12-10 and an average of 2,195 characters, the count has fallen from six to three, the rate from 0.43 to 0.21 per day, the most recent date has advanced to 2026-12-31, and the average has fallen to 1,083 characters. Health remains delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-11 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2027-01-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
