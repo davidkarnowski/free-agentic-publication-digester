@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 842 item(s) in the last 14 days; most recent 2026-12-24; 0 of 330 request(s) to api.congress.gov returned no content.
+**delivering** — 284 item(s) in the last 14 days; most recent 2026-12-30; 0 of 329 request(s) to api.congress.gov returned no content.
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,24 +71,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · 6 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 842 in 14 days (60.14 per day) · most recent 2026-12-24 |
-| Content length | 424 characters average, 408 median (shortest 261, longest 1,596) |
+| Items ingested | 284 in 14 days (20.29 per day) · most recent 2026-12-30 |
+| Content length | 382 characters average, 377 median (shortest 260, longest 788) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to api.congress.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to api.congress.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-27T05:00:18.398+00:00 UTC.
+last answered request 2027-01-01T05:00:20.098+00:00 UTC.
 
-842 item(s) in the last 14 days; most recent 2026-12-24; 0 of 330 request(s) to api.congress.gov returned no content.
+284 item(s) in the last 14 days; most recent 2026-12-30; 0 of 329 request(s) to api.congress.gov returned no content.
 
 ### All time
 
-- **Our requests to api.congress.gov, all time (since 2026-08-01):** 3,915 request(s) · 3,884 answered · 31 returned no content
+- **Our requests to api.congress.gov, all time (since 2026-08-01):** 4,039 request(s) · 4,008 answered · 31 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -98,11 +98,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to api.congress.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-28 | 0 | 25 | 239 |
-| 2026-11-29 | 0 | 25 | 247 |
-| 2026-11-30 | 37 | 25 | 251 |
-| 2026-12-01 | 60 | 27 | 306 |
-| 2026-12-02 | 66 | 25 | 308 |
 | 2026-12-03 | 116 | 25 | 322 |
 | 2026-12-04 | 17 | 26 | 306 |
 | 2026-12-05 | 0 | 24 | 333 |
@@ -123,11 +118,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-20 | 34 | 27 | 315 |
 | 2026-12-21 | 121 | 25 | 317 |
 | 2026-12-22 | 84 | 25 | 321 |
-| 2026-12-23 | 3 | 25 | 311 |
+| 2026-12-23 | 4 | 25 | 311 |
 | 2026-12-24 | 17 | 25 | 298 |
 | 2026-12-25 | 0 | 26 | 331 |
 | 2026-12-26 | 0 | 25 | 315 |
-| 2026-12-27 | 0 | 1 | 286 |
+| 2026-12-27 | 0 | 25 | 326 |
+| 2026-12-28 | 1 | 24 | 319 |
+| 2026-12-29 | 0 | 25 | 306 |
+| 2026-12-30 | 15 | 25 | 315 |
+| 2026-12-31 | 0 | 25 | 313 |
+| 2027-01-01 | 0 | 1 | 342 |
 
 ## Our ingestion assessment
 

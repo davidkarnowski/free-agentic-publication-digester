@@ -87,7 +87,7 @@ def test_refetched_package_is_reextracted_with_replace(conn, fake_parsers):
     add_package(conn, "A")
     extract.run(conn)
     # Simulate a re-fetch after the extraction happened
-    conn.execute("UPDATE packages SET fetched_at = '2027-01-01T00:00:00Z'")
+    conn.execute("UPDATE packages SET fetched_at = '2099-01-01T00:00:00Z'")
     conn.commit()
     fake_parsers.records_by_package["A"] = [rec("g-new")]
     assert extract.run(conn)["packages"] == 1
@@ -192,7 +192,7 @@ def test_a_refetch_resets_the_extraction_ladder(conn, monkeypatch):
 
     # what _download_package writes on a successful re-fetch
     conn.execute(
-        "UPDATE packages SET fetched_at = '2027-01-01T00:00:00Z',"
+        "UPDATE packages SET fetched_at = '2099-01-01T00:00:00Z',"
         " extract_attempts = 0, extract_error = NULL WHERE package_id = 'A'")
     conn.commit()
     assert [r["package_id"] for r in extract.pending_packages(conn)] == ["A"]

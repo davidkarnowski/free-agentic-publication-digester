@@ -6,7 +6,7 @@
 
 # USPS Inspector General (email)
 
-active · ingestion health: delivering · Executive · Tier 3 · email bulletin · U.S. Postal Service Office of Inspector General
+active · ingestion health: quiet · Executive · Tier 3 · email bulletin · U.S. Postal Service Office of Inspector General
 
 Official site: https://www.uspsoig.gov/ · All sources: [sources.md](../sources.md)
 
@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 10 item(s) in the last 14 days; most recent 2026-12-23, delivered by email.
+**quiet** — Most recent item 2026-12-23, 9 days ago (quiet past 7 days).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-31T05:13:15Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,14 +77,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 10 in 14 days (0.71 per day) · most recent 2026-12-23 |
-| Content length | 870 characters average, 903 median (shortest 485, longest 1,228) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-23 |
+| Content length | 1,079 characters average, 1,066 median (shortest 947, longest 1,225) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 10 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-23 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-23 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-10 item(s) in the last 14 days; most recent 2026-12-23, delivered by email.
+Most recent item 2026-12-23, 9 days ago (quiet past 7 days).
 
 ### All time
 
@@ -96,11 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 0 |
-| 2026-11-29 | 0 |
-| 2026-11-30 | 0 |
-| 2026-12-01 | 0 |
-| 2026-12-02 | 5 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
@@ -126,11 +121,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 0 |
+| 2026-12-30 | 0 |
+| 2026-12-31 | 0 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-USPS Inspector General bulletins are ingested by email with full text carried in each message, DKIM-verified and archived. Over the 14-day window we ingested 11 items at 0.79 per day, with the most recent dated 2026-12-02. The mailbox recorded 11 bulletins with no administrative messages, errors, or refused deliveries. Item length ranged from 539 to 2,756 characters, averaging 1,048 with a median of 796. In the daily records shown for 2026-11-30 through 2026-12-06, 5 items fall on 2026-12-02; the other 6 items in the window fall on days outside that display. The collector reports no consecutive errors, and health reads delivering. Since the previous assessment on 2026-11-05, the 14-day count fell from 18 items at 1.29 per day, the most recent item moved from 2026-11-04 to 2026-12-02, and the length range moved from 511 to 2,035 characters to 539 to 2,756, with the average rising from 858 to 1,048. The registry notes record that this subscription overlaps the planned oversight.gov aggregator, and that the aggregator rule applies if both are activated.
+We ingest USPS Inspector General bulletins from uspsoig@public.govdelivery.com through the email adapter, with full text carried in each message, DKIM verification, and archiving. The subscription was confirmed on 2026-07-29. The registry notes record that it overlaps the planned oversight.gov aggregator, and that the aggregator rule applies if both are activated. In the current 14-day window we recorded three bulletins, a rate of 0.21 per day, with the most recent dated 2026-12-23 and nine days since the last item. Health reads quiet. Item text averages 1,079 characters, with a median of 1,066 and a range of 947 to 1,225. The mailbox shows three messages and three bulletins, with no errors, refused deliveries, or administrative messages. Compared with the previous assessment dated 2026-12-06, which recorded 11 bulletins at 0.79 per day with the most recent dated 2026-12-02, an average of 1,048 characters, and health reading delivering, the count has fallen from 11 to 3, the rate from 0.79 to 0.21 per day, the most recent date has advanced to 2026-12-23, the average has risen to 1,079 characters, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2027-01-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

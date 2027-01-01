@@ -6,7 +6,7 @@
 
 # PBGC Updates (email)
 
-planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Pension Benefit Guaranty Corporation
+planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Pension Benefit Guaranty Corporation
 
 Official site: https://www.pbgc.gov/news · All sources: [sources.md](../sources.md)
 
@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-14, 13 days ago (quiet past 7 days).
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
-This label has held since 2026-12-22T05:12:59Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-28T16:58:13Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -68,14 +68,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-14 |
-| Content length | 4,242 characters average, 4,242 median (shortest 4,242, longest 4,242) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-30 |
+| Content length | 2,950 characters average, 2,950 median (shortest 2,042, longest 3,858) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-14 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-30 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-Most recent item 2026-12-14, 13 days ago (quiet past 7 days).
+2 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
 ### All time
 
@@ -87,11 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 0 |
-| 2026-11-29 | 0 |
-| 2026-11-30 | 1 |
-| 2026-12-01 | 0 |
-| 2026-12-02 | 1 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
@@ -117,11 +112,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 1 |
+| 2026-12-29 | 0 |
+| 2026-12-30 | 1 |
+| 2026-12-31 | 0 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest PBGC Updates from subscription bulletins sent by pbgc@subscriptions.pbgc.gov to the project mailbox, through the email adapter with raw capture and DKIM verification. Delivery mode is recorded as email-full, meaning each bulletin carries full item text. The subscription was confirmed 2026-07-29, and the registry status reads planned, with a note that activation was to occur on the first parsed bulletin. The one bulletin in the measured window is 4,242 characters and is dated 2026-12-14, nine days before measurement; the window rate is 0.07 per day. Health reads quiet because the item is past the seven-day threshold. The mailbox counts show one message, one bulletin, zero administrative messages, zero errors, and zero refused deliveries, with the last message received 2026-12-14. Registry notes record that the signup URL is not recorded, because an address inferred from the sender did not resolve. Compared with the 2026-11-25 assessment, which recorded one item dated 2026-11-24 averaging 1,506 characters, health moved from delivering to quiet and the most recent date moved to 2026-12-14. That assessment reported two bulletins in total on the mailbox, while the current mailbox counts show one message, and we cannot reconcile the two counts from the measured data.
+We ingest PBGC Updates from subscription bulletins sent by the PBGC subscription sender to the project mailbox, through the email adapter in email-full mode, with raw capture and DKIM verification. The subscription was confirmed on 2026-07-29. The registry status reads planned. The registry notes record that the signup URL was not recorded, because an address inferred from the sender did not resolve. In the 14-day window we recorded one item, dated 2026-12-28 and 3,858 characters long, a rate of 0.07 per day, and health reads delivering. The mailbox shows one message and one bulletin, with no administrative messages, errors, or refused deliveries, and the last message arrived 2026-12-28. Compared with the previous assessment of 2026-12-23, which recorded one bulletin dated 2026-12-14 at 4,242 characters with health reading quiet, the window count is unchanged at one, the most recent date moved from 2026-12-14 to 2026-12-28, the item length moved from 4,242 to 3,858 characters, mailbox counts are unchanged at one message and one bulletin, and health changed from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-23 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -6,7 +6,7 @@
 
 # CFPB Newsroom
 
-active · ingestion health: quiet · Executive · Tier 2 · RSS feed · Independent agency
+active · ingestion health: delivering · Executive · Tier 2 · RSS feed · Independent agency
 
 Official site: https://www.consumerfinance.gov/about-us/newsroom/ · All sources: [sources.md](../sources.md)
 
@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-10, 17 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-31; 0 of 333 request(s) to www.consumerfinance.gov returned no content.
 
-This label has held since 2026-12-18T05:10:48Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-31T20:04:54Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -62,22 +62,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | none in the last 14 days — most recent 2026-12-10 |
-| Our requests to www.consumerfinance.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-31 |
+| Content length | 3,510 characters average, 3,510 median (shortest 3,510, longest 3,510) |
+| Delivery mode | full — full article text, fetched from the item's own page |
+| Our requests to www.consumerfinance.gov | 333 request(s) · 333 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-27T05:00:16.336+00:00 UTC.
+last answered request 2027-01-01T05:00:18.762+00:00 UTC.
 
-Most recent item 2026-12-10, 17 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-31; 0 of 333 request(s) to www.consumerfinance.gov returned no content.
 
 ### All time
 
-- **Our requests to www.consumerfinance.gov, all time (since 2026-10-05):** 2,110 request(s) · 2,110 answered · 0 returned no content
+- **Our requests to www.consumerfinance.gov, all time (since 2026-10-05):** 2,238 request(s) · 2,238 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -87,11 +89,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.consumerfinance.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-28 | 0 | 25 | 81 |
-| 2026-11-29 | 0 | 24 | 77 |
-| 2026-11-30 | 0 | 25 | 92 |
-| 2026-12-01 | 0 | 25 | 147 |
-| 2026-12-02 | 1 | 27 | 132 |
 | 2026-12-03 | 0 | 24 | 227 |
 | 2026-12-04 | 0 | 26 | 142 |
 | 2026-12-05 | 0 | 25 | 135 |
@@ -116,12 +113,17 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 | 25 | 123 |
 | 2026-12-25 | 0 | 26 | 137 |
 | 2026-12-26 | 0 | 25 | 137 |
-| 2026-12-27 | 0 | 1 | 222 |
+| 2026-12-27 | 0 | 26 | 129 |
+| 2026-12-28 | 0 | 25 | 122 |
+| 2026-12-29 | 0 | 25 | 128 |
+| 2026-12-30 | 0 | 25 | 121 |
+| 2026-12-31 | 1 | 27 | 139 |
+| 2027-01-01 | 0 | 1 | 146 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest CFPB Newsroom from its RSS feed at consumerfinance.gov/about-us/newsroom/feed/, activated on 2026-10-05. We fetch each new release's full text from its own page, because feed descriptions are teasers of about 180 characters. The feed is requested about once an hour. Over the 14-day window we recorded 1 item at 0.07 per day, dated 2026-12-10 and measuring 5,938 characters. Of 331 requests to www.consumerfinance.gov, none returned no content. The registry notes that the feed reaches back to 2025-02, that the first poll fetched 21 older releases once and sorted them to backfill, and that the enforcement-actions feed is not ingested because its entries are not in date order and the meaning of its dates is unconfirmed. Compared with the previous assessment of 2026-12-11, which recorded 2 items at 0.14 per day, the most recent dated 2026-12-10, and an average of 5,557 characters, the item count has fallen from 2 to 1, the most recent date is unchanged, and the average has risen to 5,938 characters. Health has moved from delivering to quiet, as the most recent item is 9 days old. No incident is recorded in the registry notes.
+We ingest CFPB Newsroom from its RSS feed at consumerfinance.gov/about-us/newsroom/feed/, activated on 2026-10-05. We fetch each new release's full text from its own page, because the feed descriptions are teasers of about 180 characters; the registry's sample release extracted at 5,804 characters. The feed reaches back to 2025-02, and the first poll fetched 21 older releases once, which sorted to backfill. The enforcement-actions feed is not ingested, because its entries are not in date order and the meaning of its dates is unconfirmed. In the current 14-day window we recorded one item, dated 2026-12-31 and measuring 3,510 characters, a rate of 0.07 per day. Health reads delivering. Of 333 requests to www.consumerfinance.gov, all were answered, with no client errors, server errors, or no-response results. Compared with the previous assessment dated 2026-12-19, which recorded one item dated 2026-12-10 measuring 5,938 characters, the item count is unchanged at one, the most recent date has advanced to 2026-12-31, the item length is now 3,510 characters, and health has moved from quiet to delivering. The registry notes record no delivery incident.
 
-_Model-written assessment of our own ingestion, generated 2026-12-19 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2027-01-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

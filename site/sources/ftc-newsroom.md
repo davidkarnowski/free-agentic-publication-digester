@@ -6,7 +6,7 @@
 
 # FTC Press Releases
 
-active · ingestion health: delivering · Executive · Tier 1 · RSS feed · Independent agency
+active · ingestion health: quiet · Executive · Tier 1 · RSS feed · Independent agency
 
 Official site: https://www.ftc.gov/news-events/news/press-releases · All sources: [sources.md](../sources.md)
 
@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 10 item(s) in the last 14 days; most recent 2026-12-22; 0 of 339 request(s) to www.ftc.gov returned no content.
+**quiet** — Most recent item 2026-12-22, 10 days ago (quiet past 7 days).
 
-This label has held since 2026-08-03T18:46:01Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-30T05:08:00Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,18 +72,18 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 
 | Measure | Value |
 |---|---|
-| Items ingested | 10 in 14 days (0.71 per day) · most recent 2026-12-22 |
-| Content length | 12,271 characters average, 11,748 median (shortest 9,204, longest 16,003) |
+| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-22 |
+| Content length | 12,961 characters average, 12,115 median (shortest 11,612, longest 16,003) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.ftc.gov | 339 request(s) · 339 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.ftc.gov | 334 request(s) · 334 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-27T05:00:15.214+00:00 UTC.
+last answered request 2027-01-01T05:00:18.385+00:00 UTC.
 
-10 item(s) in the last 14 days; most recent 2026-12-22; 0 of 339 request(s) to www.ftc.gov returned no content.
+Most recent item 2026-12-22, 10 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 4,026 request(s) · 4,001 answered · 25 returned no content
+- **Our requests to www.ftc.gov, all time (since 2026-07-30):** 4,152 request(s) · 4,127 answered · 25 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,11 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.ftc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-28 | 0 | 25 | 185 |
-| 2026-11-29 | 0 | 25 | 208 |
-| 2026-11-30 | 0 | 25 | 232 |
-| 2026-12-01 | 0 | 26 | 224 |
-| 2026-12-02 | 1 | 25 | 269 |
 | 2026-12-03 | 4 | 30 | 266 |
 | 2026-12-04 | 0 | 24 | 249 |
 | 2026-12-05 | 0 | 25 | 345 |
@@ -122,12 +117,17 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 | 25 | 239 |
 | 2026-12-25 | 0 | 26 | 229 |
 | 2026-12-26 | 0 | 25 | 238 |
-| 2026-12-27 | 0 | 1 | 276 |
+| 2026-12-27 | 0 | 25 | 296 |
+| 2026-12-28 | 0 | 25 | 233 |
+| 2026-12-29 | 0 | 26 | 245 |
+| 2026-12-30 | 0 | 25 | 242 |
+| 2026-12-31 | 0 | 25 | 239 |
+| 2027-01-01 | 0 | 1 | 339 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the FTC Press Releases RSS feed in full mode, fetching each new item's page for article text; the feed descriptions average about 520 characters. Over the 14-day window we recorded 8 items at 0.57 per day, up from 7 items at 0.5 per day in the prior assessment. Extracted article text averaged 11,423 characters (median 11,484, range 9,219 to 13,045), compared with 12,896 characters in the prior assessment. The most recent item is dated 2026-12-03, compared with 2026-11-02. Of 335 requests to www.ftc.gov, all returned content, an error rate of 0.0 percent. The prior assessment recorded 342 requests with no errors. Within the seven displayed days, one item was recorded on 2026-12-02 and four on 2026-12-03, with none on the other displayed days.
+We ingest FTC Press Releases from the press-release RSS feed in full mode, fetching each new item's own page for article text; feed descriptions average about 520 characters. In the 14-day window we measured 4 items at 0.29 per day, the most recent dated 2026-12-22, and health reads quiet with 9 days since the last item. Extracted article text averaged 12,961 characters (median 12,115, range 11,612 to 16,003). Of 334 requests to www.ftc.gov, all were answered and none returned no content. The collector shows no consecutive errors, and the registry notes record a verified end-to-end probe on 2026-07-26 and no delivery incident. Compared with the 2026-12-06 assessment, which recorded 8 items at 0.57 per day with the most recent dated 2026-12-03, the window count fell from 8 to 4, the rate fell to 0.29 per day, and the most recent item date advanced to 2026-12-22. Average article text length rose from 11,423 to 12,961 characters, and the request count moved from 335 to 334, all still returning content.
 
-_Model-written assessment of our own ingestion, generated 2026-12-06 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-31 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

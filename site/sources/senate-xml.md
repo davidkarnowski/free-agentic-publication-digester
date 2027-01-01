@@ -6,7 +6,7 @@
 
 # Senate.gov XML services
 
-active · ingestion health: delivering · Legislative · Tier 1 · XML index · Secretary of the Senate (LIS)
+active · ingestion health: quiet · Legislative · Tier 1 · XML index · Secretary of the Senate (LIS)
 
 Official site: https://www.senate.gov/general/common/generic/XML_Availability.htm · All sources: [sources.md](../sources.md)
 
@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-11-14 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 34 item(s) in the last 14 days; most recent 2026-12-20; 5 of 362 request(s) to www.senate.gov returned no content.
+**quiet** — Most recent item 2026-12-20, 12 days ago (quiet past 7 days).
 
-This label has held since 2026-12-01T00:53:50Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-28T05:05:48Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,24 +72,24 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (24 answered, 1 returned no content) · no items ingested
+Last 24 hours: 25 request(s) (23 answered, 2 returned no content) · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 34 in 14 days (2.43 per day) · most recent 2026-12-20 |
-| Content length | 2,520 characters average, 2,056 median (shortest 133, longest 14,546) |
+| Items ingested | 12 in 14 days (0.86 per day) · most recent 2026-12-20 |
+| Content length | 2,802 characters average, 2,038 median (shortest 154, longest 14,527) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.senate.gov | 362 request(s) · 357 answered · 5 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.4% returned no content |
+| Our requests to www.senate.gov | 340 request(s) · 335 answered · 5 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.5% returned no content |
 
-last answered request 2026-12-27T05:00:18.623+00:00 UTC.
+last answered request 2027-01-01T03:42:22.786+00:00 UTC.
 
-34 item(s) in the last 14 days; most recent 2026-12-20; 5 of 362 request(s) to www.senate.gov returned no content.
+Most recent item 2026-12-20, 12 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.senate.gov, all time (since 2026-08-01):** 3,890 request(s) · 3,470 answered · 420 returned no content
+- **Our requests to www.senate.gov, all time (since 2026-08-01):** 4,015 request(s) · 3,593 answered · 422 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -99,11 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.senate.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-28 | 0 | 25 | 145 |
-| 2026-11-29 | 0 | 25 | 246 |
-| 2026-11-30 | 1 | 27 | 178 |
-| 2026-12-01 | 2 | 27 | 159 |
-| 2026-12-02 | 5 | 29 | 161 |
 | 2026-12-03 | 6 | 31 | 189 |
 | 2026-12-04 | 0 | 26 | 196 |
 | 2026-12-05 | 0 | 25 | 206 |
@@ -128,12 +123,17 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 | 24 | 184 |
 | 2026-12-25 | 0 | 26 | 174 |
 | 2026-12-26 | 0 | 25 | 198 |
-| 2026-12-27 | 0 | 1 | 301 |
+| 2026-12-27 | 0 | 24 | 192 |
+| 2026-12-28 | 0 | 25 | 271 |
+| 2026-12-29 | 0 | 25 | 220 |
+| 2026-12-30 | 0 | 26 | 177 |
+| 2026-12-31 | 0 | 25 | 166 |
+| 2027-01-01 | 0 | 1 | 160 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest the Senate.gov XML services through the senate-votes adapter, which reads the current session's roll-call vote menu and fetches one per-vote XML record for each vote inside the seven-day lookback. Full article text is fetched from each item's own page. Over the 14-day window we recorded 15 items, most recently dated 2026-11-30, at 1.07 per day, with a median of 2,052 characters, an average of 1,667, and a range of 136 to 2,103. Of 343 requests to www.senate.gov, 341 were answered and two returned no content, on 2026-11-25 and 2026-11-29. Health reads delivering. The source was set to unavailable on 2026-11-08 after HTTP 403 responses to our identified client from 2026-10-23 onward; the cause is not known to us. It returned to active after a fresh probe answered HTTP 200 on 2026-11-13. Votes taken during the unavailable period are not listed in digest section 7 for those days; their Congressional Record granules appear in section 1.3. The index URL names congress 119, session 2, and must be advanced when session 3 opens. Since the previous assessment on 2026-11-29, which recorded 17 items at 1.21 per day with health reading quiet, the count has fallen to 15, the most recent item date has moved from 2026-11-20 to 2026-11-30, and health has moved to delivering. The request count moved from 345 with three client errors to 343 with two no-content requests.
+We ingest Senate.gov XML services through the senate-votes adapter, which reads the current session's roll-call vote menu and fetches one per-vote XML record for each vote inside the seven-day lookback. Full article text is fetched from each item's own page. Over the 14-day window we recorded 32 items, a rate of 2.29 per day, with median 2,056 characters, average 2,548, and a range of 133 to 14,546. The most recent item is dated 2026-12-20, 9 days before measurement, and health reads quiet. Of 360 requests to www.senate.gov, 357 were answered and 3 returned no content, an error rate of 0.8%; the seven-day daily view shows failures on 2026-12-24 and 2026-12-26. The source was set to unavailable on 2026-11-08 after HTTP 403 responses to our identified client that began on 2026-10-23. The cause is not known to us. It returned to active after a fresh probe answered HTTP 200 on 2026-11-13. Votes taken while it was unavailable are not listed in digest section 7 for those days; their Congressional Record granules appear in section 1.3. Compared with the previous assessment of 2026-12-01, the item count rose from 15 to 32, the rate from 1.07 to 2.29 per day, the most recent item date moved from 2026-11-30 to 2026-12-20, average length rose from 1,667 to 2,548 characters, requests with no content rose from 2 to 3, and health changed from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-01 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-29 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

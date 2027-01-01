@@ -193,6 +193,14 @@ def test_prod_compose_carries_the_container_bounds():
     assert "HEALTHCHECK" in dockerfile and "/healthz" in dockerfile
 
 
+def test_prod_backend_runs_an_init_process():
+    """The backend runs git for the nightly evidence push, and git's
+    background helpers outlive the command that started them. Without an
+    init as process 1 nothing collects them and each stays as a zombie
+    until the container restarts (found 2026-12-31)."""
+    assert _compose(VPS / "docker-compose.yml")["services"]["backend"]["init"] is True
+
+
 # ---- the MCP service (agent-discovery Phase 4B; master plan §5 invariants) --
 
 def _compose(path):

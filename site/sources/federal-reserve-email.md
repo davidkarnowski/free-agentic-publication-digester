@@ -51,9 +51,9 @@ _Model-written orientation, generated 2026-08-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 8 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
-This label has held since 2026-11-05T16:28:41Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-29T19:11:45Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,14 +69,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 8 in 14 days (0.57 per day) · most recent 2026-12-21 |
-| Content length | 633 characters average, 654 median (shortest 465, longest 794) |
+| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-30 |
+| Content length | 534 characters average, 457 median (shortest 408, longest 737) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 8 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
+| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-30 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-8 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+3 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
 ### All time
 
@@ -88,11 +88,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 0 |
-| 2026-11-29 | 0 |
-| 2026-11-30 | 1 |
-| 2026-12-01 | 1 |
-| 2026-12-02 | 0 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 0 |
@@ -118,11 +113,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 1 |
+| 2026-12-30 | 1 |
+| 2026-12-31 | 0 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-Federal Reserve Board announcements reach us by email from frb-webannouncements@announcements.federalreserve.gov, a subscription the registry records as confirmed on 2026-07-29. The Board runs its own notification system rather than a single platform, and the registry describes this source as a corroborating sibling of the active federal-reserve-news feed. Bulletins are ingested with full message text, DKIM-verified and archived at ingest. In the 14-day window we measured six items at 0.43 per day, the most recent dated 2026-12-04. Lengths ranged from 422 to 685 characters, with a median of 543 and an average of 555. The mailbox recorded six bulletins with no administrative messages, errors, or refused deliveries, and health reads delivering. Compared with the 2026-11-06 assessment, which counted one item of 577 characters at 0.07 per day, dated 2026-11-05, the window now holds more items, the most recent date has moved to 2026-12-04, the mailbox bulletin count has risen from three to six, and the average length has fallen slightly.
+We ingest Federal Reserve Board announcements by email from frb-webannouncements@announcements.federalreserve.gov, with full message text, DKIM verification, and archiving at ingest. The subscription was confirmed 2026-07-29, and the registry status is active. The Board runs its own notification system rather than GovDelivery, and the registry describes this source as a corroborating sibling of federal-reserve-news. Over the 14-day window we measured 6 items at 0.43 per day, the most recent dated 2026-12-29, with lengths from 457 to 737 characters, a median of 561, and an average of 582. The mailbox recorded 6 bulletins and 6 messages, with no errors, refused messages, or administrative messages, and health reads delivering. Since the previous assessment dated 2026-12-08, the window count is unchanged at 6, the most recent item has moved from 2026-12-04 to 2026-12-29, and the average has risen from 555 to 582 characters.
 
-_Model-written assessment of our own ingestion, generated 2026-12-08 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

@@ -6,7 +6,7 @@
 
 # Agricultural Marketing Service (email)
 
-planned · ingestion health: delivering · Executive · Tier 3 · email bulletin · Department of Agriculture, Agricultural Marketing Service
+planned · ingestion health: quiet · Executive · Tier 3 · email bulletin · Department of Agriculture, Agricultural Marketing Service
 
 Official site: https://www.ams.usda.gov/ · All sources: [sources.md](../sources.md)
 
@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+**quiet** — Most recent item 2026-12-21, 11 days ago (quiet past 7 days).
 
-This label has held since 2026-12-21T16:15:20Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-29T05:16:15Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -79,7 +79,7 @@ Last 24 hours: no items ingested
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-1 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+Most recent item 2026-12-21, 11 days ago (quiet past 7 days).
 
 ### All time
 
@@ -91,11 +91,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 0 |
-| 2026-11-29 | 0 |
-| 2026-11-30 | 1 |
-| 2026-12-01 | 0 |
-| 2026-12-02 | 0 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
@@ -121,11 +116,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 0 |
+| 2026-12-30 | 0 |
+| 2026-12-31 | 0 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Agricultural Marketing Service bulletins via email from usdaams@public.govdelivery.com using the email adapter, capturing raw RFC-5322 messages with DKIM verification and archiving. Delivery mode is email-full, meaning bulletins carry the complete item text. Registration on 2026-09-26 initiated ingestion from the subsequent poll without backfilling prior notices. Over the 14-day window, the source delivered one item on 2026-12-21, measuring 1,677 characters, maintaining an average rate of 0.07 items per day. Mailbox statistics record a single bulletin with zero administrative messages, errors, or refused deliveries, and the collector reports zero consecutive errors. The health status reads delivering, reflecting the recent message receipt within the window. Compared with the previous assessment on 2026-12-09, the item date has advanced from 2011-11-30 to 2026-12-21, item length has changed from 7,038 to 1,677 characters, and health has moved from quiet to delivering based on the new arrival.
+We ingest Agricultural Marketing Service bulletins from usdaams@public.govdelivery.com through the email adapter, capturing raw RFC-5322 messages with DKIM verification and archiving at ingest. Delivery mode is email-full, so bulletins carry the complete item text. The subscription was registered 2026-09-26, and ingestion began with the first poll after deploy; earlier bulletins are not backfilled. The registry status is planned at tier 3, and the Gate-3 coverage evaluation is pending first ingested bulletins. Over the 14-day window we measured one item, dated 2026-12-21, at 1,677 characters, a rate of 0.07 per day. The mailbox recorded one bulletin and one message, with no errors, refused messages, or administrative messages. Health reads quiet, since the item is nine days old, past the seven-day quiet threshold. Since the previous assessment dated 2026-12-22, which recorded the same item and read health as delivering, the window count, item date, and length are unchanged, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-22 by gemini-2.5-flash, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

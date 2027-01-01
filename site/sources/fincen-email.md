@@ -56,9 +56,9 @@ _Model-written orientation, generated 2026-08-05 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+**delivering** — 2 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
-This label has held since 2026-12-02T15:50:40Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-30T22:58:53Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -74,14 +74,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-21 |
-| Content length | 816 characters average, 816 median (shortest 725, longest 908) |
+| Items ingested | 2 in 14 days (0.14 per day) · most recent 2026-12-30 |
+| Content length | 794 characters average, 794 median (shortest 725, longest 864) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
+| Mailbox | 2 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-30 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-2 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+2 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
 ### All time
 
@@ -93,11 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 0 |
-| 2026-11-29 | 0 |
-| 2026-11-30 | 0 |
-| 2026-12-01 | 0 |
-| 2026-12-02 | 1 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 0 |
@@ -123,11 +118,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 0 |
+| 2026-12-30 | 1 |
+| 2026-12-31 | 0 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest FinCEN Updates from GovDelivery bulletins sent by fincenupdates@public.govdelivery.com to the project mailbox. Each message carries the full item text. The email adapter captures the raw RFC-5322 message and verifies DKIM at ingest, so no article fetch is made. The registry status remains planned, and the subscription was confirmed on 2026-07-29. Over the 14-day window we recorded 2 items at 0.14 per day, the most recent dated 2026-12-02. Item lengths ranged from 578 to 830 characters, with a median of 704. The mailbox counter records 2 messages and 2 bulletins, with no errors and no refused messages, the last received 2026-12-02T15:38:04Z. Health reads delivering. The previous assessment, dated 2026-12-02, recorded 1 item dated 2026-11-23 at 830 characters, a rate of 0.07 per day, one bulletin message, and a quiet health reading. Since then the window count has risen from 1 to 2, the most recent date has moved to 2026-12-02, and health has moved from quiet to delivering.
+We ingest FinCEN Updates through the email adapter from bulletins sent to the project mailbox. Each message carries the full item text, and the adapter captures the raw message and verifies DKIM at ingest. The subscription was confirmed 2026-07-29, and the registry status still reads planned, although the measured statistics record bulletins. Over the 14-day window we measured 3 items at 0.21 per day, the most recent dated 2026-12-30, and health reads delivering. Item lengths range from 725 to 908 characters, with a median of 864 and an average of 832. The mailbox recorded 3 bulletins and 3 messages, with no errors, refused messages, or administrative messages, and the last message was received 2026-12-30T22:54:13Z. Compared with the 2026-12-30 assessment, which recorded 2 items at 0.14 per day with the most recent dated 2026-12-21, the window count rose from 2 to 3, the rate rose to 0.21 per day, the most recent date advanced to 2026-12-30, the average length rose from 816 to 832 characters, and the mailbox message count rose from 2 to 3. Health moved from quiet to delivering.
 
-_Model-written assessment of our own ingestion, generated 2026-12-03 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-31 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

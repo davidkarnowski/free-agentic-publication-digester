@@ -91,6 +91,13 @@ services:
     container_name: fapd-backend
     restart: unless-stopped
     profiles: ["backend"]
+    # A small init runs as process 1 and collects finished children. git
+    # leaves background helpers behind when it fetches or pushes; they end
+    # up as children of process 1, and `uv run`, which held that place
+    # before, never collected them, so each stayed as a zombie until the
+    # next restart (about four a night, found 2026-12-31). Signals still
+    # reach the supervisor: the init passes them on.
+    init: true
     command: ["--eod"]
     env_file: .env                # server-side only; never synced (deploy.sh excludes it)
     networks: [fapd_backend]
@@ -149,8 +156,8 @@ services:
     # Liveness = the supervisor's own heartbeat: some worker recorded a
     # cycle within 2h (the fastest worker cycles every ~10–20 min even
     # fully backed off, so 2h of silence means the loop is wedged — the
-    # one state a process-alive check cannot see, because PID 1 dying
-    # already exits the container). Base-image python; stdlib only.
+    # one state a process-alive check cannot see, because the supervisor
+    # dying already exits the container). Base-image python; stdlib only.
     healthcheck:
       test: ["CMD", "python", "-c", "import sqlite3, datetime as dt, sys; r = sqlite3.connect('file:/app/data/fapd.db?mode=ro', uri=True).execute('SELECT MAX(last_cycle_at) FROM collector_state').fetchone(); sys.exit(0 if r and r[0] and (dt.datetime.now(dt.UTC) - dt.datetime.fromisoformat(r[0].replace('Z', '+00:00'))).total_seconds() < 7200 else 1)"]
       interval: 5m

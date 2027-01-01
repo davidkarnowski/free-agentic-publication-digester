@@ -50,9 +50,9 @@ _Model-written orientation, generated 2026-10-06 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-11-23, 34 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-11-23, 39 days ago (quiet past 7 days).
 
-This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-01T05:16:54Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -71,13 +71,13 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | none in the last 14 days — most recent 2026-11-23 |
 | Our requests to www.nlrb.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-27T05:00:19.919+00:00 UTC.
+last answered request 2027-01-01T05:00:22.579+00:00 UTC.
 
-Most recent item 2026-11-23, 34 days ago (quiet past 7 days).
+Most recent item 2026-11-23, 39 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.nlrb.gov, all time (since 2026-10-05):** 2,134 request(s) · 2,093 answered · 41 returned no content
+- **Our requests to www.nlrb.gov, all time (since 2026-10-05):** 2,260 request(s) · 2,219 answered · 41 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -87,11 +87,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.nlrb.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-28 | 0 | 25 | 408 |
-| 2026-11-29 | 0 | 25 | 403 |
-| 2026-11-30 | 0 | 25 | 405 |
-| 2026-12-01 | 0 | 29 | 647 |
-| 2026-12-02 | 0 | 24 | 523 |
 | 2026-12-03 | 0 | 25 | 905 |
 | 2026-12-04 | 0 | 25 | 752 |
 | 2026-12-05 | 0 | 26 | 1652 |
@@ -116,12 +111,17 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 | 25 | 2574 |
 | 2026-12-25 | 0 | 26 | 2292 |
 | 2026-12-26 | 0 | 25 | 3146 |
-| 2026-12-27 | 0 | 1 | 4506 |
+| 2026-12-27 | 0 | 25 | 2505 |
+| 2026-12-28 | 0 | 26 | 2416 |
+| 2026-12-29 | 0 | 25 | 2067 |
+| 2026-12-30 | 0 | 25 | 2463 |
+| 2026-12-31 | 0 | 25 | 2722 |
+| 2027-01-01 | 0 | 1 | 4518 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest NLRB News Releases from the publisher's RSS feed in full mode, fetching each new release's page for full text. The source was activated 2026-10-05 after feed discovery through the publisher's own RSS page. Feed descriptions carry release text of about 2,800 characters, but the fetched article text is what we record. The 14-day window holds one item, dated 2026-11-23 and measuring 11,405 characters, a rate of 0.07 per day. Health reads quiet because that item is 9 days old. The previous assessment, dated 2026-11-24, recorded two items at 0.14 per day with the same most recent date, and health read delivering. The window count therefore fell from two to one, and health moved from delivering to quiet. The fetch counters record 347 attempts to www.nlrb.gov, of which 326 returned content and 21 returned no content, an error rate of 6.1 percent. The day 2026-12-01 records 5 failed requests out of 25, all in its hour 20 slot. The previous assessment recorded no requests returning no content. The registry notes record no delivery incident.
+We ingest NLRB News Releases from the publisher's RSS feed at www.nlrb.gov/rss/rssPressReleases.xml, activated on 2026-10-05 after the feed was listed on NLRB's own RSS page. We fetch each new release's full text from its own page. Feed descriptions carry release text of about 2,800 characters, and the registry's sample article extracted at 10,520 characters. The 14-day window holds no items. The most recent item is dated 2026-11-23, 39 days before this assessment, so health reads quiet. Of 330 requests to www.nlrb.gov, all were answered, with no client errors, server errors, or no-response results. The registry's coverage check recorded about three items a week across the feed's depth. Compared with the previous assessment dated 2026-12-02, which recorded one item dated 2026-11-23 measuring 11,405 characters and 347 attempts with 21 returning no content, the window count has fallen from one to zero, the most recent date is unchanged, and the request counters now show 330 attempts, all answered. The registry notes record no delivery incident.
 
-_Model-written assessment of our own ingestion, generated 2026-12-02 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2027-01-01 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

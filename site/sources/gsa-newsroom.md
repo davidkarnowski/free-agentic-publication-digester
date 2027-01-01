@@ -6,7 +6,7 @@
 
 # GSA News Releases
 
-active · ingestion health: quiet · Executive · Tier 1 · HTML index · Independent agency
+active · ingestion health: delivering · Executive · Tier 1 · HTML index · Independent agency
 
 Official site: https://www.gsa.gov/about-us/newsroom/news-releases · All sources: [sources.md](../sources.md)
 
@@ -55,9 +55,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
+**delivering** — 1 item(s) in the last 14 days; most recent 2026-12-30; 0 of 328 request(s) to www.gsa.gov returned no content.
 
-This label has held since 2026-12-26T05:05:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-30T15:03:51Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -73,18 +73,18 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 
 | Measure | Value |
 |---|---|
-| Items ingested | 4 in 14 days (0.29 per day) · most recent 2026-12-18 |
-| Content length | 226 characters average, 206 median (shortest 192, longest 300) |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-30 |
+| Content length | 340 characters average, 340 median (shortest 340, longest 340) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.gsa.gov | 329 request(s) · 329 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.gsa.gov | 328 request(s) · 328 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2026-12-27T05:00:15.943+00:00 UTC.
+last answered request 2027-01-01T05:00:18.321+00:00 UTC.
 
-Most recent item 2026-12-18, 9 days ago (quiet past 7 days).
+1 item(s) in the last 14 days; most recent 2026-12-30; 0 of 328 request(s) to www.gsa.gov returned no content.
 
 ### All time
 
-- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 2,277 request(s) · 2,262 answered · 15 returned no content
+- **Our requests to www.gsa.gov, all time (since 2026-09-28):** 2,402 request(s) · 2,387 answered · 15 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -94,11 +94,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.gsa.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-11-28 | 0 | 25 | 218 |
-| 2026-11-29 | 0 | 25 | 175 |
-| 2026-11-30 | 0 | 25 | 295 |
-| 2026-12-01 | 1 | 26 | 181 |
-| 2026-12-02 | 0 | 25 | 226 |
 | 2026-12-03 | 0 | 24 | 217 |
 | 2026-12-04 | 0 | 25 | 257 |
 | 2026-12-05 | 0 | 25 | 182 |
@@ -123,12 +118,17 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-24 | 0 | 26 | 179 |
 | 2026-12-25 | 0 | 26 | 206 |
 | 2026-12-26 | 0 | 25 | 185 |
-| 2026-12-27 | 0 | 1 | 327 |
+| 2026-12-27 | 0 | 25 | 230 |
+| 2026-12-28 | 0 | 25 | 209 |
+| 2026-12-29 | 0 | 25 | 170 |
+| 2026-12-30 | 1 | 25 | 163 |
+| 2026-12-31 | 0 | 25 | 169 |
+| 2027-01-01 | 0 | 1 | 233 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest GSA News Releases through the html-index adapter in feed-only mode, with one listing fetch per poll and no article fetches. The source was activated on 2026-09-28, and the registry records that the /about-us/ address redirects to /about-gsa/, which is the registered index. Over the 14-day window we measured 4 items at 0.29 per day, the most recent dated 2026-12-18, and the daily activity for 2026-12-21 through 2026-12-27 recorded no items. Item text ranged from 192 to 300 characters, with a median of 206 and an average of 226. Of 329 requests to www.gsa.gov, all were answered and none returned no content. The adapter reads only the first listing page, and entries it cannot date are dropped rather than dated by observation. The registry notes record probes, the activation, and the redirect, with no delivery incident. Compared with the previous assessment of 2026-12-19, which recorded 7 items at 0.5 per day, the window count fell to 4 and the rate to 0.29 per day, the most recent date is unchanged at 2026-12-18, the average length fell from 238 to 226 characters, and the no-content count moved from 5 of 336 requests to 0 of 329. Health moved from delivering to quiet, with the most recent item 9 days old.
+We ingest GSA News Releases through the html-index adapter in feed-only mode: one listing fetch per poll, with no article pages fetched. The source was activated on 2026-09-28, and the registry records that the /about-us/ address redirects to /about-gsa/, which is the registered index. The adapter reads only the first listing page, and entries it cannot date are dropped rather than given an observation date. Over the 14-day window we measured 2 items at 0.14 per day, the most recent dated 2026-12-30, and health reads delivering. Stored item text runs from 220 to 340 characters, with a median and average of 280. Of 328 requests to www.gsa.gov, all were answered and none returned no content. The registry notes record probes, the activation, and the redirect, with no delivery incident. Compared with the 2026-12-27 assessment, which recorded 4 items at 0.29 per day with the most recent dated 2026-12-18, the window count fell from 4 to 2, the rate fell to 0.14 per day, the most recent date advanced to 2026-12-30, and the average text length rose from 226 to 280 characters. Health moved from quiet to delivering, and the request count moved from 329 to 328, all answered.
 
-_Model-written assessment of our own ingestion, generated 2026-12-27 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-31 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._

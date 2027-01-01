@@ -58,9 +58,9 @@ _Model-written orientation, generated 2026-09-27 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 17 item(s) in the last 14 days; most recent 2026-12-23, delivered by email.
+**delivering** — 9 item(s) in the last 14 days; most recent 2026-12-31, delivered by email.
 
-This label has held since 2026-09-29T15:58:13Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-09-29T15:58:13Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -70,20 +70,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: no items ingested
+Last 24 hours: 1 item(s) ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 17 in 14 days (1.21 per day) · most recent 2026-12-23 |
-| Content length | 6,295 characters average, 5,763 median (shortest 2,248, longest 11,635) |
+| Items ingested | 9 in 14 days (0.64 per day) · most recent 2026-12-31 |
+| Content length | 8,138 characters average, 8,135 median (shortest 4,131, longest 11,635) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 17 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-24 |
+| Mailbox | 9 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2027-01-01 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-17 item(s) in the last 14 days; most recent 2026-12-23, delivered by email.
+9 item(s) in the last 14 days; most recent 2026-12-31, delivered by email.
 
 ### All time
 
@@ -95,11 +95,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 2 |
-| 2026-11-29 | 1 |
-| 2026-11-30 | 1 |
-| 2026-12-01 | 1 |
-| 2026-12-02 | 4 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
@@ -125,11 +120,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 1 |
+| 2026-12-30 | 0 |
+| 2026-12-31 | 1 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest EPA News Releases from GovDelivery bulletins delivered to the project mailbox, with full item text carried in each message. Per the registry method, raw messages are captured and DKIM verified and archived at ingest. The registry records a 2026-09-26 correction: bulletins arrive from epapress@govdelivery.epa.gov rather than the confirming address, so the sender was added then, and earlier bulletins are not backfilled. A press release about a rule and the rule itself are separate documents; both are listed, with Federal Register copies arriving through the FR collection. The registry status remains planned while measured health reads delivering. Over the last 14 days we ingested 9 items at 0.64 per day, the most recent dated 2026-11-28, with an average of 4,096 characters (median 3,874, range 1,752 to 7,657). The mailbox recorded 9 bulletins and 9 messages, with no errors, refused messages, or administrative messages. Since the previous assessment, the 14-day count fell from 11 to 9, the most recent item moved from 2026-10-29 to 2026-11-28, and the average fell from 6,397 to 4,096 characters.
+We ingest EPA News Releases through the email adapter from GovDelivery bulletins delivered to the project mailbox, with full item text in each message, DKIM verified and archived at ingest. The registry records a 2026-09-26 correction: bulletins arrive from epapress@govdelivery.epa.gov, that sender was added then, and earlier bulletins are not backfilled. A press release about a rule and the rule itself are separate documents, and both are listed. The registry status remains planned, while measured health reads delivering. Over the 14-day window we measured 13 items at 0.93 per day, the most recent dated 2026-12-29, with an average of 6,980 characters, a median of 6,691, and a range of 4,131 to 11,635. The mailbox recorded 13 bulletins and 13 messages, with no errors, refused messages, or administrative messages. Since the previous assessment dated 2026-11-29, the window count has risen from 9 to 13, the most recent item has moved from 2026-11-28 to 2026-12-29, and the average has risen from 4,096 to 6,980 characters.
 
-_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

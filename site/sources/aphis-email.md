@@ -59,9 +59,9 @@ _Model-written orientation, generated 2026-09-29 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-23, delivered by email.
+**delivering** — 5 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
-This label has held since 2026-09-28T14:07:50Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-09-28T14:07:50Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -77,14 +77,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-23 |
-| Content length | 1,340 characters average, 1,275 median (shortest 727, longest 2,348) |
+| Items ingested | 5 in 14 days (0.36 per day) · most recent 2026-12-30 |
+| Content length | 2,166 characters average, 2,348 median (shortest 727, longest 3,178) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 5 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-23 |
+| Mailbox | 5 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-30 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-5 item(s) in the last 14 days; most recent 2026-12-23, delivered by email.
+5 item(s) in the last 14 days; most recent 2026-12-30, delivered by email.
 
 ### All time
 
@@ -96,11 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 0 |
-| 2026-11-29 | 0 |
-| 2026-11-30 | 2 |
-| 2026-12-01 | 0 |
-| 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
 | 2026-12-04 | 2 |
 | 2026-12-05 | 0 |
@@ -126,11 +121,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 0 |
+| 2026-12-30 | 2 |
+| 2026-12-31 | 0 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest APHIS bulletins from aphis@subscribers.usda.gov through the email adapter. Bulletins carry full text but no web link, so items cite the archived message, and DKIM verification passes with the signing domain aligned to the sender. Over the last 14 days we ingested 3 items at 0.21 per day, the most recent dated 2026-11-23, with an average of 1,818 characters (median 1,783, range 1,198 to 2,473). Health reads delivering. The mailbox recorded 7 messages: 6 bulletins and 1 refused message. The measured data does not record the reason for the refusal. The registry records that the subscription's topic selection at signup was not captured, and that the 2026-09-28 coverage evaluation rests on a single bulletin and claims no relationship to the agency's full output. The registry status is active. Since the previous assessment, the 14-day count stayed at 3, the most recent item moved from 2026-10-29 to 2026-11-23, the average fell from 3,238 to 1,818 characters, and the mailbox refused count fell from 3 to 1 while bulletins rose from 4 to 6.
+We ingest APHIS bulletins from aphis@subscribers.usda.gov through the email adapter, with full text and DKIM verification that passes with the signing domain aligned to the sender. The subscription was registered 2026-09-26, and ingestion began with the first poll after deploy; earlier bulletins are not backfilled. The bulletins carry no link to a web copy, so items cite the archived message. The registry records a 2026-09-28 coverage evaluation that rests on a single bulletin and claims no relationship to the agency's full output, and notes that the topic selection made at signup was not captured. Over the 14-day window we measured 5 items at 0.36 per day, the most recent dated 2026-12-23, with an average of 1,340 characters, a median of 1,275, and a range of 727 to 2,348. The mailbox recorded 5 bulletins and 5 messages, with no errors, refused messages, or administrative messages. Health reads delivering. Since the previous assessment dated 2026-11-29, the window count has risen from 3 to 5, the most recent item has moved from 2026-11-23 to 2026-12-23, the average has fallen from 1,818 to 1,340 characters, and the refused count has moved from 1 to 0, with the reason for the earlier refusal not recorded.
 
-_Model-written assessment of our own ingestion, generated 2026-11-29 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: age-30d. It restates our measured figures and is not official-record content._

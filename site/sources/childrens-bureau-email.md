@@ -6,7 +6,7 @@
 
 # Children's Bureau — News From CB (email)
 
-active · ingestion health: delivering · Executive · Tier 2 · email bulletin · Department of Health and Human Services (ACF / Children's Bureau)
+active · ingestion health: quiet · Executive · Tier 2 · email bulletin · Department of Health and Human Services (ACF / Children's Bureau)
 
 Official site: https://www.acf.hhs.gov/cb · All sources: [sources.md](../sources.md)
 
@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-10-02 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**delivering** — 3 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+**quiet** — Most recent item 2026-12-21, 11 days ago (quiet past 7 days).
 
-This label has held since 2026-12-17T17:20:14Z (UTC) and was last re-checked 2026-12-27T04:50:42Z (UTC).
+This label has held since 2026-12-29T05:16:15Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -78,14 +78,14 @@ Last 24 hours: no items ingested
 
 | Measure | Value |
 |---|---|
-| Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-21 |
-| Content length | 293 characters average, 324 median (shortest 171, longest 383) |
+| Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-21 |
+| Content length | 171 characters average, 171 median (shortest 171, longest 171) |
 | Delivery mode | email-full — the bulletin carried the full item text |
-| Mailbox | 3 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
+| Mailbox | 1 bulletin(s), 0 subscription notice(s) in the last 14 days; most recent message 2026-12-21 |
 
 Bulletins from this source are delivered to the project mailbox, so there are no requests to report. Its health is read from delivery recency alone.
 
-3 item(s) in the last 14 days; most recent 2026-12-21, delivered by email.
+Most recent item 2026-12-21, 11 days ago (quiet past 7 days).
 
 ### All time
 
@@ -97,11 +97,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested |
 |---|---|
-| 2026-11-28 | 0 |
-| 2026-11-29 | 0 |
-| 2026-11-30 | 0 |
-| 2026-12-01 | 0 |
-| 2026-12-02 | 0 |
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
@@ -127,11 +122,16 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-25 | 0 |
 | 2026-12-26 | 0 |
 | 2026-12-27 | 0 |
+| 2026-12-28 | 0 |
+| 2026-12-29 | 0 |
+| 2026-12-30 | 0 |
+| 2026-12-31 | 0 |
+| 2027-01-01 | 0 |
 
 ## Our ingestion assessment
 
 **Model-written ingestion assessment**
 
-We ingest Children's Bureau News From CB bulletins through the email adapter from newsfromcb@communications.childwelfare.gov. The measured delivery mode is email-full, with the full item text in each message, and DKIM is recorded per message at ingest. The source was activated on 2026-10-01 on operator approval, after delivery was observed over the late-September changeover. In the 14-day window we measured two items, both dated 2026-12-17, measuring 324 to 383 characters with a median of 354, at a rate of 0.14 per day. The mailbox shows two bulletins and two messages, with no errors, no administrative messages, and no refused messages, last received 2026-12-17T20:21:35Z. Health reads delivering. The registry notes do not record an incident, and they note that a separate Child Welfare Information Gateway digest was reviewed and left unregistered. The previous assessment, dated 2026-12-03, recorded one bulletin dated 2026-11-24 measuring 346 characters, with health reading quiet. Since then the window count has risen from one to two, the most recent date has moved to 2026-12-17, and health has moved from quiet to delivering.
+We ingest Children's Bureau News From CB bulletins by email from newsfromcb@communications.childwelfare.gov through the email adapter. Each message carries full item text, and DKIM is recorded per message at ingest. The source was activated on 2026-10-01 on operator approval, after delivery was observed over the late-September changeover. A separate Child Welfare Information Gateway digest, My Child Welfare Librarian, was reviewed and left unregistered. In the 14-day window we measured three items, the most recent dated 2026-12-21, measuring 171 to 383 characters with a median of 324 and an average of 293, at a rate of 0.21 per day. The mailbox shows three bulletins and three messages, with no errors, administrative messages, or refused messages, last received 2026-12-21T15:46:37Z. Health reads quiet, nine days after the last item. The registry notes record no incident. Since the 2026-12-18 assessment, the window count has risen from two to three, the rate from 0.14 to 0.21 per day, the most recent date has moved from 2026-12-17 to 2026-12-21, the median has moved from 354 to 324 characters, and health has moved from delivering to quiet.
 
-_Model-written assessment of our own ingestion, generated 2026-12-18 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
+_Model-written assessment of our own ingestion, generated 2026-12-30 by haiku, prompt version 1, trigger: health-change. It restates our measured figures and is not official-record content._
