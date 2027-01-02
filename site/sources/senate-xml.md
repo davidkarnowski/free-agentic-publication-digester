@@ -60,9 +60,9 @@ _Model-written orientation, generated 2026-11-14 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-20, 12 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-20, 13 days ago (quiet past 7 days).
 
-This label has held since 2026-12-28T05:05:48Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
+This label has held since 2026-12-28T05:05:48Z (UTC) and was last re-checked 2027-01-02T04:54:39Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -72,20 +72,20 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (23 answered, 2 returned no content) · no items ingested
+Last 24 hours: no requests made · no items ingested
 
 ### Last 14 days
 
 | Measure | Value |
 |---|---|
-| Items ingested | 12 in 14 days (0.86 per day) · most recent 2026-12-20 |
-| Content length | 2,802 characters average, 2,038 median (shortest 154, longest 14,527) |
+| Items ingested | 10 in 14 days (0.71 per day) · most recent 2026-12-20 |
+| Content length | 2,951 characters average, 2,036 median (shortest 154, longest 14,527) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.senate.gov | 340 request(s) · 335 answered · 5 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.5% returned no content |
+| Our requests to www.senate.gov | 313 request(s) · 308 answered · 5 declined (4xx) · 0 server declined (5xx) · 0 no response — 1.6% returned no content |
 
 last answered request 2027-01-01T03:42:22.786+00:00 UTC.
 
-Most recent item 2026-12-20, 12 days ago (quiet past 7 days).
+Most recent item 2026-12-20, 13 days ago (quiet past 7 days).
 
 ### All time
 
@@ -99,7 +99,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.senate.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-03 | 6 | 31 | 189 |
 | 2026-12-04 | 0 | 26 | 196 |
 | 2026-12-05 | 0 | 25 | 206 |
 | 2026-12-06 | 0 | 26 | 181 |
@@ -129,6 +128,7 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-30 | 0 | 26 | 177 |
 | 2026-12-31 | 0 | 25 | 166 |
 | 2027-01-01 | 0 | 1 | 160 |
+| 2027-01-02 | 0 | 0 | — |
 
 ## Our ingestion assessment
 

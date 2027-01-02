@@ -57,9 +57,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-22, 10 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-22, 11 days ago (quiet past 7 days).
 
-This label has held since 2026-12-30T05:08:00Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
+This label has held since 2026-12-30T05:08:00Z (UTC) and was last re-checked 2027-01-02T04:54:39Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -69,7 +69,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items ingested
+Last 24 hours: 27 request(s) (27 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -78,15 +78,15 @@ Last 24 hours: 24 request(s) (24 answered, 0 returned no content) · no items in
 | Items ingested | 3 in 14 days (0.21 per day) · most recent 2026-12-22 |
 | Content length | 105 characters average, 118 median (shortest 59, longest 137) |
 | Delivery mode | feed-only — the feed's own summary — the source publishes no more than this through this channel |
-| Our requests to www.cftc.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.cftc.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2027-01-01T05:00:18.735+00:00 UTC.
+last answered request 2027-01-02T05:00:12.971+00:00 UTC.
 
-Most recent item 2026-12-22, 10 days ago (quiet past 7 days).
+Most recent item 2026-12-22, 11 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.cftc.gov, all time (since 2026-08-01):** 4,020 request(s) · 4,020 answered · 0 returned no content
+- **Our requests to www.cftc.gov, all time (since 2026-08-01):** 4,047 request(s) · 4,047 answered · 0 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -96,7 +96,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.cftc.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-03 | 1 | 24 | 70 |
 | 2026-12-04 | 1 | 25 | 62 |
 | 2026-12-05 | 0 | 25 | 57 |
 | 2026-12-06 | 0 | 25 | 57 |
@@ -125,7 +124,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-29 | 0 | 26 | 71 |
 | 2026-12-30 | 0 | 25 | 73 |
 | 2026-12-31 | 0 | 24 | 58 |
-| 2027-01-01 | 0 | 1 | 134 |
+| 2027-01-01 | 0 | 27 | 53 |
+| 2027-01-02 | 0 | 1 | 69 |
 
 ## Our ingestion assessment
 

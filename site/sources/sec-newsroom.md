@@ -54,9 +54,9 @@ _Model-written orientation, generated 2026-08-04 by haiku, prompt version 1. It 
 
 ## Ingestion health
 
-**quiet** — Most recent item 2026-12-21, 11 days ago (quiet past 7 days).
+**quiet** — Most recent item 2026-12-21, 12 days ago (quiet past 7 days).
 
-This label has held since 2026-12-29T05:16:15Z (UTC) and was last re-checked 2027-01-01T04:46:49Z (UTC).
+This label has held since 2026-12-29T05:16:15Z (UTC) and was last re-checked 2027-01-02T04:54:39Z (UTC).
 
 Counts are of our own requests, retries included. A 4xx or 5xx is the server declining to return content — that may be load, maintenance, on-demand generation, or a limit the publisher sets, and we cannot tell which from outside. Nothing here is a measurement of the publisher.
 
@@ -66,7 +66,7 @@ These figures describe this project's ingestion of this source — items we reco
 
 ### Last 24 hours
 
-Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items ingested
+Last 24 hours: 26 request(s) (26 answered, 0 returned no content) · no items ingested
 
 ### Last 14 days
 
@@ -75,15 +75,15 @@ Last 24 hours: 25 request(s) (25 answered, 0 returned no content) · no items in
 | Items ingested | 1 in 14 days (0.07 per day) · most recent 2026-12-21 |
 | Content length | 6,298 characters average, 6,298 median (shortest 6,298, longest 6,298) |
 | Delivery mode | full — full article text, fetched from the item's own page |
-| Our requests to www.sec.gov | 330 request(s) · 330 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
+| Our requests to www.sec.gov | 331 request(s) · 331 answered · 0 declined (4xx) · 0 server declined (5xx) · 0 no response — 0.0% returned no content |
 
-last answered request 2027-01-01T05:00:17.674+00:00 UTC.
+last answered request 2027-01-02T05:00:11.823+00:00 UTC.
 
-Most recent item 2026-12-21, 11 days ago (quiet past 7 days).
+Most recent item 2026-12-21, 12 days ago (quiet past 7 days).
 
 ### All time
 
-- **Our requests to www.sec.gov, all time (since 2026-07-30):** 4,120 request(s) · 4,116 answered · 4 returned no content
+- **Our requests to www.sec.gov, all time (since 2026-07-30):** 4,146 request(s) · 4,142 answered · 4 returned no content
 
 Request counts begin 2026-07-30, the day this service went into production; earlier development-machine traffic is excluded. Counts before 2026-08-03 include unmarked source-probe traffic; probes are labeled and excluded thereafter. Robots.txt checks, about one a day per host, are left out of these figures and of every health label: they fetch no publication, so a source's health rests on the requests that fetch its publications. They are still logged and counted against our request budget.
 
@@ -93,7 +93,6 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 
 | Day | Items ingested | Requests to www.sec.gov | Mean response time (ms) |
 |---|---|---|---|
-| 2026-12-03 | 0 | 25 | 150 |
 | 2026-12-04 | 2 | 27 | 130 |
 | 2026-12-05 | 0 | 25 | 157 |
 | 2026-12-06 | 0 | 24 | 215 |
@@ -122,7 +121,8 @@ Each day runs midnight to midnight on Eastern time (Washington, D.C.), the publi
 | 2026-12-29 | 0 | 25 | 140 |
 | 2026-12-30 | 0 | 25 | 186 |
 | 2026-12-31 | 0 | 25 | 151 |
-| 2027-01-01 | 0 | 1 | 368 |
+| 2027-01-01 | 0 | 26 | 131 |
+| 2027-01-02 | 0 | 1 | 411 |
 
 ## Our ingestion assessment
 
